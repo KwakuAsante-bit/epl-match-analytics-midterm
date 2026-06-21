@@ -1,0 +1,2098 @@
+Date,Team,Opponent,Is_Home,Result,Goals,Opponent_Goals,Possession,Shots,Shots_On_Target,Pass_Accuracy,Shot_Efficiency,Last5_Avg_Goals,Last5_Win_Rate,Possession_Bin
+2013-08-04 18:20:00,Arsenal,Galatasaray  ,1,Loss,1,2,55,12,5,80,0.42,1.0,0.0,Moderate
+2013-08-17 17:00:00,Arsenal,Aston Villa  ,1,Loss,1,3,64,15,4,87,0.27,1.0,0.0,High
+2013-08-21 21:45:00,Arsenal,Fenerbahçe,0,Win,3,0,60,13,7,84,0.54,1.67,0.33,High
+2013-08-24 14:45:00,Arsenal,Fulham,0,Win,3,1,54,19,9,87,0.47,2.0,0.5,Moderate
+2013-08-27 21:45:00,Arsenal,Fenerbahçe  ,1,Win,2,0,65,14,6,86,0.43,2.0,0.6,High
+2013-09-01 18:00:00,Arsenal,Tottenham  ,1,Win,1,0,43,12,5,75,0.42,2.0,0.6,Moderate
+2013-09-14 17:00:00,Arsenal,Sunderland,0,Win,3,1,69,14,6,88,0.43,2.4,0.8,High
+2013-09-18 21:45:00,Arsenal,Marseille,0,Win,2,1,50,13,6,84,0.46,2.2,1.0,Moderate
+2013-09-22 15:30:00,Arsenal,Stoke City  ,1,Win,3,1,50,17,9,87,0.53,2.2,1.0,Moderate
+2013-09-25 22:00:00,Arsenal,West Bromwich,0,Draw,1,1,52,14,2,80,0.14,2.0,1.0,Moderate
+2013-09-28 19:30:00,Arsenal,Swansea City,0,Win,2,1,50,8,4,81,0.5,2.2,0.8,Moderate
+2013-10-01 21:45:00,Arsenal,Napoli  ,1,Win,2,0,60,14,5,84,0.36,2.0,0.8,High
+2013-10-06 18:00:00,Arsenal,West Bromwich,0,Draw,1,1,56,14,5,88,0.36,1.8,0.8,High
+2013-10-19 17:00:00,Arsenal,Norwich City  ,1,Win,4,1,56,20,11,87,0.55,2.0,0.6,High
+2013-10-22 21:45:00,Arsenal,Borussia Dortmund  ,1,Loss,1,2,45,6,3,82,0.5,2.0,0.6,Moderate
+2013-10-26 14:45:00,Arsenal,Crystal Palace,0,Win,2,0,62,10,4,88,0.4,2.0,0.6,High
+2013-10-29 21:45:00,Arsenal,Chelsea  ,1,Loss,0,2,45,9,2,79,0.22,1.6,0.6,Moderate
+2013-11-02 19:30:00,Arsenal,Liverpool  ,1,Win,2,0,54,12,7,84,0.58,1.8,0.4,Moderate
+2013-11-06 21:45:00,Arsenal,Borussia Dortmund,0,Win,1,0,45,6,3,81,0.5,1.2,0.6,Moderate
+2013-11-10 18:10:00,Arsenal,Manchester United,0,Loss,0,1,60,10,2,81,0.2,1.0,0.6,High
+2013-11-23 17:15:00,Arsenal,Southampton  ,1,Win,2,0,49,9,4,81,0.44,1.0,0.6,Moderate
+2013-11-26 21:45:00,Arsenal,Marseille  ,1,Win,2,0,60,14,5,85,0.36,1.4,0.6,High
+2013-11-30 17:00:00,Arsenal,Cardiff City,0,Win,3,0,56,15,6,85,0.4,1.6,0.8,High
+2013-12-04 21:45:00,Arsenal,Hull City  ,1,Win,2,0,67,20,7,89,0.35,1.8,0.8,High
+2013-12-08 18:00:00,Arsenal,Everton  ,1,Draw,1,1,44,11,5,78,0.45,2.0,0.8,Moderate
+2013-12-11 21:45:00,Arsenal,Napoli,0,Loss,0,2,50,3,1,79,0.33,1.6,0.8,Moderate
+2013-12-14 14:45:00,Arsenal,Manchester City,0,Loss,3,6,48,12,6,84,0.5,1.8,0.6,Moderate
+2013-12-23 22:00:00,Arsenal,Chelsea  ,1,Draw,0,0,61,7,2,84,0.29,1.2,0.4,High
+2013-12-26 17:00:00,Arsenal,West Ham United,0,Win,3,1,66,29,8,84,0.28,1.4,0.2,High
+2013-12-29 15:30:00,Arsenal,Newcastle United,0,Win,1,0,53,11,5,82,0.45,1.4,0.2,Moderate
+2014-01-01 17:00:00,Arsenal,Cardiff City  ,1,Win,2,0,68,28,6,88,0.21,2.0,0.4,High
+2014-01-04 19:15:00,Arsenal,Tottenham  ,1,Win,2,0,60,12,3,83,0.25,2.0,0.6,High
+2014-01-13 22:00:00,Arsenal,Aston Villa,0,Win,2,1,64,8,4,87,0.5,2.0,0.8,High
+2014-01-18 17:00:00,Arsenal,Fulham  ,1,Win,2,0,59,22,8,91,0.36,2.0,1.0,High
+2014-01-24 21:45:00,Arsenal,Coventry  ,1,Win,4,0,65,18,5,86,0.28,2.4,1.0,High
+2014-01-28 21:45:00,Arsenal,Southampton,0,Draw,2,2,47,7,4,80,0.57,2.4,1.0,Moderate
+2014-02-02 18:00:00,Arsenal,Crystal Palace  ,1,Win,2,0,73,11,6,91,0.55,2.4,0.8,Very High
+2014-02-08 14:45:00,Arsenal,Liverpool,0,Loss,1,5,57,11,6,87,0.55,2.2,0.8,High
+2014-02-12 21:45:00,Arsenal,Manchester United  ,1,Draw,0,0,57,17,5,83,0.29,1.8,0.6,High
+2014-02-16 18:00:00,Arsenal,Liverpool  ,1,Win,2,1,50,5,3,81,0.6,1.4,0.4,Moderate
+2014-02-19 21:45:00,Arsenal,Bayern München  ,1,Loss,0,2,21,8,4,71,0.5,1.0,0.4,Low
+2014-02-22 17:00:00,Arsenal,Sunderland  ,1,Win,4,1,65,12,9,90,0.75,1.4,0.4,High
+2014-03-01 17:00:00,Arsenal,Stoke City,0,Loss,0,1,57,10,2,85,0.2,1.2,0.4,High
+2014-03-08 14:45:00,Arsenal,Everton  ,1,Win,4,1,65,15,5,86,0.33,2.0,0.4,High
+2014-03-11 21:45:00,Arsenal,Bayern München,0,Draw,1,1,33,7,3,75,0.43,1.8,0.6,Low
+2014-03-16 18:00:00,Arsenal,Tottenham,0,Win,1,0,41,7,3,73,0.43,2.0,0.4,Moderate
+2014-03-22 14:45:00,Arsenal,Chelsea,0,Loss,0,6,47,11,5,85,0.45,1.2,0.6,Moderate
+2014-03-25 21:45:00,Arsenal,Swansea City  ,1,Draw,2,2,60,13,4,87,0.31,1.6,0.4,High
+2014-03-29 19:30:00,Arsenal,Manchester City  ,1,Draw,1,1,48,9,3,82,0.33,1.0,0.4,Moderate
+2014-04-06 15:30:00,Arsenal,Everton,0,Loss,0,3,57,15,5,89,0.33,0.8,0.2,High
+2014-04-12 19:07:00,Arsenal,Wigan Athletic,0,Draw,1,1,50,25,11,85,0.44,0.8,0.2,Moderate
+2014-04-15 21:45:00,Arsenal,West Ham United  ,1,Win,3,1,61,14,8,85,0.57,1.4,0.0,High
+2014-04-20 16:05:00,Arsenal,Hull City,0,Win,3,0,58,12,6,82,0.5,1.6,0.2,High
+2014-04-28 22:00:00,Arsenal,Newcastle United  ,1,Win,3,0,62,20,8,90,0.4,2.0,0.4,High
+2014-05-04 15:30:00,Arsenal,West Bromwich  ,1,Win,1,0,60,15,4,87,0.27,2.2,0.6,High
+2014-05-11 17:00:00,Arsenal,Norwich City,0,Win,2,0,62,14,8,89,0.57,2.4,0.8,High
+2014-05-17 19:00:00,Arsenal,Hull City  ,1,Win,3,2,60,28,11,84,0.39,2.4,1.0,High
+2014-07-19 17:00:00,Arsenal,Boreham Wood,0,Win,2,0,70,15,5,85,0.33,2.2,1.0,High
+2014-07-27 00:15:00,Arsenal,New York Red Bulls,0,Loss,0,1,60,13,2,78,0.15,1.6,1.0,High
+2014-08-02 18:20:00,Arsenal,Benfica  ,1,Win,5,1,51,15,7,86,0.47,2.4,0.8,Moderate
+2014-08-03 18:20:00,Arsenal,Monaco  ,1,Loss,0,1,45,8,4,80,0.5,2.0,0.8,Moderate
+2014-08-10 17:00:00,Arsenal,Manchester City  ,1,Win,3,0,49,8,5,83,0.62,2.0,0.6,Moderate
+2014-08-16 19:30:00,Arsenal,Crystal Palace  ,1,Win,2,1,76,14,6,88,0.43,2.0,0.6,Very High
+2014-08-19 21:45:00,Arsenal,Beşiktaş,0,Draw,0,0,47,9,2,80,0.22,2.0,0.6,Moderate
+2014-08-23 19:30:00,Arsenal,Everton,0,Draw,2,2,54,13,3,85,0.23,1.4,0.6,Moderate
+2014-08-27 21:45:00,Arsenal,Beşiktaş  ,1,Win,1,0,46,14,4,82,0.29,1.6,0.4,Moderate
+2014-08-31 18:00:00,Arsenal,Leicester City,0,Draw,1,1,68,24,6,89,0.25,1.2,0.6,High
+2014-09-13 14:45:00,Arsenal,Manchester City  ,1,Draw,2,2,45,15,6,79,0.4,1.2,0.4,Moderate
+2014-09-16 21:45:00,Arsenal,Borussia Dortmund,0,Loss,0,2,56,5,1,77,0.2,1.2,0.2,High
+2014-09-20 17:00:00,Arsenal,Aston Villa,0,Win,3,0,71,9,3,90,0.33,1.4,0.2,Very High
+2014-09-23 21:45:00,Arsenal,Southampton  ,1,Loss,1,2,56,6,4,81,0.67,1.4,0.4,High
+2014-09-27 19:30:00,Arsenal,Tottenham  ,1,Draw,1,1,69,16,6,88,0.38,1.4,0.2,High
+2014-10-01 21:45:00,Arsenal,Galatasaray  ,1,Win,4,1,51,12,6,84,0.5,1.8,0.2,Moderate
+2014-10-05 16:05:00,Arsenal,Chelsea,0,Loss,0,2,53,10,0,84,0.0,1.8,0.4,Moderate
+2014-10-18 17:00:00,Arsenal,Hull City  ,1,Draw,2,2,66,25,9,88,0.36,1.6,0.4,High
+2014-10-22 21:45:00,Arsenal,Anderlecht,0,Win,2,1,64,13,4,89,0.31,1.8,0.2,High
+2014-10-25 17:00:00,Arsenal,Sunderland,0,Win,2,0,57,15,5,82,0.33,2.0,0.4,High
+2014-11-01 17:00:00,Arsenal,Burnley  ,1,Win,3,0,68,32,12,86,0.38,1.8,0.6,High
+2014-11-04 21:45:00,Arsenal,Anderlecht  ,1,Draw,3,3,65,18,6,88,0.33,2.4,0.6,High
+2014-11-09 18:00:00,Arsenal,Swansea City,0,Loss,1,2,52,12,4,83,0.33,2.2,0.6,Moderate
+2014-11-22 19:30:00,Arsenal,Manchester United  ,1,Loss,1,2,61,23,9,84,0.39,2.0,0.6,High
+2014-11-26 21:45:00,Arsenal,Borussia Dortmund  ,1,Win,2,0,45,9,3,77,0.33,2.0,0.4,Moderate
+2014-11-29 14:45:00,Arsenal,West Bromwich,0,Win,1,0,52,17,5,82,0.29,1.6,0.4,Moderate
+2014-12-03 21:45:00,Arsenal,Southampton  ,1,Win,1,0,59,19,8,83,0.42,1.2,0.4,High
+2014-12-06 17:00:00,Arsenal,Stoke City,0,Loss,2,3,58,14,6,83,0.43,1.4,0.6,High
+2014-12-09 21:45:00,Arsenal,Galatasaray,0,Win,4,1,47,13,6,89,0.46,2.0,0.6,Moderate
+2014-12-13 19:30:00,Arsenal,Newcastle United  ,1,Win,4,1,51,17,4,82,0.24,2.4,0.8,Moderate
+2014-12-21 18:00:00,Arsenal,Liverpool,0,Draw,2,2,36,7,3,72,0.43,2.6,0.8,Low
+2014-12-26 19:30:00,Arsenal,Queens Park Rangers  ,1,Win,2,1,56,15,5,83,0.33,2.8,0.6,High
+2014-12-28 17:00:00,Arsenal,West Ham United,0,Win,2,1,42,21,7,66,0.33,2.8,0.6,Moderate
+2015-01-01 17:00:00,Arsenal,Southampton,0,Loss,0,2,58,11,6,85,0.55,0.0,0.8,High
+2015-01-04 19:30:00,Arsenal,Hull City  ,1,Win,2,0,53,17,6,87,0.35,1.0,0.6,Moderate
+2015-01-11 15:30:00,Arsenal,Stoke City  ,1,Win,3,0,54,14,6,86,0.43,1.67,0.6,Moderate
+2015-01-18 18:00:00,Arsenal,Manchester City,0,Win,2,0,35,9,3,76,0.33,1.75,0.8,Low
+2015-01-25 18:00:00,Arsenal,Brighton & Hove Albion,0,Win,3,2,58,12,6,83,0.5,2.0,0.8,High
+2015-02-01 15:30:00,Arsenal,Aston Villa  ,1,Win,5,0,48,13,8,83,0.62,3.0,0.8,Moderate
+2015-02-07 14:45:00,Arsenal,Tottenham,0,Loss,1,2,44,7,3,70,0.43,2.8,1.0,Moderate
+2015-02-10 21:45:00,Arsenal,Leicester City  ,1,Win,2,1,57,17,7,84,0.41,2.6,0.8,High
+2015-02-15 18:00:00,Arsenal,Middlesbrough  ,1,Win,2,0,59,23,13,86,0.57,2.6,0.8,High
+2015-02-21 17:00:00,Arsenal,Crystal Palace,0,Win,2,1,47,12,4,72,0.33,2.4,0.8,Moderate
+2015-02-25 21:45:00,Arsenal,Monaco  ,1,Loss,1,3,57,14,4,85,0.29,1.6,0.8,High
+2015-03-01 16:05:00,Arsenal,Everton  ,1,Win,2,0,47,17,4,81,0.24,1.8,0.6,Moderate
+2015-03-04 21:45:00,Arsenal,Queens Park Rangers,0,Win,2,1,57,20,9,78,0.45,1.8,0.8,High
+2015-03-09 21:45:00,Arsenal,Manchester United,0,Win,2,1,45,9,8,80,0.89,1.8,0.8,Moderate
+2015-03-14 17:00:00,Arsenal,West Ham United  ,1,Win,3,0,68,19,9,83,0.47,2.0,0.8,High
+2015-03-17 21:45:00,Arsenal,Monaco,0,Win,2,0,70,17,7,87,0.41,2.2,0.8,High
+2015-03-21 17:00:00,Arsenal,Newcastle United,0,Win,2,1,49,7,3,77,0.43,2.2,1.0,Moderate
+2015-04-04 14:45:00,Arsenal,Liverpool  ,1,Win,4,1,49,16,10,84,0.62,2.6,1.0,Moderate
+2015-04-11 19:30:00,Arsenal,Burnley,0,Win,1,0,68,17,5,83,0.29,2.4,1.0,High
+2015-04-18 19:20:00,Arsenal,Reading,0,Win,2,1,72,23,9,87,0.39,2.2,1.0,Very High
+2015-04-26 18:00:00,Arsenal,Chelsea  ,1,Draw,0,0,57,11,1,86,0.09,1.8,1.0,High
+2015-05-04 22:00:00,Arsenal,Hull City,0,Win,3,1,68,22,9,88,0.41,2.0,0.8,High
+2015-05-11 22:00:00,Arsenal,Swansea City  ,1,Loss,0,1,68,23,9,91,0.39,1.2,0.8,High
+2015-05-17 18:00:00,Arsenal,Manchester United,0,Draw,1,1,43,5,3,78,0.6,1.2,0.6,Moderate
+2015-05-20 21:45:00,Arsenal,Sunderland  ,1,Draw,0,0,75,28,8,90,0.29,0.8,0.4,Very High
+2015-05-24 17:00:00,Arsenal,West Bromwich  ,1,Win,4,1,64,24,13,90,0.54,1.6,0.2,High
+2015-05-30 19:30:00,Arsenal,Aston Villa  ,1,Win,4,0,57,16,9,87,0.56,1.8,0.4,High
+2015-07-14 17:00:00,Arsenal,Singapore Selection  ,1,Win,4,0,70,14,7,88,0.5,2.6,0.4,High
+2015-07-15 15:30:00,Arsenal,Singapore Selection  ,1,Win,3,1,60,10,5,86,0.5,3.0,0.6,High
+2015-07-18 15:30:00,Arsenal,Everton  ,1,Win,3,2,50,9,5,84,0.56,3.6,0.8,Moderate
+2015-07-19 20:30:00,Arsenal,Everton  ,1,Win,3,1,55,7,6,84,0.86,3.4,1.0,Moderate
+2015-07-25 18:20:00,Arsenal,Lyon  ,1,Win,6,0,45,17,9,86,0.53,3.8,1.0,Moderate
+2015-07-26 18:20:00,Arsenal,Wolfsburg  ,1,Win,1,0,53,10,5,84,0.5,3.2,1.0,Moderate
+2015-08-02 17:00:00,Arsenal,Chelsea  ,1,Win,1,0,42,11,3,82,0.27,2.8,1.0,Moderate
+2015-08-09 15:30:00,Arsenal,West Ham United  ,1,Loss,0,2,62,22,6,87,0.27,2.2,1.0,High
+2015-08-16 15:30:00,Arsenal,Crystal Palace,0,Win,2,1,59,20,7,85,0.35,2.0,0.8,High
+2015-08-24 22:00:00,Arsenal,Liverpool  ,1,Draw,0,0,66,19,5,85,0.26,0.8,0.8,High
+2015-08-29 14:45:00,Arsenal,Newcastle United,0,Win,1,0,74,22,9,92,0.41,0.8,0.6,Very High
+2015-09-12 17:00:00,Arsenal,Stoke City  ,1,Win,2,0,68,29,12,87,0.41,1.0,0.6,High
+2015-09-16 21:45:00,Arsenal,Dinamo Zagreb,0,Loss,1,2,60,13,5,84,0.38,1.2,0.6,High
+2015-09-19 14:45:00,Arsenal,Chelsea,0,Loss,0,2,37,9,2,78,0.22,0.8,0.6,Low
+2015-09-23 21:45:00,Arsenal,Tottenham,0,Win,2,1,46,13,6,71,0.46,1.2,0.4,Moderate
+2015-09-26 17:00:00,Arsenal,Leicester City,0,Win,5,2,58,27,12,86,0.44,2.0,0.6,High
+2015-10-04 18:00:00,Arsenal,Manchester United  ,1,Win,3,0,38,12,5,80,0.42,2.2,0.6,Low
+2015-10-17 19:30:00,Arsenal,Watford,0,Win,3,0,67,17,6,88,0.35,2.6,0.6,High
+2015-10-20 21:45:00,Arsenal,Bayern München  ,1,Win,2,0,27,13,8,74,0.62,3.0,0.8,Low
+2015-10-24 19:30:00,Arsenal,Everton  ,1,Win,2,1,56,20,5,85,0.25,3.0,1.0,High
+2015-10-27 22:45:00,Arsenal,Sheffield Wednesday,0,Loss,0,3,71,6,2,89,0.33,2.0,1.0,Very High
+2015-10-31 18:00:00,Arsenal,Swansea City,0,Win,3,0,46,14,5,84,0.36,2.0,0.8,Moderate
+2015-11-04 22:45:00,Arsenal,Bayern München,0,Loss,1,5,31,7,2,78,0.29,1.6,0.8,Low
+2015-11-08 18:00:00,Arsenal,Tottenham  ,1,Draw,1,1,55,10,4,75,0.4,1.4,0.6,Moderate
+2015-11-21 17:00:00,Arsenal,West Bromwich,0,Loss,1,2,73,11,3,86,0.27,1.2,0.4,Very High
+2015-11-24 21:45:00,Arsenal,Dinamo Zagreb  ,1,Win,3,0,53,15,7,88,0.47,1.8,0.2,Moderate
+2015-11-29 18:15:00,Arsenal,Norwich City,0,Draw,1,1,63,12,3,87,0.25,1.4,0.4,High
+2015-12-05 17:00:00,Arsenal,Sunderland  ,1,Win,3,1,72,16,7,87,0.44,1.8,0.2,Very High
+2015-12-09 21:45:00,Arsenal,Olympiakos,0,Win,3,0,51,11,5,81,0.45,2.2,0.4,Moderate
+2015-12-13 15:30:00,Arsenal,Aston Villa,0,Win,2,0,54,8,4,84,0.5,2.4,0.6,Moderate
+2015-12-21 22:00:00,Arsenal,Manchester City  ,1,Win,2,1,37,8,5,78,0.62,2.2,0.8,Low
+2015-12-26 21:45:00,Arsenal,Southampton,0,Loss,0,4,65,8,5,85,0.62,2.0,0.8,High
+2015-12-28 19:30:00,Arsenal,Bournemouth  ,1,Win,2,0,51,12,6,85,0.5,1.8,0.8,Moderate
+2016-01-02 17:00:00,Arsenal,Newcastle United  ,1,Win,1,0,51,15,3,85,0.2,1.0,0.8,Moderate
+2016-01-09 17:00:00,Arsenal,Sunderland  ,1,Win,3,1,63,25,13,87,0.52,2.0,0.8,High
+2016-01-13 22:00:00,Arsenal,Liverpool,0,Draw,3,3,40,14,5,72,0.36,2.33,0.8,Low
+2016-01-17 18:15:00,Arsenal,Stoke City,0,Draw,0,0,55,8,3,78,0.38,1.75,0.6,Moderate
+2016-01-24 18:00:00,Arsenal,Chelsea  ,1,Loss,0,1,47,9,1,83,0.11,1.4,0.6,Moderate
+2016-01-30 17:00:00,Arsenal,Burnley  ,1,Win,2,1,68,23,7,85,0.3,1.6,0.4,High
+2016-02-02 21:45:00,Arsenal,Southampton  ,1,Draw,0,0,67,22,11,82,0.5,1.0,0.4,High
+2016-02-07 15:30:00,Arsenal,Bournemouth,0,Win,2,0,49,10,5,81,0.5,0.8,0.2,Moderate
+2016-02-14 14:00:00,Arsenal,Leicester City  ,1,Win,2,1,72,24,6,86,0.25,1.2,0.4,Very High
+2016-02-20 14:45:00,Arsenal,Hull City  ,1,Draw,0,0,69,24,11,88,0.46,1.2,0.6,High
+2016-02-23 21:45:00,Arsenal,Barcelona  ,1,Loss,0,2,34,8,3,77,0.38,0.8,0.6,Low
+2016-02-28 16:05:00,Arsenal,Manchester United,0,Loss,2,3,61,13,5,84,0.38,1.2,0.4,High
+2016-03-02 21:45:00,Arsenal,Swansea City  ,1,Loss,1,2,63,17,4,86,0.24,1.0,0.4,High
+2016-03-05 14:45:00,Arsenal,Tottenham,0,Draw,2,2,48,10,4,71,0.4,1.0,0.2,Moderate
+2016-03-08 21:00:00,Arsenal,Hull City,0,Win,4,0,60,13,7,88,0.54,1.8,0.0,High
+2016-03-13 15:30:00,Arsenal,Watford  ,1,Loss,1,2,71,20,4,86,0.2,2.0,0.2,Very High
+2016-03-16 21:45:00,Arsenal,Barcelona,0,Loss,1,3,36,20,3,81,0.15,1.8,0.2,Low
+2016-03-19 14:45:00,Arsenal,Everton,0,Win,2,0,46,11,3,80,0.27,2.0,0.2,Moderate
+2016-04-02 17:00:00,Arsenal,Watford  ,1,Win,4,0,69,19,12,88,0.63,2.4,0.4,High
+2016-04-09 14:45:00,Arsenal,West Ham United,0,Draw,3,3,61,11,6,85,0.55,2.2,0.6,High
+2016-04-17 18:00:00,Arsenal,Crystal Palace  ,1,Draw,1,1,72,21,6,88,0.29,2.2,0.4,Very High
+2016-04-21 21:45:00,Arsenal,West Bromwich  ,1,Win,2,0,71,16,7,89,0.44,2.4,0.4,Very High
+2016-04-24 16:05:00,Arsenal,Sunderland,0,Draw,0,0,70,20,7,83,0.35,2.0,0.6,High
+2016-04-30 19:30:00,Arsenal,Norwich City  ,1,Win,1,0,69,14,3,85,0.21,1.4,0.4,High
+2016-05-08 18:00:00,Arsenal,Manchester City,0,Draw,2,2,43,5,2,71,0.4,1.2,0.4,Moderate
+2016-05-15 17:00:00,Arsenal,Aston Villa  ,1,Win,4,0,60,16,7,89,0.44,1.8,0.4,High
+2016-07-22 21:00:00,Arsenal,Lens,0,Draw,1,1,50,7,3,81,0.43,1.6,0.6,Moderate
+2016-07-29 02:30:00,Arsenal,MLS All Star Team,0,Win,2,1,50,8,4,85,0.5,2.0,0.4,Moderate
+2016-08-01 04:00:00,Arsenal,Guadalajara,0,Win,3,1,39,15,7,86,0.47,2.4,0.6,Low
+2016-08-05 21:30:00,Arsenal,Viking,0,Win,8,0,59,23,15,90,0.65,3.6,0.6,High
+2016-08-07 20:00:00,Arsenal,Manchester City  ,1,Win,3,2,40,14,6,77,0.43,3.4,0.8,Low
+2016-08-14 18:00:00,Arsenal,Liverpool  ,1,Loss,3,4,51,9,5,80,0.56,3.8,0.8,Moderate
+2016-08-20 19:30:00,Arsenal,Leicester City,0,Draw,0,0,60,13,4,81,0.31,3.4,0.8,High
+2016-08-27 17:00:00,Arsenal,Watford,0,Win,3,1,55,10,7,84,0.7,3.4,0.6,Moderate
+2016-09-10 17:00:00,Arsenal,Southampton  ,1,Win,2,1,57,17,2,85,0.12,2.2,0.6,High
+2016-09-13 21:45:00,Arsenal,Paris Saint-Germain,0,Draw,1,1,48,10,3,83,0.3,1.8,0.6,Moderate
+2016-09-17 17:00:00,Arsenal,Hull City,0,Win,4,1,61,24,9,93,0.38,2.0,0.4,High
+2016-09-20 21:45:00,Arsenal,Nottingham Forest,0,Win,4,0,61,17,9,90,0.53,2.8,0.6,High
+2016-09-24 19:30:00,Arsenal,Chelsea  ,1,Win,3,0,50,14,5,83,0.36,2.8,0.8,Moderate
+2016-09-28 21:45:00,Arsenal,Basel  ,1,Win,2,0,65,19,7,90,0.37,2.8,0.8,High
+2016-10-02 18:30:00,Arsenal,Burnley,0,Win,1,0,67,18,3,86,0.17,2.8,0.8,High
+2016-10-15 17:00:00,Arsenal,Swansea City  ,1,Win,3,2,49,16,6,83,0.38,2.6,1.0,Moderate
+2016-10-19 21:45:00,Arsenal,Ludogorets Razgrad  ,1,Win,6,0,43,19,12,85,0.63,3.0,1.0,Moderate
+2016-10-22 17:00:00,Arsenal,Middlesbrough  ,1,Draw,0,0,75,10,6,86,0.6,2.4,1.0,Very High
+2016-10-25 21:45:00,Arsenal,Reading  ,1,Win,2,0,60,21,7,82,0.33,2.4,0.8,High
+2016-10-29 14:30:00,Arsenal,Sunderland,0,Win,4,1,66,21,7,86,0.33,3.0,0.8,High
+2016-11-01 22:45:00,Arsenal,Ludogorets Razgrad,0,Win,3,2,58,12,4,88,0.33,3.0,0.8,High
+2016-11-06 15:00:00,Arsenal,Tottenham  ,1,Draw,1,1,46,15,2,70,0.13,2.0,0.8,Moderate
+2016-11-19 15:30:00,Arsenal,Manchester United,0,Draw,1,1,54,5,1,79,0.2,2.2,0.6,Moderate
+2016-11-23 22:45:00,Arsenal,Paris Saint-Germain  ,1,Draw,2,2,46,5,1,83,0.2,2.2,0.6,Moderate
+2016-11-27 17:15:00,Arsenal,Bournemouth  ,1,Win,3,1,52,16,3,82,0.19,2.0,0.4,Moderate
+2016-11-30 22:45:00,Arsenal,Southampton  ,1,Loss,0,2,63,17,5,87,0.29,1.4,0.4,High
+2016-12-03 20:30:00,Arsenal,West Ham United,0,Win,5,1,50,19,10,80,0.53,2.2,0.2,Moderate
+2016-12-06 22:45:00,Arsenal,Basel,0,Win,4,1,59,12,7,87,0.58,2.8,0.4,High
+2016-12-10 18:00:00,Arsenal,Stoke City  ,1,Win,3,1,64,21,6,86,0.29,3.0,0.6,High
+2016-12-13 22:45:00,Arsenal,Everton,0,Loss,1,2,58,9,3,79,0.33,2.6,0.8,High
+2016-12-18 19:00:00,Arsenal,Manchester City,0,Loss,1,2,39,6,1,74,0.17,2.8,0.6,Low
+2016-12-26 18:00:00,Arsenal,West Bromwich  ,1,Win,1,0,76,26,11,90,0.42,2.0,0.6,Very High
+2017-01-03 22:45:00,Arsenal,Bournemouth,0,Draw,3,3,60,14,4,82,0.29,3.0,0.6,High
+2017-01-07 20:30:00,Arsenal,Preston North End,0,Win,2,1,68,17,8,90,0.47,2.5,0.4,High
+2017-01-14 18:00:00,Arsenal,Swansea City,0,Win,4,0,57,14,6,84,0.43,3.0,0.4,High
+2017-01-22 17:15:00,Arsenal,Burnley  ,1,Win,2,1,70,24,8,87,0.33,2.75,0.6,High
+2017-01-28 20:30:00,Arsenal,Southampton,0,Win,5,0,52,12,7,83,0.58,3.2,0.8,Moderate
+2017-01-31 22:45:00,Arsenal,Watford  ,1,Loss,1,2,74,20,5,84,0.25,2.8,0.8,Very High
+2017-02-04 15:30:00,Arsenal,Chelsea,0,Loss,1,3,58,9,5,84,0.56,2.6,0.8,High
+2017-02-11 15:30:00,Arsenal,Hull City  ,1,Win,2,0,49,17,7,81,0.41,2.2,0.6,Moderate
+2017-02-15 22:45:00,Arsenal,Bayern München,0,Loss,1,5,26,7,5,69,0.71,2.0,0.6,Low
+2017-02-20 22:55:00,Arsenal,Sutton United,0,Win,2,0,67,15,4,86,0.27,1.4,0.4,High
+2017-03-04 20:30:00,Arsenal,Liverpool,0,Loss,1,3,47,7,3,77,0.43,1.4,0.4,Moderate
+2017-03-07 22:45:00,Arsenal,Bayern München  ,1,Loss,1,5,43,10,3,83,0.3,1.4,0.4,Moderate
+2017-03-11 20:30:00,Arsenal,Lincoln City  ,1,Win,5,0,77,23,7,88,0.3,2.0,0.4,Very High
+2017-03-18 15:30:00,Arsenal,West Bromwich,0,Loss,1,3,77,11,2,88,0.18,2.0,0.4,Very High
+2017-04-02 18:00:00,Arsenal,Manchester City  ,1,Draw,2,2,44,8,3,76,0.38,2.0,0.4,Moderate
+2017-04-05 21:45:00,Arsenal,West Ham United  ,1,Win,3,0,66,21,8,88,0.38,2.4,0.2,High
+2017-04-10 22:00:00,Arsenal,Crystal Palace,0,Loss,0,3,72,11,3,84,0.27,2.2,0.4,Very High
+2017-04-17 22:00:00,Arsenal,Middlesbrough,0,Win,2,1,65,12,4,84,0.33,1.6,0.4,High
+2017-04-23 17:00:00,Arsenal,Manchester City  ,1,Win,2,1,34,9,3,70,0.33,1.8,0.4,Low
+2017-04-26 21:45:00,Arsenal,Leicester City  ,1,Win,1,0,69,12,5,86,0.42,1.6,0.6,High
+2017-04-30 18:30:00,Arsenal,Tottenham,0,Loss,0,2,49,12,4,78,0.33,1.0,0.8,Moderate
+2017-05-07 18:00:00,Arsenal,Manchester United  ,1,Win,2,0,50,9,4,87,0.44,1.4,0.6,Moderate
+2017-05-10 21:45:00,Arsenal,Southampton,0,Win,2,0,53,11,4,81,0.36,1.4,0.8,Moderate
+2017-05-13 19:30:00,Arsenal,Stoke City,0,Win,4,1,67,10,6,86,0.6,1.8,0.8,High
+2017-05-16 21:45:00,Arsenal,Sunderland  ,1,Win,2,0,62,36,13,88,0.36,2.0,0.8,High
+2017-05-21 17:00:00,Arsenal,Everton  ,1,Win,3,1,50,17,9,84,0.53,2.6,0.8,Moderate
+2017-05-27 19:30:00,Arsenal,Chelsea  ,1,Win,2,1,52,16,6,82,0.38,2.6,1.0,Moderate
+2017-07-13 13:00:00,Arsenal,Sydney,0,Win,2,0,61,29,17,86,0.59,2.6,1.0,High
+2017-07-15 13:00:00,Arsenal,Western Sydney Wanderers,0,Win,3,1,67,23,11,87,0.48,2.4,1.0,High
+2017-07-19 14:20:00,Arsenal,Bayern München,0,Draw,1,1,41,7,4,80,0.57,2.2,1.0,Moderate
+2017-07-22 14:40:00,Arsenal,Chelsea,0,Loss,0,3,40,9,2,79,0.22,1.6,0.8,Low
+2017-07-29 18:20:00,Arsenal,Benfica  ,1,Win,5,2,55,13,7,90,0.54,2.2,0.6,Moderate
+2017-07-30 18:20:00,Arsenal,Sevilla  ,1,Loss,1,2,44,11,4,80,0.36,2.0,0.6,Moderate
+2017-08-06 16:00:00,Arsenal,Chelsea  ,1,Draw,1,1,49,16,9,82,0.56,1.6,0.4,Moderate
+2017-08-11 21:45:00,Arsenal,Leicester City  ,1,Win,4,3,70,27,10,85,0.37,2.2,0.2,High
+2017-08-19 19:30:00,Arsenal,Stoke City,0,Loss,0,1,77,18,6,87,0.33,2.2,0.4,Very High
+2017-08-27 18:00:00,Arsenal,Liverpool,0,Loss,0,4,51,8,0,81,0.0,1.2,0.4,Moderate
+2017-09-09 17:00:00,Arsenal,Bournemouth  ,1,Win,3,0,59,15,8,80,0.53,1.6,0.2,High
+2017-09-14 23:05:00,Arsenal,Köln  ,1,Win,3,1,72,16,7,91,0.44,2.0,0.4,Very High
+2017-09-17 15:30:00,Arsenal,Chelsea,0,Draw,0,0,49,11,2,79,0.18,1.2,0.6,Moderate
+2017-09-20 21:45:00,Arsenal,Doncaster Rovers  ,1,Win,1,0,57,27,8,80,0.3,1.4,0.4,High
+2017-09-25 22:00:00,Arsenal,West Bromwich  ,1,Win,2,0,69,16,6,87,0.38,1.8,0.6,High
+2017-09-28 20:00:00,Arsenal,BATE Borisov,0,Win,4,2,62,16,7,86,0.44,2.0,0.8,High
+2017-10-01 14:00:00,Arsenal,Brighton & Hove Albion  ,1,Win,2,0,65,25,11,88,0.44,1.8,0.8,High
+2017-10-14 19:30:00,Arsenal,Watford,0,Loss,1,2,54,9,6,80,0.67,2.0,0.8,Moderate
+2017-10-19 20:00:00,Arsenal,Kızılyıldız,0,Win,1,0,61,11,5,86,0.45,2.0,0.8,High
+2017-10-22 15:30:00,Arsenal,Everton,0,Win,5,2,68,30,14,84,0.47,2.6,0.8,High
+2017-10-24 21:45:00,Arsenal,Norwich City  ,1,Win,2,1,57,26,10,87,0.38,2.2,0.8,High
+2017-10-28 17:00:00,Arsenal,Swansea City  ,1,Win,2,1,73,17,5,87,0.29,2.2,0.8,Very High
+2017-11-02 23:05:00,Arsenal,Kızılyıldız  ,1,Draw,0,0,64,11,3,83,0.27,2.0,0.8,High
+2017-11-05 17:15:00,Arsenal,Manchester City,0,Loss,1,3,42,6,3,82,0.5,2.0,0.8,Moderate
+2017-11-18 15:30:00,Arsenal,Tottenham  ,1,Win,2,0,42,14,5,70,0.36,1.4,0.6,Moderate
+2017-11-23 21:00:00,Arsenal,Köln,0,Loss,0,1,69,16,7,90,0.44,1.0,0.6,High
+2017-11-26 17:00:00,Arsenal,Burnley,0,Win,1,0,64,18,2,83,0.11,0.8,0.4,High
+2017-11-29 22:45:00,Arsenal,Huddersfield Town  ,1,Win,5,0,70,21,7,88,0.33,1.8,0.4,High
+2017-12-02 20:30:00,Arsenal,Manchester United  ,1,Loss,1,3,75,33,16,86,0.48,1.8,0.6,Very High
+2017-12-07 23:05:00,Arsenal,BATE Borisov  ,1,Win,6,0,71,23,11,88,0.48,2.6,0.6,Very High
+2017-12-13 23:00:00,Arsenal,West Ham United,0,Draw,0,0,70,22,3,86,0.14,2.6,0.6,High
+2017-12-16 18:00:00,Arsenal,Newcastle United  ,1,Win,1,0,71,23,5,85,0.22,2.6,0.6,Very High
+2017-12-19 22:45:00,Arsenal,West Ham United  ,1,Win,1,0,67,8,1,86,0.12,1.8,0.6,High
+2017-12-22 22:45:00,Arsenal,Liverpool  ,1,Draw,3,3,54,11,4,76,0.36,2.2,0.6,Moderate
+2017-12-28 23:00:00,Arsenal,Crystal Palace,0,Win,3,2,65,16,9,85,0.56,1.6,0.6,High
+2017-12-31 19:30:00,Arsenal,West Bromwich,0,Draw,1,1,65,14,4,84,0.29,1.8,0.6,High
+2018-01-03 22:45:00,Arsenal,Chelsea  ,1,Draw,2,2,58,14,6,86,0.43,2.0,0.6,High
+2018-01-07 19:00:00,Arsenal,Nottingham Forest,0,Loss,2,4,69,14,4,88,0.29,2.0,0.4,High
+2018-01-10 23:00:00,Arsenal,Chelsea,0,Draw,0,0,46,8,3,81,0.38,1.33,0.2,Moderate
+2018-01-14 16:30:00,Arsenal,Bournemouth,0,Loss,1,2,60,12,3,74,0.25,1.25,0.2,High
+2018-01-20 18:00:00,Arsenal,Crystal Palace  ,1,Win,4,1,63,16,10,88,0.62,1.8,0.0,High
+2018-01-24 23:00:00,Arsenal,Chelsea  ,1,Win,2,1,52,11,4,84,0.36,1.8,0.2,Moderate
+2018-01-30 22:45:00,Arsenal,Swansea City,0,Loss,1,3,74,9,4,92,0.44,1.6,0.4,Very High
+2018-02-03 20:30:00,Arsenal,Everton  ,1,Win,5,1,58,15,7,85,0.47,2.6,0.4,High
+2018-02-10 15:30:00,Arsenal,Tottenham,0,Loss,0,1,50,6,1,81,0.17,2.4,0.6,Moderate
+2018-02-15 21:00:00,Arsenal,Östersunds FK,0,Win,3,0,61,17,6,91,0.35,2.2,0.6,High
+2018-02-22 23:05:00,Arsenal,Östersunds FK  ,1,Loss,1,2,56,15,6,84,0.4,2.0,0.6,High
+2018-02-25 19:30:00,Arsenal,Manchester City,0,Loss,0,3,44,5,2,75,0.4,1.8,0.4,Moderate
+2018-03-01 22:45:00,Arsenal,Manchester City  ,1,Loss,0,3,46,10,5,79,0.5,0.8,0.4,Moderate
+2018-03-04 16:30:00,Arsenal,Brighton & Hove Albion,0,Loss,1,2,68,15,7,84,0.47,1.0,0.2,High
+2018-03-08 21:00:00,Arsenal,Milan,0,Win,2,0,49,8,4,82,0.5,0.8,0.2,Moderate
+2018-03-11 16:30:00,Arsenal,Watford  ,1,Win,3,0,60,11,7,83,0.64,1.2,0.2,High
+2018-03-15 23:05:00,Arsenal,Milan  ,1,Win,3,1,58,17,9,88,0.53,1.8,0.4,High
+2018-04-01 15:30:00,Arsenal,Stoke City  ,1,Win,3,0,70,24,11,85,0.46,2.4,0.6,High
+2018-04-05 22:05:00,Arsenal,CSKA Moscow  ,1,Win,4,1,57,18,9,84,0.5,3.0,0.8,High
+2018-04-08 16:15:00,Arsenal,Southampton  ,1,Win,3,2,65,13,7,85,0.54,3.2,1.0,High
+2018-04-12 22:05:00,Arsenal,CSKA Moscow,0,Draw,2,2,47,10,4,79,0.4,3.0,1.0,Moderate
+2018-04-15 15:30:00,Arsenal,Newcastle United,0,Loss,1,2,72,15,3,85,0.2,2.6,0.8,Very High
+2018-04-22 15:30:00,Arsenal,West Ham United  ,1,Win,4,1,68,20,8,88,0.4,2.8,0.6,High
+2018-04-26 22:05:00,Arsenal,Atletico Madrid  ,1,Draw,1,1,76,28,8,89,0.29,2.2,0.6,Very High
+2018-04-29 18:30:00,Arsenal,Manchester United,0,Loss,1,2,41,8,3,82,0.38,1.8,0.4,Moderate
+2018-05-03 22:05:00,Arsenal,Atletico Madrid,0,Loss,0,1,55,7,1,81,0.14,1.4,0.2,Moderate
+2018-05-06 18:30:00,Arsenal,Burnley  ,1,Win,5,0,64,16,8,89,0.5,2.2,0.2,High
+2018-05-09 21:45:00,Arsenal,Leicester City,0,Loss,1,3,60,14,7,81,0.5,1.6,0.4,High
+2018-05-13 17:00:00,Arsenal,Huddersfield Town,0,Win,1,0,55,9,4,80,0.44,1.6,0.2,Moderate
+2018-07-14 17:00:00,Arsenal,Boreham Wood,0,Win,8,0,76,19,10,91,0.53,3.0,0.4,Very High
+2018-07-26 14:35:00,Arsenal,Atletico Madrid,0,Draw,1,1,61,14,6,89,0.43,3.2,0.6,High
+2018-07-28 14:35:00,Arsenal,Paris Saint-Germain  ,1,Win,5,1,56,15,11,90,0.73,3.2,0.6,High
+2018-08-01 22:05:00,Arsenal,Chelsea  ,1,Draw,1,1,54,17,5,82,0.29,3.2,0.6,Moderate
+2018-08-04 21:00:00,Arsenal,Lazio  ,1,Win,2,0,62,14,7,92,0.5,3.4,0.6,High
+2018-08-12 18:00:00,Arsenal,Manchester City  ,1,Loss,0,2,42,9,3,80,0.33,1.8,0.6,Moderate
+2018-08-18 19:30:00,Arsenal,Chelsea,0,Loss,2,3,38,15,6,82,0.4,2.0,0.4,Low
+2018-08-25 17:00:00,Arsenal,West Ham United  ,1,Win,3,1,62,17,10,85,0.59,1.6,0.4,High
+2018-09-02 15:30:00,Arsenal,Cardiff City,0,Win,3,2,72,17,11,84,0.65,2.0,0.4,Very High
+2018-09-15 17:00:00,Arsenal,Newcastle United,0,Win,2,1,64,12,2,84,0.17,2.0,0.6,High
+2018-09-20 22:00:00,Arsenal,Vorskla Poltava  ,1,Win,4,2,68,15,5,89,0.33,2.8,0.6,High
+2018-09-23 18:00:00,Arsenal,Everton  ,1,Win,2,0,62,9,5,83,0.56,2.8,0.8,High
+2018-09-26 21:45:00,Arsenal,Brentford  ,1,Win,3,1,51,13,6,86,0.46,2.8,1.0,Moderate
+2018-09-29 17:00:00,Arsenal,Watford  ,1,Win,2,0,64,9,2,82,0.22,2.6,1.0,High
+2018-10-04 19:55:00,Arsenal,Qarabağ Ağdam,0,Win,3,0,53,14,4,87,0.29,2.8,1.0,Moderate
+2018-10-07 14:00:00,Arsenal,Fulham,0,Win,5,1,51,9,7,79,0.78,3.0,1.0,Moderate
+2018-10-22 22:00:00,Arsenal,Leicester City  ,1,Win,3,1,69,19,6,86,0.32,3.2,1.0,High
+2018-10-25 19:55:00,Arsenal,Sporting Lizbon,0,Win,1,0,67,14,7,88,0.5,2.8,1.0,High
+2018-10-28 16:30:00,Arsenal,Crystal Palace,0,Draw,2,2,58,7,2,83,0.29,2.8,1.0,High
+2018-10-31 22:45:00,Arsenal,Blackpool  ,1,Win,2,1,63,12,2,81,0.17,2.6,0.8,High
+2018-11-03 20:30:00,Arsenal,Liverpool  ,1,Draw,1,1,62,12,4,85,0.33,1.8,0.8,High
+2018-11-08 23:00:00,Arsenal,Sporting Lizbon  ,1,Draw,0,0,71,14,2,88,0.14,1.2,0.6,Very High
+2018-11-11 19:30:00,Arsenal,Wolverhampton  ,1,Draw,1,1,72,10,3,87,0.3,1.2,0.4,Very High
+2018-11-25 16:30:00,Arsenal,Bournemouth,0,Win,2,1,59,20,4,81,0.2,1.2,0.2,High
+2018-11-29 20:55:00,Arsenal,Vorskla Poltava,0,Win,3,0,57,13,9,88,0.69,1.4,0.4,High
+2018-12-02 17:05:00,Arsenal,Tottenham  ,1,Win,4,2,59,22,7,85,0.32,2.0,0.4,High
+2018-12-05 23:00:00,Arsenal,Manchester United,0,Draw,2,2,55,9,4,82,0.44,2.4,0.6,Moderate
+2018-12-08 18:00:00,Arsenal,Huddersfield Town  ,1,Win,1,0,62,14,2,81,0.14,2.4,0.6,High
+2018-12-13 23:00:00,Arsenal,Qarabağ Ağdam  ,1,Win,1,0,67,11,4,90,0.36,2.2,0.8,High
+2018-12-16 16:30:00,Arsenal,Southampton,0,Loss,2,3,66,13,4,86,0.31,2.0,0.8,High
+2018-12-19 22:45:00,Arsenal,Tottenham  ,1,Loss,0,2,55,14,2,78,0.14,1.2,0.6,Moderate
+2018-12-22 15:30:00,Arsenal,Burnley  ,1,Win,3,1,60,11,6,86,0.55,1.4,0.4,High
+2018-12-26 20:15:00,Arsenal,Brighton & Hove Albion,0,Draw,1,1,68,7,4,89,0.57,1.4,0.6,High
+2018-12-29 20:30:00,Arsenal,Liverpool,0,Loss,1,5,52,8,2,84,0.25,1.4,0.4,Moderate
+2019-01-01 18:00:00,Arsenal,Fulham  ,1,Win,4,1,60,16,9,79,0.56,4.0,0.2,High
+2019-01-05 20:30:00,Arsenal,Blackpool,0,Win,3,0,58,15,6,83,0.4,3.5,0.4,High
+2019-01-12 15:30:00,Arsenal,West Ham United,0,Loss,0,1,59,11,2,86,0.18,2.33,0.6,High
+2019-01-19 20:30:00,Arsenal,Chelsea  ,1,Win,2,0,36,13,5,75,0.38,2.25,0.4,Low
+2019-01-25 22:55:00,Arsenal,Manchester United  ,1,Loss,1,3,63,13,5,86,0.38,2.0,0.6,High
+2019-02-03 19:30:00,Arsenal,Manchester City,0,Loss,1,3,41,4,2,78,0.5,1.4,0.6,Moderate
+2019-02-09 18:00:00,Arsenal,Huddersfield Town,0,Win,2,1,45,9,4,72,0.44,1.2,0.4,Moderate
+2019-02-14 20:55:00,Arsenal,BATE Borisov,0,Loss,0,1,77,16,4,87,0.25,1.2,0.4,Very High
+2019-02-21 20:55:00,Arsenal,BATE Borisov  ,1,Win,3,0,68,22,8,87,0.36,1.4,0.4,High
+2019-02-24 17:05:00,Arsenal,Southampton  ,1,Win,2,0,62,12,4,82,0.33,1.6,0.4,High
+2019-02-27 22:45:00,Arsenal,Bournemouth  ,1,Win,5,1,65,16,7,89,0.44,2.4,0.6,High
+2019-03-02 15:30:00,Arsenal,Tottenham,0,Draw,1,1,40,9,4,63,0.44,2.2,0.8,Low
+2019-03-07 20:55:00,Arsenal,Rennes,0,Loss,1,3,49,12,4,80,0.33,2.4,0.6,Moderate
+2019-03-10 19:30:00,Arsenal,Manchester United  ,1,Win,2,0,46,14,3,76,0.21,2.2,0.6,Moderate
+2019-03-14 23:00:00,Arsenal,Rennes  ,1,Win,3,0,55,12,4,75,0.33,2.4,0.6,Moderate
+2019-04-01 22:00:00,Arsenal,Newcastle United  ,1,Win,2,0,71,7,4,86,0.57,1.8,0.6,Very High
+2019-04-07 16:05:00,Arsenal,Everton,0,Loss,0,1,57,7,2,80,0.29,1.6,0.6,High
+2019-04-11 22:00:00,Arsenal,Napoli  ,1,Win,2,0,42,16,7,79,0.44,1.8,0.6,Moderate
+2019-04-15 22:00:00,Arsenal,Watford,0,Win,1,0,66,19,5,87,0.26,1.6,0.8,High
+2019-04-18 22:00:00,Arsenal,Napoli,0,Win,1,0,30,7,4,66,0.57,1.2,0.8,Low
+2019-04-21 18:00:00,Arsenal,Crystal Palace  ,1,Loss,2,3,73,12,5,89,0.42,1.2,0.8,Very High
+2019-04-24 21:45:00,Arsenal,Wolverhampton,0,Loss,1,3,70,11,1,89,0.09,1.4,0.6,High
+2019-04-28 14:00:00,Arsenal,Leicester City,0,Loss,0,3,33,6,1,64,0.17,1.0,0.6,Low
+2019-05-02 22:00:00,Arsenal,Valencia  ,1,Win,3,1,58,15,6,83,0.4,1.4,0.4,High
+2019-05-05 18:30:00,Arsenal,Brighton & Hove Albion  ,1,Draw,1,1,70,20,8,87,0.4,1.4,0.4,High
+2019-05-09 22:00:00,Arsenal,Valencia,0,Win,4,2,44,9,5,77,0.56,1.8,0.2,Moderate
+2019-05-12 17:00:00,Arsenal,Burnley,0,Win,3,1,60,17,6,86,0.35,2.2,0.4,High
+2019-05-29 22:00:00,Arsenal,Chelsea,0,Loss,1,4,50,16,2,86,0.12,2.4,0.6,Moderate
+2019-07-16 04:00:00,Arsenal,Colorado Rapids,0,Win,3,0,69,18,5,91,0.28,2.4,0.6,High
+2019-07-18 06:00:00,Arsenal,Bayern München  ,1,Win,2,1,49,17,5,86,0.29,2.6,0.6,Moderate
+2019-07-21 01:00:00,Arsenal,Fiorentina  ,1,Win,3,0,59,12,5,88,0.42,2.4,0.8,High
+2019-07-24 02:00:00,Arsenal,Real Madrid,0,Draw,2,2,51,19,8,90,0.42,2.2,0.8,Moderate
+2019-07-25 17:15:00,Arsenal,Lyon  ,1,Loss,1,3,56,21,5,80,0.24,2.2,0.6,High
+2019-07-29 19:00:00,Arsenal,Lyon  ,1,Loss,1,2,56,12,2,81,0.17,1.8,0.6,High
+2019-07-31 20:30:00,Arsenal,Angers,0,Draw,1,1,56,16,4,90,0.25,1.6,0.4,High
+2019-08-04 21:00:00,Arsenal,Barcelona,0,Loss,1,3,48,10,4,79,0.4,1.2,0.2,Moderate
+2019-08-06 20:30:00,Arsenal,Barcelona,0,Loss,1,2,48,7,2,80,0.29,1.0,0.0,Moderate
+2019-08-11 16:00:00,Arsenal,Newcastle United,0,Win,1,0,62,8,2,85,0.25,1.0,0.0,High
+2019-08-17 14:30:00,Arsenal,Burnley  ,1,Win,2,1,68,15,9,84,0.6,1.2,0.2,High
+2019-08-24 19:30:00,Arsenal,Liverpool,0,Loss,1,3,48,9,3,87,0.33,1.2,0.4,Moderate
+2019-09-01 18:30:00,Arsenal,Tottenham  ,1,Draw,2,2,55,26,8,84,0.31,1.4,0.4,Moderate
+2019-09-19 19:55:00,Arsenal,Eintracht Frankfurt,0,Win,3,0,44,16,6,72,0.38,1.8,0.4,Moderate
+2019-09-22 18:30:00,Arsenal,Aston Villa  ,1,Win,3,2,58,21,6,85,0.29,2.2,0.6,High
+2019-09-24 21:45:00,Arsenal,Nottingham Forest  ,1,Win,5,0,68,27,8,91,0.3,2.8,0.6,High
+2019-09-30 22:00:00,Arsenal,Manchester United,0,Draw,1,1,45,10,5,78,0.5,2.8,0.6,Moderate
+2019-10-03 22:00:00,Arsenal,Standard Liege  ,1,Win,4,0,62,26,7,90,0.27,3.2,0.6,High
+2019-10-06 16:00:00,Arsenal,Bournemouth  ,1,Win,1,0,52,12,2,75,0.17,2.8,0.8,Moderate
+2019-10-21 22:00:00,Arsenal,Sheffield United,0,Loss,0,1,69,9,3,87,0.33,2.2,0.8,High
+2019-10-24 22:00:00,Arsenal,Vitoria Guimaraes  ,1,Win,3,2,67,16,5,84,0.31,1.8,0.6,High
+2019-10-27 19:30:00,Arsenal,Crystal Palace  ,1,Draw,2,2,56,15,6,82,0.4,2.0,0.6,High
+2019-10-30 22:30:00,Arsenal,Liverpool,0,Draw,5,5,34,13,7,72,0.54,2.2,0.6,Low
+2019-11-02 18:00:00,Arsenal,Wolverhampton  ,1,Draw,1,1,58,10,4,86,0.4,2.2,0.4,High
+2019-11-06 18:50:00,Arsenal,Vitoria Guimaraes,0,Draw,1,1,64,8,1,88,0.12,2.4,0.2,High
+2019-11-09 20:30:00,Arsenal,Leicester City,0,Loss,0,2,50,8,1,84,0.12,1.8,0.2,Moderate
+2019-11-23 18:00:00,Arsenal,Southampton  ,1,Draw,2,2,61,12,5,83,0.42,1.8,0.0,High
+2019-11-28 23:00:00,Arsenal,Eintracht Frankfurt  ,1,Loss,1,2,58,11,6,79,0.55,1.0,0.0,High
+2019-12-01 17:00:00,Arsenal,Norwich City,0,Draw,2,2,60,16,7,85,0.44,1.2,0.0,High
+2019-12-05 23:15:00,Arsenal,Brighton & Hove Albion  ,1,Loss,1,2,49,12,5,84,0.42,1.2,0.0,Moderate
+2019-12-09 23:00:00,Arsenal,West Ham United,0,Win,3,1,64,10,3,87,0.3,1.8,0.0,High
+2019-12-12 20:55:00,Arsenal,Standard Liege,0,Draw,2,2,58,15,6,84,0.4,1.8,0.2,High
+2019-12-15 19:30:00,Arsenal,Manchester City  ,1,Loss,0,3,42,6,1,87,0.17,1.6,0.2,Moderate
+2019-12-21 15:30:00,Arsenal,Everton,0,Draw,0,0,57,6,2,83,0.33,1.2,0.2,High
+2019-12-26 18:00:00,Arsenal,Bournemouth,0,Draw,1,1,60,17,2,87,0.12,1.2,0.2,High
+2019-12-29 17:00:00,Arsenal,Chelsea  ,1,Loss,1,2,42,7,2,79,0.29,0.8,0.2,Moderate
+2020-01-01 23:00:00,Arsenal,Manchester United  ,1,Win,2,0,49,10,4,85,0.4,2.0,0.0,Moderate
+2020-01-06 22:56:00,Arsenal,Leeds United  ,1,Win,1,0,41,16,5,73,0.31,1.5,0.2,Moderate
+2020-01-11 15:30:00,Arsenal,Crystal Palace,0,Draw,1,1,57,7,4,78,0.57,1.33,0.4,High
+2020-01-18 18:00:00,Arsenal,Sheffield United  ,1,Draw,1,1,61,11,4,81,0.36,1.25,0.4,High
+2020-01-21 23:15:00,Arsenal,Chelsea,0,Draw,2,2,41,2,2,78,1.0,1.4,0.4,Moderate
+2020-01-27 23:00:00,Arsenal,Bournemouth,0,Win,2,1,59,7,3,85,0.43,1.4,0.4,High
+2020-02-02 17:00:00,Arsenal,Burnley,0,Draw,0,0,57,13,2,81,0.15,1.2,0.4,High
+2020-02-16 19:30:00,Arsenal,Newcastle United  ,1,Win,4,0,68,15,7,91,0.47,1.8,0.2,High
+2020-02-20 23:00:00,Arsenal,Olympiakos,0,Win,1,0,49,12,3,86,0.25,1.8,0.4,Moderate
+2020-02-23 19:30:00,Arsenal,Everton  ,1,Win,3,2,51,9,4,86,0.44,2.0,0.6,Moderate
+2020-02-27 23:00:00,Arsenal,Olympiakos  ,1,Loss,1,2,60,19,4,89,0.21,1.8,0.8,High
+2020-03-02 22:45:00,Arsenal,Portsmouth,0,Win,2,0,73,15,4,88,0.27,2.2,0.6,Very High
+2020-03-07 18:00:00,Arsenal,West Ham United  ,1,Win,1,0,69,9,2,85,0.22,1.6,0.8,High
+2020-06-17 22:15:00,Arsenal,Manchester City,0,Loss,0,3,30,2,0,83,0.0,1.4,0.8,Low
+2020-06-20 17:00:00,Arsenal,Brighton & Hove Albion,0,Loss,1,2,59,13,6,89,0.46,1.0,0.6,High
+2020-06-25 20:00:00,Arsenal,Southampton,0,Win,2,0,47,10,5,76,0.5,1.2,0.4,Moderate
+2020-06-28 15:00:00,Arsenal,Sheffield United,0,Win,2,1,59,10,3,79,0.3,1.2,0.6,High
+2020-07-01 20:00:00,Arsenal,Norwich City  ,1,Win,4,0,52,13,8,85,0.62,1.8,0.6,Moderate
+2020-07-04 19:30:00,Arsenal,Wolverhampton,0,Win,2,0,48,8,5,82,0.62,2.2,0.6,Moderate
+2020-07-07 22:15:00,Arsenal,Leicester City  ,1,Draw,1,1,38,11,7,69,0.64,2.2,0.8,Low
+2020-07-12 18:30:00,Arsenal,Tottenham,0,Loss,1,2,63,13,4,89,0.31,2.0,0.8,High
+2020-07-15 22:15:00,Arsenal,Liverpool  ,1,Win,2,1,31,3,2,64,0.67,2.0,0.6,Low
+2020-07-18 21:45:00,Arsenal,Manchester City  ,1,Win,2,0,29,4,4,72,1.0,1.6,0.6,Low
+2020-07-21 22:15:00,Arsenal,Aston Villa,0,Loss,0,1,69,7,0,88,0.0,1.2,0.6,High
+2020-07-26 18:00:00,Arsenal,Watford  ,1,Win,3,2,51,13,5,83,0.38,1.6,0.4,Moderate
+2020-08-01 19:30:00,Arsenal,Chelsea  ,1,Win,2,1,40,11,3,78,0.27,1.8,0.6,Low
+2020-08-25 20:00:00,Arsenal,Milton Keynes Dons,0,Win,4,1,70,14,8,85,0.57,2.2,0.8,High
+2020-08-29 18:30:00,Arsenal,Liverpool  ,1,Draw,1,1,41,8,2,80,0.25,2.0,0.8,Moderate
+2020-09-12 14:30:00,Arsenal,Fulham,0,Win,3,0,54,13,6,90,0.46,2.6,0.6,Moderate
+2020-09-19 22:00:00,Arsenal,West Ham United  ,1,Win,2,1,63,7,3,86,0.43,2.4,0.8,High
+2020-09-23 21:45:00,Arsenal,Leicester City,0,Win,2,0,51,10,4,83,0.4,2.4,0.8,Moderate
+2020-09-28 22:00:00,Arsenal,Liverpool,0,Loss,1,3,34,4,3,76,0.75,1.8,0.8,Low
+2020-10-01 21:45:00,Arsenal,Liverpool,0,Draw,0,0,44,6,2,75,0.33,1.6,0.6,Moderate
+2020-10-04 16:00:00,Arsenal,Sheffield United  ,1,Win,2,1,64,6,5,89,0.83,1.4,0.6,High
+2020-10-17 19:30:00,Arsenal,Manchester City,0,Loss,0,1,42,11,3,85,0.27,1.0,0.6,Moderate
+2020-10-22 19:55:00,Arsenal,Rapid Wien,0,Win,2,1,67,11,4,86,0.36,1.0,0.4,High
+2020-10-25 22:15:00,Arsenal,Leicester City  ,1,Loss,0,1,56,12,4,86,0.33,0.8,0.4,High
+2020-10-29 23:00:00,Arsenal,Dundalk  ,1,Win,3,0,62,25,6,92,0.24,1.4,0.4,High
+2020-11-01 19:30:00,Arsenal,Manchester United,0,Win,1,0,47,7,2,86,0.29,1.2,0.6,Moderate
+2020-11-05 23:00:00,Arsenal,Molde  ,1,Win,4,1,58,17,5,89,0.29,2.0,0.6,High
+2020-11-08 22:15:00,Arsenal,Aston Villa  ,1,Loss,0,3,59,13,2,85,0.15,1.6,0.8,High
+2020-11-22 19:30:00,Arsenal,Leeds United,0,Draw,0,0,34,9,2,71,0.22,1.6,0.6,Low
+2020-11-26 20:55:00,Arsenal,Molde,0,Win,3,0,50,19,8,86,0.42,1.6,0.6,Moderate
+2020-11-29 22:15:00,Arsenal,Wolverhampton  ,1,Loss,1,2,56,13,2,85,0.15,1.6,0.6,High
+2020-12-03 23:00:00,Arsenal,Rapid Wien  ,1,Win,4,1,71,22,11,87,0.5,1.6,0.4,Very High
+2020-12-06 19:30:00,Arsenal,Tottenham,0,Loss,0,2,70,11,2,87,0.18,1.6,0.4,High
+2020-12-10 20:55:00,Arsenal,Dundalk,0,Win,4,2,52,17,8,90,0.47,2.4,0.4,Moderate
+2020-12-13 22:15:00,Arsenal,Burnley  ,1,Loss,0,1,65,18,6,83,0.33,1.8,0.6,High
+2020-12-16 21:00:00,Arsenal,Southampton  ,1,Draw,1,1,35,9,4,77,0.44,1.8,0.4,Low
+2020-12-19 20:30:00,Arsenal,Everton,0,Loss,1,2,58,13,2,89,0.15,1.2,0.4,High
+2020-12-22 23:00:00,Arsenal,Manchester City  ,1,Loss,1,4,43,6,2,80,0.33,1.4,0.2,Moderate
+2020-12-26 20:30:00,Arsenal,Chelsea  ,1,Win,3,1,39,15,7,70,0.47,1.2,0.2,Low
+2020-12-29 21:00:00,Arsenal,Brighton & Hove Albion,0,Win,1,0,50,11,3,86,0.27,1.4,0.2,Moderate
+2021-01-02 23:00:00,Arsenal,West Bromwich,0,Win,4,0,62,21,12,83,0.57,4.0,0.4,High
+2021-01-09 20:30:00,Arsenal,Newcastle United  ,1,Win,2,0,61,25,9,89,0.36,3.0,0.6,High
+2021-01-14 23:00:00,Arsenal,Crystal Palace  ,1,Draw,0,0,67,11,4,87,0.36,2.0,0.8,High
+2021-01-18 23:00:00,Arsenal,Newcastle United  ,1,Win,3,0,66,20,6,90,0.3,2.25,0.8,High
+2021-01-23 15:15:00,Arsenal,Southampton,0,Loss,0,1,62,11,2,83,0.18,1.8,0.8,High
+2021-01-26 23:15:00,Arsenal,Southampton,0,Win,3,1,42,9,5,77,0.56,1.6,0.6,Moderate
+2021-01-30 20:30:00,Arsenal,Manchester United  ,1,Draw,0,0,43,17,3,81,0.18,1.2,0.6,Moderate
+2021-02-02 21:00:00,Arsenal,Wolverhampton,0,Loss,1,2,45,9,3,89,0.33,1.4,0.4,Moderate
+2021-02-06 15:30:00,Arsenal,Aston Villa,0,Loss,0,1,66,14,3,87,0.21,0.8,0.4,High
+2021-02-14 19:30:00,Arsenal,Leeds United  ,1,Win,4,2,46,13,5,76,0.38,1.6,0.2,Moderate
+2021-02-18 23:00:00,Arsenal,Benfica,0,Draw,1,1,59,7,2,88,0.29,1.2,0.4,High
+2021-02-21 19:30:00,Arsenal,Manchester City  ,1,Loss,0,1,45,7,1,85,0.14,1.2,0.2,Moderate
+2021-02-25 20:55:00,Arsenal,Benfica  ,1,Win,3,2,53,10,5,89,0.5,1.6,0.2,Moderate
+2021-02-28 15:00:00,Arsenal,Leicester City,0,Win,3,1,56,12,4,83,0.33,2.2,0.4,High
+2021-03-06 15:30:00,Arsenal,Burnley,0,Draw,1,1,59,15,3,82,0.2,1.6,0.6,High
+2021-03-11 23:00:00,Arsenal,Olympiakos,0,Win,3,1,59,18,8,89,0.44,2.0,0.4,High
+2021-03-14 19:30:00,Arsenal,Tottenham  ,1,Win,2,1,53,13,3,87,0.23,2.4,0.6,Moderate
+2021-03-18 20:55:00,Arsenal,Olympiakos  ,1,Loss,0,1,46,12,5,81,0.42,1.8,0.8,Moderate
+2021-03-21 18:00:00,Arsenal,West Ham United,0,Draw,3,3,63,16,7,87,0.44,1.8,0.6,High
+2021-04-03 22:00:00,Arsenal,Liverpool  ,1,Loss,0,3,36,3,2,76,0.67,1.6,0.4,Low
+2021-04-08 22:00:00,Arsenal,Slavia Prag  ,1,Draw,1,1,54,11,2,81,0.18,1.2,0.4,Moderate
+2021-04-11 21:00:00,Arsenal,Sheffield United,0,Win,3,0,55,14,5,89,0.36,1.4,0.2,Moderate
+2021-04-15 22:00:00,Arsenal,Slavia Prag,0,Win,4,0,39,7,5,82,0.71,2.2,0.2,Low
+2021-04-18 15:30:00,Arsenal,Fulham  ,1,Draw,1,1,70,18,5,88,0.28,1.8,0.4,High
+2021-04-23 22:00:00,Arsenal,Everton  ,1,Loss,0,1,59,14,3,92,0.21,1.8,0.4,High
+2021-04-29 22:00:00,Arsenal,Villarreal,0,Loss,1,2,53,9,2,85,0.22,1.8,0.4,Moderate
+2021-05-02 16:00:00,Arsenal,Newcastle United,0,Win,2,0,61,19,5,91,0.26,1.6,0.4,High
+2021-05-06 22:00:00,Arsenal,Villarreal  ,1,Draw,0,0,56,14,1,86,0.07,0.8,0.4,High
+2021-05-09 21:00:00,Arsenal,West Bromwich  ,1,Win,3,1,66,15,7,86,0.47,1.2,0.2,High
+2021-05-12 22:15:00,Arsenal,Chelsea,0,Win,1,0,32,5,2,79,0.4,1.4,0.4,Low
+2021-05-19 21:00:00,Arsenal,Crystal Palace,0,Win,3,1,69,6,3,87,0.5,1.8,0.6,High
+2021-05-23 18:00:00,Arsenal,Brighton & Hove Albion  ,1,Win,2,0,54,16,5,88,0.31,1.8,0.8,Moderate
+2021-07-13 20:00:00,Arsenal,Hibernian,0,Loss,1,2,65,19,5,89,0.26,2.0,0.8,High
+2021-07-17 16:00:00,Arsenal,Rangers,0,Draw,2,2,61,19,9,90,0.47,1.8,0.8,High
+2021-08-01 17:00:00,Arsenal,Chelsea  ,1,Loss,1,2,44,14,5,87,0.36,1.8,0.6,Moderate
+2021-08-08 16:00:00,Arsenal,Tottenham,0,Loss,0,1,48,11,2,88,0.18,1.2,0.4,Moderate
+2021-08-13 22:00:00,Arsenal,Brentford,0,Loss,0,2,65,22,4,86,0.18,0.8,0.2,High
+2021-08-22 18:30:00,Arsenal,Chelsea  ,1,Loss,0,2,35,6,3,79,0.5,0.6,0.0,Low
+2021-08-25 22:00:00,Arsenal,West Bromwich,0,Win,6,0,74,14,9,88,0.64,1.4,0.0,Very High
+2021-08-28 14:30:00,Arsenal,Manchester City,0,Loss,0,5,20,1,0,68,0.0,1.2,0.2,Low
+2021-09-11 17:00:00,Arsenal,Norwich City  ,1,Win,1,0,52,30,7,84,0.23,1.4,0.2,Moderate
+2021-09-18 17:00:00,Arsenal,Burnley,0,Win,1,0,55,13,3,80,0.23,1.6,0.4,Moderate
+2021-09-22 21:45:00,Arsenal,AFC Wimbledon  ,1,Win,3,0,62,19,5,88,0.26,2.2,0.6,High
+2021-09-26 18:30:00,Arsenal,Tottenham  ,1,Win,3,1,47,12,7,83,0.58,1.6,0.8,Moderate
+2021-10-02 19:30:00,Arsenal,Brighton & Hove Albion,0,Draw,0,0,42,8,2,75,0.25,1.6,0.8,Moderate
+2021-10-18 22:00:00,Arsenal,Crystal Palace  ,1,Draw,2,2,54,17,6,87,0.35,1.8,0.8,Moderate
+2021-10-22 22:00:00,Arsenal,Aston Villa  ,1,Win,3,1,54,22,9,81,0.41,2.2,0.6,Moderate
+2021-10-26 21:45:00,Arsenal,Leeds United  ,1,Win,2,0,45,14,4,81,0.29,2.0,0.6,Moderate
+2021-10-30 14:30:00,Arsenal,Leicester City,0,Win,2,0,36,9,5,77,0.56,1.8,0.6,Low
+2021-11-07 17:00:00,Arsenal,Watford  ,1,Win,1,0,61,14,6,84,0.43,2.0,0.6,High
+2021-11-20 20:30:00,Arsenal,Liverpool,0,Loss,0,4,38,5,3,81,0.6,1.6,0.8,Low
+2021-11-27 15:30:00,Arsenal,Newcastle United  ,1,Win,2,0,66,24,6,87,0.25,1.4,0.8,High
+2021-12-02 23:15:00,Arsenal,Manchester United,0,Loss,2,3,56,17,8,84,0.47,1.4,0.8,High
+2021-12-06 23:00:00,Arsenal,Everton,0,Loss,1,2,64,10,3,83,0.3,1.2,0.6,High
+2021-12-11 18:00:00,Arsenal,Southampton  ,1,Win,3,0,61,15,5,80,0.33,1.6,0.4,High
+2021-12-15 23:00:00,Arsenal,West Ham United  ,1,Win,2,0,56,21,8,84,0.38,2.0,0.4,High
+2021-12-18 20:30:00,Arsenal,Leeds United,0,Win,4,1,49,21,12,78,0.57,2.4,0.6,Moderate
+2021-12-21 22:45:00,Arsenal,Sunderland  ,1,Win,5,1,68,19,10,91,0.53,3.0,0.6,High
+2021-12-26 18:00:00,Arsenal,Norwich City,0,Win,5,0,65,16,6,84,0.38,3.8,0.8,High
+2022-01-01 15:30:00,Arsenal,Manchester City  ,1,Loss,1,2,29,7,2,72,0.29,1.0,1.0,Low
+2022-01-09 20:10:00,Arsenal,Nottingham Forest,0,Loss,0,1,67,10,0,85,0.0,0.5,0.8,High
+2022-01-13 22:45:00,Arsenal,Liverpool,0,Draw,0,0,22,3,1,49,0.33,0.33,0.6,Low
+2022-01-20 22:45:00,Arsenal,Liverpool  ,1,Loss,0,2,46,7,2,81,0.29,0.25,0.4,Moderate
+2022-01-23 17:00:00,Arsenal,Burnley  ,1,Draw,0,0,76,20,5,88,0.25,0.2,0.2,Very High
+2022-02-10 22:45:00,Arsenal,Wolverhampton,0,Win,1,0,42,12,2,76,0.17,0.2,0.0,Moderate
+2022-02-19 18:00:00,Arsenal,Brentford  ,1,Win,2,1,66,24,8,86,0.33,0.6,0.2,High
+2022-02-24 22:45:00,Arsenal,Wolverhampton  ,1,Win,2,1,56,26,5,83,0.19,1.0,0.4,High
+2022-03-06 17:00:00,Arsenal,Watford,0,Win,3,2,57,16,4,84,0.25,1.6,0.6,High
+2022-03-13 19:30:00,Arsenal,Leicester City  ,1,Win,2,0,46,21,8,86,0.38,2.0,0.8,Moderate
+2022-03-16 23:15:00,Arsenal,Liverpool  ,1,Loss,0,2,48,9,2,81,0.22,1.8,1.0,Moderate
+2022-03-19 15:30:00,Arsenal,Aston Villa,0,Win,1,0,53,10,3,86,0.3,1.6,0.8,Moderate
+2022-04-04 22:00:00,Arsenal,Crystal Palace,0,Loss,0,3,69,12,3,86,0.25,1.2,0.8,High
+2022-04-09 17:00:00,Arsenal,Brighton & Hove Albion  ,1,Loss,1,2,65,20,4,83,0.2,0.8,0.6,High
+2022-04-16 17:00:00,Arsenal,Southampton,0,Loss,0,1,76,23,6,89,0.26,0.4,0.4,Very High
+2022-04-20 21:45:00,Arsenal,Chelsea,0,Win,4,2,32,14,4,76,0.29,1.2,0.2,Low
+2022-04-23 14:30:00,Arsenal,Manchester United  ,1,Win,3,1,55,14,7,85,0.5,1.6,0.4,Moderate
+2022-05-01 18:30:00,Arsenal,West Ham United,0,Win,2,1,43,13,7,83,0.54,2.0,0.4,Moderate
+2022-05-08 16:00:00,Arsenal,Leeds United  ,1,Win,2,1,63,19,9,90,0.47,2.2,0.6,High
+2022-05-12 21:45:00,Arsenal,Tottenham,0,Loss,0,3,42,9,5,85,0.56,2.2,0.8,Moderate
+2022-05-16 22:00:00,Arsenal,Newcastle United,0,Loss,0,2,49,11,2,78,0.18,1.4,0.8,Moderate
+2022-05-22 18:00:00,Arsenal,Everton  ,1,Win,5,1,74,26,9,90,0.35,1.8,0.6,Very High
+2022-07-08 18:30:00,Arsenal,Nürnberg,0,Win,5,3,64,15,6,92,0.4,2.4,0.6,High
+2022-07-17 02:00:00,Arsenal,Everton  ,1,Win,2,0,59,12,4,90,0.33,2.4,0.6,High
+2022-07-21 03:30:00,Arsenal,Orlando City,0,Win,3,1,57,20,12,90,0.6,3.0,0.6,High
+2022-07-24 03:00:00,Arsenal,Chelsea  ,1,Win,4,0,46,15,7,87,0.47,3.8,0.8,Moderate
+2022-07-30 14:30:00,Arsenal,Sevilla  ,1,Win,6,0,58,19,11,92,0.58,4.0,1.0,High
+2022-08-05 22:00:00,Arsenal,Crystal Palace,0,Win,2,0,44,10,2,82,0.2,3.4,1.0,Moderate
+2022-08-13 17:00:00,Arsenal,Leicester City  ,1,Win,4,2,50,19,7,84,0.37,3.8,1.0,Moderate
+2022-08-20 19:30:00,Arsenal,Bournemouth,0,Win,3,0,58,14,6,89,0.43,3.8,1.0,High
+2022-08-27 19:30:00,Arsenal,Fulham  ,1,Win,2,1,72,22,8,86,0.36,3.4,1.0,Very High
+2022-08-31 21:30:00,Arsenal,Aston Villa  ,1,Win,2,1,59,22,9,85,0.41,2.6,1.0,High
+2022-09-04 18:30:00,Arsenal,Manchester United,0,Loss,1,3,60,16,3,83,0.19,2.4,1.0,High
+2022-09-08 19:45:00,Arsenal,Zürich,0,Win,2,1,70,18,8,88,0.44,2.0,0.8,High
+2022-09-18 14:00:00,Arsenal,Brentford,0,Win,3,0,64,13,7,86,0.54,2.0,0.8,High
+2022-10-01 14:30:00,Arsenal,Tottenham  ,1,Win,3,1,65,22,9,90,0.41,2.2,0.8,High
+2022-10-06 22:00:00,Arsenal,Bodo / Glimt  ,1,Win,3,0,50,18,6,87,0.33,2.4,0.8,Moderate
+2022-10-09 18:30:00,Arsenal,Liverpool  ,1,Win,3,2,44,11,7,78,0.64,2.8,0.8,Moderate
+2022-10-13 19:45:00,Arsenal,Bodo / Glimt,0,Win,1,0,54,7,1,89,0.14,2.6,1.0,Moderate
+2022-10-16 16:00:00,Arsenal,Leeds United,0,Win,1,0,53,9,4,83,0.44,2.2,1.0,Moderate
+2022-10-20 20:00:00,Arsenal,PSV Eindhoven  ,1,Win,1,0,62,25,8,90,0.32,1.8,1.0,High
+2022-10-23 16:00:00,Arsenal,Southampton,0,Draw,1,1,59,12,3,86,0.25,1.4,1.0,High
+2022-10-27 19:45:00,Arsenal,PSV Eindhoven,0,Loss,0,2,70,15,3,86,0.2,0.8,0.8,High
+2022-10-30 17:00:00,Arsenal,Nottingham Forest  ,1,Win,5,0,69,24,10,89,0.42,1.6,0.6,High
+2022-11-03 23:00:00,Arsenal,Zürich  ,1,Win,1,0,56,17,4,78,0.24,1.6,0.6,High
+2022-11-06 15:00:00,Arsenal,Chelsea,0,Win,1,0,56,14,2,82,0.14,1.6,0.6,High
+2022-11-09 22:45:00,Arsenal,Brighton & Hove Albion  ,1,Loss,1,3,57,22,4,84,0.18,1.6,0.6,High
+2022-11-12 22:45:00,Arsenal,Wolverhampton,0,Win,2,0,63,14,4,89,0.29,2.0,0.6,High
+2022-12-08 18:30:00,Arsenal,Lyon  ,1,Win,3,0,47,19,8,89,0.42,1.6,0.8,Moderate
+2022-12-13 17:00:00,Arsenal,Milan  ,1,Win,2,1,53,9,2,85,0.22,1.8,0.8,Moderate
+2022-12-17 21:00:00,Arsenal,Juventus  ,1,Loss,0,2,75,19,2,91,0.11,1.6,0.8,Very High
+2022-12-26 23:00:00,Arsenal,West Ham United  ,1,Win,3,1,66,16,5,89,0.31,2.0,0.6,High
+2022-12-31 20:30:00,Arsenal,Brighton & Hove Albion,0,Win,4,2,32,14,7,73,0.5,2.4,0.8,Low
+2023-01-03 22:45:00,Arsenal,Newcastle United  ,1,Draw,0,0,67,17,4,86,0.24,0.0,0.8,High
+2023-01-09 23:00:00,Arsenal,Oxford United,0,Win,3,0,64,11,4,82,0.36,1.5,0.6,High
+2023-01-15 19:30:00,Arsenal,Tottenham,0,Win,2,0,49,14,5,84,0.36,1.67,0.6,Moderate
+2023-01-22 19:30:00,Arsenal,Manchester United  ,1,Win,3,2,57,25,5,81,0.2,2.0,0.8,High
+2023-01-27 23:00:00,Arsenal,Manchester City,0,Loss,0,1,46,5,2,81,0.4,1.6,0.8,Moderate
+2023-02-04 15:30:00,Arsenal,Everton,0,Loss,0,1,70,15,3,87,0.2,1.6,0.6,High
+2023-02-11 18:00:00,Arsenal,Brentford  ,1,Draw,1,1,69,23,7,86,0.3,1.2,0.6,High
+2023-02-15 22:30:00,Arsenal,Manchester City  ,1,Loss,1,3,64,10,1,83,0.1,1.0,0.4,High
+2023-02-18 15:30:00,Arsenal,Aston Villa,0,Win,4,2,67,20,5,86,0.25,1.2,0.2,High
+2023-02-25 18:00:00,Arsenal,Leicester City,0,Win,1,0,66,10,2,82,0.2,1.4,0.2,High
+2023-03-01 22:45:00,Arsenal,Everton  ,1,Win,4,0,73,15,5,88,0.33,2.2,0.4,Very High
+2023-03-04 18:00:00,Arsenal,Bournemouth  ,1,Win,3,2,80,31,9,89,0.29,2.6,0.6,Very High
+2023-03-09 20:45:00,Arsenal,Sporting CP,0,Draw,2,2,68,14,7,88,0.5,2.8,0.8,High
+2023-03-12 17:00:00,Arsenal,Fulham,0,Win,3,0,55,15,7,86,0.47,2.6,0.8,Moderate
+2023-03-16 23:00:00,Arsenal,Sporting CP  ,1,Draw,1,1,53,13,9,84,0.69,2.6,0.8,Moderate
+2023-03-19 17:00:00,Arsenal,Crystal Palace  ,1,Win,4,1,62,15,5,87,0.33,2.6,0.6,High
+2023-04-01 17:00:00,Arsenal,Leeds United  ,1,Win,4,1,67,13,6,86,0.46,2.8,0.6,High
+2023-04-09 18:30:00,Arsenal,Liverpool,0,Draw,2,2,41,9,5,77,0.56,2.8,0.6,Moderate
+2023-04-16 16:00:00,Arsenal,West Ham United,0,Draw,2,2,72,11,5,87,0.45,2.6,0.6,Very High
+2023-04-21 22:00:00,Arsenal,Southampton  ,1,Draw,3,3,74,25,6,86,0.24,3.0,0.4,Very High
+2023-04-26 22:00:00,Arsenal,Manchester City,0,Loss,1,4,48,8,2,85,0.25,2.4,0.4,Moderate
+2023-05-02 22:00:00,Arsenal,Chelsea  ,1,Win,3,1,55,16,10,87,0.62,2.2,0.2,Moderate
+2023-05-07 18:30:00,Arsenal,Newcastle United,0,Win,2,0,46,10,6,79,0.6,2.2,0.2,Moderate
+2023-05-14 18:30:00,Arsenal,Brighton & Hove Albion  ,1,Loss,0,3,41,14,2,77,0.14,1.8,0.4,Moderate
+2023-05-20 19:30:00,Arsenal,Nottingham Forest,0,Loss,0,1,82,11,3,89,0.27,1.2,0.4,Very High
+2023-05-28 18:30:00,Arsenal,Wolverhampton  ,1,Win,5,0,51,14,8,89,0.57,2.0,0.4,Moderate
+2023-07-13 20:00:00,Arsenal,Nürnberg,0,Draw,1,1,65,17,4,90,0.24,1.6,0.6,High
+2023-07-23 00:00:00,Arsenal,Manchester United  ,1,Loss,0,2,55,8,4,88,0.5,1.2,0.4,Moderate
+2023-07-27 06:00:00,Arsenal,Barcelona  ,1,Win,5,3,41,20,9,82,0.45,2.2,0.2,Moderate
+2023-08-02 20:00:00,Arsenal,Monaco  ,1,Draw,1,1,57,11,5,85,0.45,2.4,0.4,High
+2023-08-06 18:00:00,Arsenal,Manchester City,0,Draw,1,1,41,7,2,80,0.29,1.6,0.4,Moderate
+2023-08-12 15:00:00,Arsenal,Nottingham Forest  ,1,Win,2,1,78,15,7,90,0.47,1.8,0.2,Very High
+2023-08-21 22:00:00,Arsenal,Crystal Palace,0,Win,1,0,53,14,3,86,0.21,2.0,0.4,Moderate
+2023-08-26 17:00:00,Arsenal,Fulham  ,1,Draw,2,2,71,19,11,90,0.58,1.4,0.6,Very High
+2023-09-03 18:30:00,Arsenal,Manchester United  ,1,Win,3,1,55,17,5,87,0.29,1.8,0.4,Moderate
+2023-09-17 18:30:00,Arsenal,Everton,0,Win,1,0,74,13,4,89,0.31,1.8,0.6,Very High
+2023-09-20 22:01:00,Arsenal,PSV Eindhoven  ,1,Win,4,0,59,18,8,89,0.44,2.2,0.8,High
+2023-09-24 16:00:00,Arsenal,Tottenham  ,1,Draw,2,2,46,13,6,84,0.46,2.4,0.8,Moderate
+2023-09-27 21:45:00,Arsenal,Brentford,0,Win,1,0,60,10,3,86,0.3,2.2,0.6,High
+2023-09-30 17:00:00,Arsenal,Bournemouth,0,Win,4,0,58,15,8,88,0.53,2.4,0.8,High
+2023-10-03 22:00:00,Arsenal,Lens,0,Loss,1,2,67,11,6,89,0.55,2.4,0.8,High
+2023-10-08 18:30:00,Arsenal,Manchester City  ,1,Win,1,0,49,12,2,87,0.17,1.8,0.6,Moderate
+2023-10-21 19:30:00,Arsenal,Chelsea,0,Draw,2,2,57,13,3,85,0.23,1.8,0.6,High
+2023-10-24 22:00:00,Arsenal,Sevilla,0,Win,2,1,44,14,4,81,0.29,2.0,0.6,Moderate
+2023-10-28 17:00:00,Arsenal,Sheffield United  ,1,Win,5,0,67,13,8,91,0.62,2.2,0.6,High
+2023-11-01 22:30:00,Arsenal,West Ham United,0,Loss,1,3,72,14,3,90,0.21,2.2,0.6,Very High
+2023-11-04 20:30:00,Arsenal,Newcastle United,0,Loss,0,1,59,14,1,84,0.07,2.0,0.6,High
+2023-11-08 23:00:00,Arsenal,Sevilla  ,1,Win,2,0,62,11,3,87,0.27,2.0,0.4,High
+2023-11-11 18:00:00,Arsenal,Burnley  ,1,Win,3,1,64,16,6,86,0.38,2.2,0.6,High
+2023-11-25 20:30:00,Arsenal,Brentford,0,Win,1,0,64,15,4,82,0.27,1.4,0.6,High
+2023-11-29 23:00:00,Arsenal,Lens  ,1,Win,6,0,48,14,8,87,0.57,2.4,0.6,Moderate
+2023-12-02 18:00:00,Arsenal,Wolverhampton  ,1,Win,2,1,57,19,6,88,0.32,2.8,0.8,High
+2023-12-05 23:16:00,Arsenal,Luton Town,0,Win,4,3,67,23,9,85,0.39,3.2,1.0,High
+2023-12-09 20:30:00,Arsenal,Aston Villa,0,Loss,0,1,62,12,5,84,0.42,2.6,1.0,High
+2023-12-12 20:45:00,Arsenal,PSV Eindhoven,0,Draw,1,1,58,12,3,88,0.25,2.6,0.8,High
+2023-12-17 17:00:00,Arsenal,Brighton & Hove Albion  ,1,Win,2,0,49,26,9,90,0.35,1.8,0.6,Moderate
+2023-12-23 20:30:00,Arsenal,Liverpool,0,Draw,1,1,49,13,2,80,0.15,1.6,0.6,Moderate
+2023-12-28 23:15:00,Arsenal,West Ham United  ,1,Loss,0,2,74,30,8,91,0.27,0.8,0.4,Very High
+2023-12-31 17:00:00,Arsenal,Fulham,0,Loss,1,2,60,13,3,88,0.23,1.0,0.2,High
+2024-01-07 19:30:00,Arsenal,Liverpool  ,1,Loss,0,2,54,18,5,82,0.28,0.0,0.2,Moderate
+2024-01-20 15:30:00,Arsenal,Crystal Palace  ,1,Win,5,0,61,21,7,87,0.33,2.5,0.2,High
+2024-01-30 22:30:00,Arsenal,Nottingham Forest,0,Win,2,1,73,19,3,89,0.16,2.33,0.2,Very High
+2024-02-04 19:30:00,Arsenal,Liverpool  ,1,Win,3,1,43,15,7,78,0.47,2.5,0.4,Moderate
+2024-02-11 17:00:00,Arsenal,West Ham United,0,Win,6,0,70,25,12,93,0.48,3.2,0.6,High
+2024-02-17 18:00:00,Arsenal,Burnley,0,Win,5,0,65,16,7,87,0.44,4.2,0.8,High
+2024-02-21 23:00:00,Arsenal,Porto,0,Loss,0,1,65,7,0,87,0.0,3.2,1.0,High
+2024-02-24 23:00:00,Arsenal,Newcastle United  ,1,Win,4,1,55,18,8,85,0.44,3.6,0.8,Moderate
+2024-03-04 23:00:00,Arsenal,Sheffield United,0,Win,6,0,81,22,10,92,0.45,4.2,0.8,Very High
+2024-03-09 20:30:00,Arsenal,Brentford  ,1,Win,2,1,72,17,6,82,0.35,3.4,0.8,Very High
+2024-03-12 23:00:00,Arsenal,Porto  ,1,Win,1,0,58,13,4,82,0.31,2.6,0.8,High
+2024-03-31 18:30:00,Arsenal,Manchester City,0,Draw,0,0,28,6,2,71,0.33,2.6,0.8,Low
+2024-04-03 21:30:00,Arsenal,Luton Town  ,1,Win,2,0,58,13,4,88,0.31,2.2,0.8,High
+2024-04-06 19:30:00,Arsenal,Brighton & Hove Albion,0,Win,3,0,45,20,7,83,0.35,1.6,0.8,Moderate
+2024-04-09 22:00:00,Arsenal,Bayern Münih  ,1,Draw,2,2,59,13,4,88,0.31,1.6,0.8,High
+2024-04-14 18:30:00,Arsenal,Aston Villa  ,1,Loss,0,2,52,18,4,87,0.22,1.4,0.6,Moderate
+2024-04-17 22:00:00,Arsenal,Bayern Münih,0,Loss,0,1,49,8,3,89,0.38,1.4,0.4,Moderate
+2024-04-20 21:30:00,Arsenal,Wolverhampton,0,Win,2,0,54,24,9,87,0.38,1.4,0.4,Moderate
+2024-04-23 22:00:00,Arsenal,Chelsea  ,1,Win,5,0,44,27,10,88,0.37,1.8,0.4,Moderate
+2024-04-28 16:00:00,Arsenal,Tottenham,0,Win,3,2,38,9,3,81,0.33,2.0,0.4,Low
+2024-05-04 14:30:00,Arsenal,Bournemouth  ,1,Win,3,0,55,25,9,84,0.36,2.6,0.6,Moderate
+2024-05-12 18:30:00,Arsenal,Manchester United,0,Win,1,0,46,11,5,83,0.45,2.8,0.8,Moderate
+2024-05-19 18:00:00,Arsenal,Everton  ,1,Win,2,1,69,26,5,89,0.19,2.8,1.0,High
+2024-07-25 05:30:00,Arsenal,Bournemouth  ,1,Draw,1,1,56,9,4,89,0.44,2.0,1.0,High
+2024-07-28 03:00:00,Arsenal,Manchester United  ,1,Win,2,1,58,6,3,85,0.5,1.8,0.8,High
+2024-08-01 02:30:00,Arsenal,Liverpool,0,Loss,1,2,60,13,2,88,0.15,1.4,0.8,High
+2024-08-07 20:00:00,Arsenal,Bayer Leverkusen  ,1,Win,4,1,44,9,6,84,0.67,2.0,0.6,Moderate
+2024-08-07 20:00:00,Arsenal,Bayer Leverkusen  ,1,Win,4,1,44,9,6,84,0.67,2.4,0.6,Moderate
+2024-08-11 16:00:00,Arsenal,Lyon  ,1,Win,2,0,60,15,6,86,0.4,2.6,0.6,High
+2024-08-17 17:00:00,Arsenal,Wolverhampton  ,1,Win,2,0,53,18,6,85,0.33,2.6,0.8,Moderate
+2024-08-24 19:30:00,Arsenal,Aston Villa,0,Win,2,0,61,9,4,91,0.44,2.8,0.8,High
+2024-08-31 14:30:00,Arsenal,Brighton & Hove Albion  ,1,Draw,1,1,36,11,7,74,0.64,2.2,1.0,Low
+2024-09-15 16:00:00,Arsenal,Tottenham,0,Win,1,0,36,7,4,76,0.57,1.6,0.8,Low
+2024-09-19 22:00:00,Arsenal,Atalanta,0,Draw,0,0,46,6,2,84,0.33,1.2,0.8,Moderate
+2024-09-22 18:30:00,Arsenal,Manchester City,0,Draw,2,2,23,5,3,71,0.6,1.2,0.6,Low
+2024-09-25 21:45:00,Arsenal,Bolton Wanderers  ,1,Win,5,1,77,21,8,90,0.38,1.8,0.4,Very High
+2024-09-28 17:00:00,Arsenal,Leicester City  ,1,Win,4,2,75,35,16,89,0.46,2.4,0.4,Very High
+2024-10-01 22:00:00,Arsenal,PSG  ,1,Win,2,0,35,6,5,82,0.83,2.6,0.6,Low
+2024-10-05 17:00:00,Arsenal,Southampton  ,1,Win,3,1,59,29,6,90,0.21,3.2,0.6,High
+2024-10-19 19:30:00,Arsenal,Bournemouth,0,Loss,0,2,51,6,1,79,0.17,2.8,0.8,Moderate
+2024-10-22 22:00:00,Arsenal,Shakhtar Donetsk  ,1,Win,1,0,56,13,5,90,0.38,2.0,0.8,High
+2024-10-27 19:30:00,Arsenal,Liverpool  ,1,Draw,2,2,45,9,3,80,0.33,1.6,0.8,Moderate
+2024-10-30 22:45:00,Arsenal,Preston North End,0,Win,3,0,74,18,10,93,0.56,1.8,0.6,Very High
+2024-11-02 15:30:00,Arsenal,Newcastle United,0,Loss,0,1,64,10,1,86,0.1,1.2,0.6,High
+2024-11-06 23:00:00,Arsenal,Inter,0,Loss,0,1,63,20,4,86,0.2,1.2,0.4,High
+2024-11-10 19:30:00,Arsenal,Chelsea,0,Draw,1,1,51,13,3,88,0.23,1.2,0.4,Moderate
+2024-11-23 18:00:00,Arsenal,Nottingham Forest  ,1,Win,3,0,66,19,7,91,0.37,1.4,0.2,High
+2024-11-26 23:00:00,Arsenal,Sporting CP,0,Win,5,1,48,13,9,88,0.69,1.8,0.4,Moderate
+2024-11-30 20:30:00,Arsenal,West Ham United,0,Win,5,2,60,16,7,84,0.44,2.8,0.4,High
+2024-12-04 23:15:00,Arsenal,Manchester United  ,1,Win,2,0,50,14,6,87,0.43,3.2,0.6,Moderate
+2024-12-08 17:00:00,Arsenal,Fulham,0,Draw,1,1,66,12,4,89,0.33,3.2,0.8,High
+2024-12-11 23:00:00,Arsenal,Monaco  ,1,Win,3,0,55,16,8,88,0.5,3.2,0.8,Moderate
+2024-12-14 18:00:00,Arsenal,Everton  ,1,Draw,0,0,77,13,5,92,0.38,2.2,0.8,Very High
+2024-12-18 22:30:00,Arsenal,Crystal Palace  ,1,Win,3,2,70,12,9,87,0.75,1.8,0.6,High
+2024-12-21 20:30:00,Arsenal,Crystal Palace,0,Win,5,1,58,14,6,87,0.43,2.4,0.6,High
+2024-12-27 23:15:00,Arsenal,Ipswich Town  ,1,Win,1,0,68,13,5,90,0.38,2.4,0.6,High
+2025-01-01 20:30:00,Arsenal,Brentford,0,Win,3,1,50,14,5,83,0.36,3.0,0.8,Moderate
+2025-01-04 20:30:00,Arsenal,Brighton & Hove Albion,0,Draw,1,1,55,9,3,88,0.33,2.0,0.8,Moderate
+2025-01-07 23:00:00,Arsenal,Newcastle United  ,1,Loss,0,2,70,23,3,87,0.13,1.33,0.8,High
+2025-01-12 18:00:00,Arsenal,Manchester United  ,1,Draw,1,1,70,26,7,88,0.27,1.25,0.6,High
+2025-01-15 23:00:00,Arsenal,Tottenham  ,1,Win,2,1,53,14,4,84,0.29,1.4,0.4,Moderate
+2025-01-18 20:30:00,Arsenal,Aston Villa  ,1,Draw,2,2,66,18,6,89,0.33,1.2,0.4,High
+2025-01-22 23:00:00,Arsenal,Dinamo Zagreb  ,1,Win,3,0,63,17,4,90,0.24,1.6,0.2,High
+2025-01-25 18:00:00,Arsenal,Wolverhampton,0,Win,1,0,48,9,3,83,0.33,1.8,0.4,Moderate
+2025-01-29 23:00:00,Arsenal,Girona,0,Win,2,1,61,16,6,86,0.38,2.0,0.6,High
+2025-02-02 19:30:00,Arsenal,Manchester City  ,1,Win,5,1,46,12,7,87,0.58,2.6,0.8,Moderate
+2025-02-05 23:00:00,Arsenal,Newcastle United,0,Loss,0,2,68,11,3,83,0.27,2.2,0.8,High
+2025-02-15 15:30:00,Arsenal,Leicester City,0,Win,2,0,60,11,5,86,0.45,2.0,0.8,High
+2025-02-22 18:00:00,Arsenal,West Ham United  ,1,Loss,0,1,68,20,2,89,0.1,1.8,0.8,High
+2025-02-26 22:30:00,Arsenal,Nottingham Forest,0,Draw,0,0,65,13,1,87,0.08,1.4,0.6,High
+2025-03-04 23:00:00,Arsenal,PSV Eindhoven,0,Win,7,1,47,15,8,82,0.53,1.8,0.4,Moderate
+2025-03-09 19:30:00,Arsenal,Manchester United,0,Draw,1,1,68,17,6,89,0.35,2.0,0.4,High
+2025-03-12 23:00:00,Arsenal,PSV Eindhoven  ,1,Draw,2,2,51,9,7,87,0.78,2.0,0.4,Moderate
+2025-03-16 16:30:00,Arsenal,Chelsea  ,1,Win,1,0,41,12,4,84,0.33,2.2,0.2,Moderate
+2025-04-01 21:45:00,Arsenal,Fulham  ,1,Win,2,1,51,17,4,90,0.24,2.6,0.4,Moderate
+2025-04-05 14:30:00,Arsenal,Everton,0,Draw,1,1,70,14,5,87,0.36,1.4,0.6,High
+2025-04-08 22:00:00,Arsenal,Real Madrid  ,1,Win,3,0,53,12,11,90,0.92,1.8,0.4,Moderate
+2013-08-17 14:45:00,Liverpool,Stoke City  ,1,Win,1,0,55,25,11,83,0.44,1.0,1.0,Moderate
+2013-09-29 18:00:00,Liverpool,Sunderland,0,Win,3,1,54,15,6,84,0.4,2.0,1.0,Moderate
+2013-11-02 19:30:00,Liverpool,Arsenal,0,Loss,0,2,46,12,4,85,0.33,1.33,0.67,Moderate
+2013-12-01 16:05:00,Liverpool,Hull City,0,Loss,1,3,62,9,4,85,0.44,1.25,0.5,High
+2013-12-04 21:45:00,Liverpool,Norwich City  ,1,Win,5,1,62,28,12,87,0.43,2.0,0.6,High
+2013-12-07 17:00:00,Liverpool,West Ham United  ,1,Win,4,1,64,32,9,86,0.28,2.6,0.6,High
+2013-12-15 18:00:00,Liverpool,Tottenham,0,Win,5,0,57,21,10,85,0.48,3.0,0.6,High
+2013-12-21 14:45:00,Liverpool,Cardiff City  ,1,Win,3,1,69,27,7,87,0.26,3.6,0.6,High
+2013-12-26 19:30:00,Liverpool,Manchester City,0,Loss,1,2,48,12,5,88,0.42,3.6,0.8,Moderate
+2013-12-29 18:00:00,Liverpool,Chelsea,0,Loss,1,2,48,8,4,77,0.5,2.8,0.8,Moderate
+2014-01-01 17:00:00,Liverpool,Hull City  ,1,Win,2,0,58,17,6,85,0.35,2.0,0.6,High
+2014-01-05 17:00:00,Liverpool,Oldham Athletic  ,1,Win,2,0,60,23,6,86,0.26,2.0,0.6,High
+2014-01-12 18:10:00,Liverpool,Stoke City,0,Win,5,3,49,13,9,79,0.69,3.0,0.6,Moderate
+2014-01-18 19:30:00,Liverpool,Aston Villa  ,1,Draw,2,2,56,14,6,82,0.43,2.75,0.6,High
+2014-01-25 14:45:00,Liverpool,Bournemouth,0,Win,2,0,51,15,4,91,0.27,2.6,0.6,Moderate
+2014-01-28 22:00:00,Liverpool,Everton  ,1,Win,4,0,39,20,9,79,0.45,3.0,0.8,Low
+2014-02-02 15:30:00,Liverpool,West Bromwich,0,Draw,1,1,50,12,3,76,0.25,2.8,0.8,Moderate
+2014-02-08 14:45:00,Liverpool,Arsenal  ,1,Win,5,1,43,22,12,79,0.55,2.8,0.6,Moderate
+2014-02-12 22:00:00,Liverpool,Fulham,0,Win,3,2,69,21,7,87,0.33,3.0,0.6,High
+2014-02-16 18:00:00,Liverpool,Arsenal,0,Loss,1,2,45,10,7,79,0.7,2.8,0.8,Moderate
+2014-02-23 15:30:00,Liverpool,Swansea City  ,1,Win,4,3,53,21,10,84,0.48,2.8,0.6,Moderate
+2014-03-01 19:30:00,Liverpool,Southampton,0,Win,3,0,43,12,5,76,0.42,3.2,0.6,Moderate
+2014-03-16 15:30:00,Liverpool,Manchester United,0,Win,3,0,52,18,7,84,0.39,2.8,0.8,Moderate
+2014-03-22 17:00:00,Liverpool,Cardiff City,0,Win,6,3,67,19,9,87,0.47,3.4,0.8,High
+2014-03-26 22:00:00,Liverpool,Sunderland  ,1,Win,2,1,61,21,7,88,0.33,3.6,0.8,High
+2014-03-30 18:00:00,Liverpool,Tottenham  ,1,Win,4,0,59,11,5,86,0.45,3.6,1.0,High
+2014-04-06 18:00:00,Liverpool,West Ham United,0,Win,2,1,64,17,8,85,0.47,3.4,1.0,High
+2014-04-13 15:37:00,Liverpool,Manchester City  ,1,Win,3,2,47,10,4,81,0.4,3.4,1.0,Moderate
+2014-04-20 14:00:00,Liverpool,Norwich City,0,Win,3,2,58,14,6,86,0.43,2.8,1.0,High
+2014-05-05 22:00:00,Liverpool,Crystal Palace,0,Draw,3,3,65,26,8,88,0.31,2.2,1.0,High
+2014-05-11 17:00:00,Liverpool,Newcastle United  ,1,Win,2,1,66,13,5,90,0.38,2.2,0.8,High
+2014-05-14 19:30:00,Liverpool,Shamrock Rovers,0,Win,4,0,65,26,11,89,0.42,2.4,0.8,High
+2014-07-24 02:30:00,Liverpool,Roma  ,1,Loss,0,1,47,10,3,70,0.3,1.8,0.8,Moderate
+2014-08-05 03:00:00,Liverpool,Manchester United  ,1,Loss,1,3,46,9,4,72,0.44,2.0,0.6,Moderate
+2014-08-10 14:15:00,Liverpool,Borussia Dortmund  ,1,Win,4,0,54,12,9,90,0.75,2.2,0.4,Moderate
+2014-08-17 15:30:00,Liverpool,Southampton  ,1,Win,2,1,56,12,5,86,0.42,2.2,0.6,High
+2014-08-25 22:00:00,Liverpool,Manchester City,0,Loss,1,3,47,11,3,87,0.27,1.6,0.6,Moderate
+2014-08-31 15:30:00,Liverpool,Tottenham,0,Win,3,0,40,17,8,76,0.47,2.2,0.4,Low
+2014-09-13 19:30:00,Liverpool,Aston Villa  ,1,Loss,0,1,75,18,1,89,0.06,2.0,0.6,Very High
+2014-09-16 21:45:00,Liverpool,Ludogorets Razgrad  ,1,Win,2,1,64,23,7,87,0.3,1.6,0.6,High
+2014-09-20 19:30:00,Liverpool,West Ham United,0,Loss,1,3,62,11,5,82,0.45,1.4,0.6,High
+2014-09-27 14:45:00,Liverpool,Everton  ,1,Draw,1,1,46,24,8,85,0.33,1.4,0.4,Moderate
+2014-10-01 21:45:00,Liverpool,Basel,0,Loss,0,1,44,15,5,80,0.33,0.8,0.4,Moderate
+2014-10-04 17:00:00,Liverpool,West Bromwich  ,1,Win,2,1,54,19,7,85,0.37,1.2,0.2,Moderate
+2014-10-19 15:30:00,Liverpool,Queens Park Rangers,0,Win,3,2,56,15,4,78,0.27,1.4,0.4,High
+2014-10-22 21:45:00,Liverpool,Real Madrid  ,1,Loss,0,3,46,12,2,89,0.17,1.2,0.4,Moderate
+2014-10-25 17:00:00,Liverpool,Hull City  ,1,Draw,0,0,66,17,4,84,0.24,1.0,0.4,High
+2014-10-28 22:00:00,Liverpool,Swansea City  ,1,Win,2,1,47,21,8,84,0.38,1.4,0.4,Moderate
+2014-11-01 14:45:00,Liverpool,Newcastle United,0,Loss,0,1,64,6,3,85,0.5,1.0,0.6,High
+2014-11-04 21:45:00,Liverpool,Real Madrid,0,Loss,0,1,40,4,1,87,0.25,0.4,0.4,Low
+2014-11-08 14:45:00,Liverpool,Chelsea  ,1,Loss,1,2,58,12,4,85,0.33,0.6,0.2,High
+2014-11-23 15:30:00,Liverpool,Crystal Palace,0,Loss,1,3,64,12,1,88,0.08,0.8,0.2,High
+2014-11-26 21:45:00,Liverpool,Ludogorets Razgrad,0,Draw,2,2,46,8,4,84,0.5,0.8,0.2,Moderate
+2014-11-29 17:00:00,Liverpool,Stoke City  ,1,Win,1,0,48,16,3,77,0.19,1.0,0.0,Moderate
+2014-12-02 21:45:00,Liverpool,Leicester City,0,Win,3,1,53,11,3,79,0.27,1.6,0.2,Moderate
+2014-12-06 17:00:00,Liverpool,Sunderland  ,1,Draw,0,0,53,15,2,83,0.13,1.4,0.4,Moderate
+2014-12-09 21:45:00,Liverpool,Basel  ,1,Draw,1,1,61,16,5,80,0.31,1.4,0.4,High
+2014-12-14 15:30:00,Liverpool,Manchester United,0,Loss,0,3,45,19,9,80,0.47,1.0,0.4,Moderate
+2014-12-17 21:45:00,Liverpool,Bournemouth,0,Win,3,1,49,15,6,85,0.4,1.4,0.4,Moderate
+2014-12-21 18:00:00,Liverpool,Arsenal  ,1,Draw,2,2,64,27,10,84,0.37,1.2,0.4,High
+2014-12-26 17:00:00,Liverpool,Burnley,0,Win,1,0,52,10,3,76,0.3,1.4,0.2,Moderate
+2014-12-29 22:00:00,Liverpool,Swansea City  ,1,Win,4,1,44,21,11,83,0.52,2.0,0.4,Moderate
+2015-01-01 17:00:00,Liverpool,Leicester City  ,1,Draw,2,2,59,18,6,82,0.33,2.0,0.6,High
+2015-01-05 21:55:00,Liverpool,AFC Wimbledon,0,Win,2,1,64,21,9,83,0.43,2.0,0.6,High
+2015-01-10 14:45:00,Liverpool,Sunderland,0,Win,1,0,53,21,4,88,0.19,1.67,0.6,Moderate
+2015-01-17 17:00:00,Liverpool,Aston Villa,0,Win,2,0,52,12,5,80,0.42,1.75,0.8,Moderate
+2015-01-20 21:45:00,Liverpool,Chelsea  ,1,Draw,1,1,55,21,8,85,0.38,1.6,0.8,Moderate
+2015-01-24 19:30:00,Liverpool,Bolton Wanderers  ,1,Draw,0,0,55,24,12,79,0.5,1.2,0.6,Moderate
+2015-01-27 21:45:00,Liverpool,Chelsea,0,Loss,0,1,44,15,4,71,0.27,0.8,0.6,Moderate
+2015-01-31 17:00:00,Liverpool,West Ham United  ,1,Win,2,0,66,21,7,84,0.33,1.0,0.4,High
+2015-02-04 21:45:00,Liverpool,Bolton Wanderers,0,Win,2,1,56,19,8,84,0.42,1.0,0.4,High
+2015-02-07 19:30:00,Liverpool,Everton,0,Draw,0,0,54,17,6,86,0.35,0.8,0.4,Moderate
+2015-02-10 22:00:00,Liverpool,Tottenham  ,1,Win,3,2,49,16,7,78,0.44,1.4,0.4,Moderate
+2015-02-14 19:30:00,Liverpool,Crystal Palace,0,Win,2,1,57,16,6,80,0.38,1.8,0.6,High
+2015-02-19 22:05:00,Liverpool,Beşiktaş  ,1,Win,1,0,64,18,5,81,0.28,1.6,0.8,High
+2015-02-22 18:15:00,Liverpool,Southampton,0,Win,2,0,40,6,4,72,0.67,1.6,0.8,Low
+2015-02-26 20:00:00,Liverpool,Beşiktaş,0,Loss,0,1,43,7,4,76,0.57,1.6,0.8,Moderate
+2015-03-01 14:00:00,Liverpool,Manchester City  ,1,Win,2,1,48,11,5,78,0.45,1.4,0.8,Moderate
+2015-03-04 22:00:00,Liverpool,Burnley  ,1,Win,2,0,63,20,8,86,0.4,1.4,0.8,High
+2015-03-08 18:00:00,Liverpool,Blackburn Rovers  ,1,Draw,0,0,70,17,5,81,0.29,1.2,0.8,High
+2015-03-16 22:00:00,Liverpool,Swansea City,0,Win,1,0,54,16,5,85,0.31,1.0,0.6,Moderate
+2015-03-22 15:30:00,Liverpool,Manchester United  ,1,Loss,1,2,42,7,1,75,0.14,1.2,0.6,Moderate
+2015-04-04 14:45:00,Liverpool,Arsenal,0,Loss,1,4,51,13,2,83,0.15,1.0,0.6,Moderate
+2015-04-08 21:45:00,Liverpool,Blackburn Rovers,0,Win,1,0,68,16,5,82,0.31,0.8,0.4,High
+2015-04-13 22:00:00,Liverpool,Newcastle United  ,1,Win,2,0,62,14,6,83,0.43,1.2,0.4,High
+2015-04-19 17:00:00,Liverpool,Aston Villa,0,Loss,1,2,50,14,3,83,0.21,1.2,0.6,Moderate
+2015-04-25 17:00:00,Liverpool,West Bromwich,0,Draw,0,0,73,22,4,85,0.18,1.0,0.4,Very High
+2015-04-28 21:45:00,Liverpool,Hull City,0,Loss,0,1,69,12,9,84,0.75,0.8,0.4,High
+2015-05-02 17:00:00,Liverpool,Queens Park Rangers  ,1,Win,2,1,62,25,8,78,0.32,1.0,0.4,High
+2015-05-10 18:00:00,Liverpool,Chelsea,0,Draw,1,1,52,15,4,86,0.27,0.8,0.4,Moderate
+2015-05-16 19:30:00,Liverpool,Crystal Palace  ,1,Loss,1,3,66,18,3,86,0.17,0.8,0.2,High
+2015-05-24 17:00:00,Liverpool,Stoke City,0,Loss,1,6,54,13,4,82,0.31,1.0,0.2,Moderate
+2015-07-17 11:50:00,Liverpool,Brisbane Roar,0,Win,2,1,54,24,8,85,0.33,1.4,0.2,Moderate
+2015-07-20 12:30:00,Liverpool,Adelaide United,0,Win,2,0,47,15,7,80,0.47,1.4,0.4,Moderate
+2015-08-02 18:00:00,Liverpool,Swindon Town,0,Win,2,1,42,17,9,90,0.53,1.6,0.4,Moderate
+2015-08-09 18:00:00,Liverpool,Stoke City,0,Win,1,0,53,8,3,79,0.38,1.6,0.6,Moderate
+2015-08-17 22:00:00,Liverpool,Bournemouth  ,1,Win,1,0,55,18,2,82,0.11,1.6,0.8,Moderate
+2015-08-24 22:00:00,Liverpool,Arsenal,0,Draw,0,0,34,15,8,71,0.53,1.2,1.0,Low
+2015-08-29 17:00:00,Liverpool,West Ham United  ,1,Loss,0,3,63,13,1,85,0.08,0.8,0.8,High
+2015-09-12 19:30:00,Liverpool,Manchester United,0,Loss,1,3,44,8,4,77,0.5,0.6,0.6,Moderate
+2015-09-17 20:00:00,Liverpool,Bordeaux,0,Draw,1,1,54,10,6,83,0.6,0.6,0.4,Moderate
+2015-09-20 18:00:00,Liverpool,Norwich City  ,1,Draw,1,1,59,23,7,83,0.3,0.6,0.2,High
+2015-09-23 22:00:00,Liverpool,Carlisle United  ,1,Draw,1,1,65,58,16,89,0.28,0.8,0.0,High
+2015-09-26 17:00:00,Liverpool,Aston Villa  ,1,Win,3,2,62,21,12,89,0.57,1.4,0.0,High
+2015-10-01 22:05:00,Liverpool,Sion  ,1,Draw,1,1,65,19,8,87,0.42,1.4,0.2,High
+2015-10-04 15:30:00,Liverpool,Everton,0,Draw,1,1,49,13,4,80,0.31,1.4,0.2,Moderate
+2015-10-17 14:45:00,Liverpool,Tottenham,0,Draw,0,0,52,12,3,75,0.25,1.2,0.2,Moderate
+2015-10-22 22:05:00,Liverpool,Rubin Kazan  ,1,Draw,1,1,73,35,6,86,0.17,1.2,0.2,Very High
+2015-10-25 19:15:00,Liverpool,Southampton  ,1,Draw,1,1,60,15,2,83,0.13,0.8,0.2,High
+2015-10-28 22:45:00,Liverpool,Bournemouth  ,1,Win,1,0,51,14,6,81,0.43,0.8,0.0,Moderate
+2015-10-31 15:45:00,Liverpool,Chelsea,0,Win,3,1,57,16,7,82,0.44,1.2,0.2,High
+2015-11-05 21:00:00,Liverpool,Rubin Kazan,0,Win,1,0,68,23,6,86,0.26,1.4,0.4,High
+2015-11-08 18:00:00,Liverpool,Crystal Palace  ,1,Loss,1,2,64,22,4,82,0.18,1.4,0.6,High
+2015-11-26 22:05:00,Liverpool,Bordeaux  ,1,Win,2,1,48,11,4,77,0.36,2.2,0.6,Moderate
+2015-11-29 18:15:00,Liverpool,Swansea City  ,1,Win,1,0,54,10,2,81,0.2,1.8,0.8,Moderate
+2015-12-02 21:45:00,Liverpool,Southampton,0,Win,6,1,54,14,7,77,0.5,2.8,0.8,Moderate
+2015-12-06 18:00:00,Liverpool,Newcastle United,0,Loss,0,2,60,10,1,78,0.1,2.6,0.8,High
+2015-12-10 20:00:00,Liverpool,Sion,0,Draw,0,0,65,6,2,81,0.33,1.8,0.6,High
+2015-12-13 18:00:00,Liverpool,West Bromwich  ,1,Draw,2,2,70,28,8,82,0.29,1.8,0.6,High
+2015-12-20 15:30:00,Liverpool,Watford,0,Loss,0,3,65,12,4,75,0.33,1.6,0.4,High
+2015-12-26 17:00:00,Liverpool,Leicester City  ,1,Win,1,0,65,26,5,76,0.19,0.6,0.2,High
+2015-12-30 21:45:00,Liverpool,Sunderland,0,Win,1,0,58,17,6,72,0.35,0.8,0.2,High
+2016-01-02 14:45:00,Liverpool,West Ham United,0,Loss,0,2,64,23,2,78,0.09,0.0,0.4,High
+2016-01-05 22:00:00,Liverpool,Stoke City,0,Win,1,0,36,16,4,72,0.25,0.5,0.4,Low
+2016-01-08 21:55:00,Liverpool,Exeter City,0,Draw,2,2,57,16,5,76,0.31,1.0,0.6,High
+2016-01-13 22:00:00,Liverpool,Arsenal  ,1,Draw,3,3,60,22,6,79,0.27,1.5,0.6,High
+2016-01-17 16:05:00,Liverpool,Manchester United  ,1,Loss,0,1,53,19,4,75,0.21,1.2,0.4,Moderate
+2016-01-20 22:00:00,Liverpool,Exeter City  ,1,Win,3,0,61,26,11,88,0.42,1.8,0.2,High
+2016-01-23 14:45:00,Liverpool,Norwich City,0,Win,5,4,52,13,7,75,0.54,2.6,0.4,Moderate
+2016-01-26 21:45:00,Liverpool,Stoke City  ,1,Loss,0,1,56,12,2,77,0.17,2.2,0.4,High
+2016-01-30 19:30:00,Liverpool,West Ham United  ,1,Draw,0,0,52,18,6,75,0.33,1.6,0.4,Moderate
+2016-02-02 21:45:00,Liverpool,Leicester City,0,Loss,0,2,64,14,1,77,0.07,1.6,0.4,High
+2016-02-06 17:00:00,Liverpool,Sunderland  ,1,Draw,2,2,71,16,5,83,0.31,1.4,0.4,Very High
+2016-02-09 21:45:00,Liverpool,West Ham United,0,Loss,1,2,53,20,6,74,0.3,0.6,0.2,Moderate
+2016-02-14 16:05:00,Liverpool,Aston Villa,0,Win,6,0,61,11,9,85,0.82,1.8,0.0,High
+2016-02-18 22:05:00,Liverpool,Augsburg,0,Draw,0,0,53,16,6,85,0.38,1.8,0.2,Moderate
+2016-02-25 20:00:00,Liverpool,Augsburg  ,1,Win,1,0,59,24,6,81,0.25,2.0,0.2,High
+2016-02-28 18:30:00,Liverpool,Manchester City  ,1,Draw,1,1,61,16,4,79,0.25,1.8,0.4,High
+2016-03-02 22:00:00,Liverpool,Manchester City  ,1,Win,3,0,50,11,7,77,0.64,2.2,0.4,Moderate
+2016-03-06 15:30:00,Liverpool,Crystal Palace,0,Win,2,1,62,19,5,83,0.26,1.4,0.6,High
+2016-03-10 22:05:00,Liverpool,Manchester United  ,1,Win,2,0,56,13,8,81,0.62,1.8,0.6,High
+2016-03-17 22:05:00,Liverpool,Manchester United,0,Draw,1,1,41,13,7,73,0.54,1.8,0.8,Moderate
+2016-03-20 15:30:00,Liverpool,Southampton,0,Loss,2,3,51,17,8,79,0.47,2.0,0.6,Moderate
+2016-04-02 19:30:00,Liverpool,Tottenham  ,1,Draw,1,1,42,15,7,70,0.47,1.6,0.6,Moderate
+2016-04-07 22:05:00,Liverpool,Borussia Dortmund,0,Draw,1,1,36,13,6,73,0.46,1.4,0.4,Low
+2016-04-10 18:00:00,Liverpool,Stoke City  ,1,Win,4,1,53,14,6,82,0.43,1.8,0.2,Moderate
+2016-04-14 22:05:00,Liverpool,Borussia Dortmund  ,1,Win,4,3,58,21,4,81,0.19,2.4,0.2,High
+2016-04-17 15:30:00,Liverpool,Bournemouth,0,Win,2,1,49,19,6,81,0.32,2.4,0.4,Moderate
+2016-04-20 22:00:00,Liverpool,Everton  ,1,Win,4,0,67,37,13,86,0.35,3.0,0.6,High
+2016-04-23 17:00:00,Liverpool,Newcastle United  ,1,Draw,2,2,67,13,4,79,0.31,3.2,0.8,High
+2016-04-28 22:05:00,Liverpool,Villarreal,0,Loss,0,1,54,15,3,84,0.2,2.4,0.8,Moderate
+2016-05-01 14:00:00,Liverpool,Swansea City,0,Loss,1,3,52,11,3,85,0.27,1.8,0.6,Moderate
+2016-05-05 22:05:00,Liverpool,Villarreal  ,1,Win,3,0,60,25,12,85,0.48,2.0,0.4,High
+2016-05-08 18:00:00,Liverpool,Watford  ,1,Win,2,0,66,19,5,85,0.26,1.6,0.4,High
+2016-05-11 22:00:00,Liverpool,Chelsea  ,1,Draw,1,1,55,28,9,86,0.32,1.4,0.4,Moderate
+2016-05-15 17:00:00,Liverpool,West Bromwich,0,Draw,1,1,67,7,3,84,0.43,1.6,0.4,High
+2016-05-18 21:45:00,Liverpool,Sevilla  ,1,Loss,1,3,51,13,5,76,0.38,1.6,0.4,Moderate
+2016-07-08 21:15:00,Liverpool,Tranmere Rovers,0,Win,1,0,64,26,9,85,0.35,1.2,0.4,High
+2016-07-13 21:00:00,Liverpool,Fleetwood Town,0,Win,5,0,58,23,14,90,0.61,1.8,0.4,High
+2016-07-17 18:00:00,Liverpool,Wigan Athletic,0,Win,2,0,55,21,7,87,0.33,2.0,0.4,Moderate
+2016-07-20 21:45:00,Liverpool,Huddersfield Town,0,Win,2,0,45,6,3,84,0.5,2.2,0.6,Moderate
+2016-07-28 06:35:00,Liverpool,Chelsea,0,Loss,0,1,50,3,2,76,0.67,2.0,0.8,Moderate
+2016-07-31 05:05:00,Liverpool,Milan  ,1,Win,2,0,61,13,4,86,0.31,2.2,0.8,High
+2016-08-02 03:30:00,Liverpool,Roma  ,1,Loss,1,2,60,11,6,86,0.55,1.4,0.8,High
+2016-08-06 19:15:00,Liverpool,Barcelona  ,1,Win,4,0,35,9,5,90,0.56,1.8,0.6,Low
+2016-08-07 16:45:00,Liverpool,Mainz 05,0,Loss,0,4,52,3,0,79,0.0,1.4,0.6,Moderate
+2016-08-14 18:00:00,Liverpool,Arsenal,0,Win,4,3,49,16,7,79,0.44,2.2,0.4,Moderate
+2016-08-20 17:00:00,Liverpool,Burnley,0,Loss,0,2,80,26,5,90,0.19,1.8,0.6,Very High
+2016-08-23 21:45:00,Liverpool,Burton Albion,0,Win,5,0,58,14,8,90,0.57,2.6,0.4,High
+2016-08-27 14:30:00,Liverpool,Tottenham,0,Draw,1,1,51,13,3,75,0.23,2.0,0.6,Moderate
+2016-09-10 19:30:00,Liverpool,Leicester City  ,1,Win,4,1,62,17,11,81,0.65,2.8,0.4,High
+2016-09-20 21:45:00,Liverpool,Derby County,0,Win,3,0,73,18,7,87,0.39,3.0,0.6,Very High
+2016-09-24 17:00:00,Liverpool,Hull City  ,1,Win,5,1,74,32,12,91,0.38,3.0,0.6,Very High
+2016-10-01 14:30:00,Liverpool,Swansea City,0,Win,2,1,59,18,6,83,0.33,3.2,0.8,High
+2016-10-17 22:00:00,Liverpool,Manchester United  ,1,Draw,0,0,65,9,3,81,0.33,2.4,0.8,High
+2016-10-22 19:30:00,Liverpool,West Bromwich  ,1,Win,2,1,68,21,7,85,0.33,2.4,0.8,High
+2016-10-25 21:45:00,Liverpool,Tottenham  ,1,Win,2,1,46,18,9,81,0.5,2.2,0.8,Moderate
+2016-10-29 19:30:00,Liverpool,Crystal Palace,0,Win,4,2,55,17,10,77,0.59,2.0,0.8,Moderate
+2016-11-06 17:15:00,Liverpool,Watford  ,1,Win,6,1,60,28,17,79,0.61,2.8,0.8,High
+2016-11-19 18:00:00,Liverpool,Southampton,0,Draw,0,0,65,15,2,81,0.13,2.8,0.8,High
+2016-11-26 18:00:00,Liverpool,Sunderland  ,1,Win,2,0,77,27,7,87,0.26,2.8,0.8,Very High
+2016-11-29 22:45:00,Liverpool,Leeds United  ,1,Win,2,0,72,13,4,87,0.31,2.8,0.8,Very High
+2016-12-04 16:30:00,Liverpool,Bournemouth,0,Loss,3,4,60,10,3,84,0.3,2.6,0.8,High
+2016-12-11 19:30:00,Liverpool,West Ham United  ,1,Draw,2,2,67,19,3,84,0.16,1.8,0.6,High
+2016-12-14 22:45:00,Liverpool,Middlesbrough,0,Win,3,0,63,15,4,88,0.27,2.4,0.4,High
+2016-12-19 23:00:00,Liverpool,Everton,0,Win,1,0,68,11,4,82,0.36,2.2,0.6,High
+2016-12-27 20:15:00,Liverpool,Stoke City  ,1,Win,4,1,64,20,6,82,0.3,2.6,0.6,High
+2016-12-31 20:30:00,Liverpool,Manchester City  ,1,Win,1,0,43,5,1,70,0.2,2.2,0.6,Moderate
+2017-01-02 18:00:00,Liverpool,Sunderland,0,Draw,2,2,71,21,15,87,0.71,2.0,0.8,Very High
+2017-01-08 16:30:00,Liverpool,Plymouth Argyle  ,1,Draw,0,0,77,28,4,88,0.14,1.0,0.8,Very High
+2017-01-11 22:45:00,Liverpool,Southampton,0,Loss,0,1,68,9,2,86,0.22,0.67,0.6,High
+2017-01-15 19:00:00,Liverpool,Manchester United,0,Draw,1,1,44,13,4,72,0.31,0.75,0.4,Moderate
+2017-01-18 22:45:00,Liverpool,Plymouth Argyle,0,Win,1,0,68,16,4,88,0.25,0.8,0.2,High
+2017-01-21 15:30:00,Liverpool,Swansea City  ,1,Loss,2,3,74,16,5,87,0.31,0.8,0.2,Very High
+2017-01-25 23:00:00,Liverpool,Southampton  ,1,Loss,0,1,72,13,3,85,0.23,0.8,0.2,Very High
+2017-01-28 15:30:00,Liverpool,Wolverhampton Wanderers  ,1,Loss,1,2,79,20,5,86,0.25,1.0,0.2,Very High
+2017-01-31 23:00:00,Liverpool,Chelsea  ,1,Draw,1,1,62,7,3,79,0.43,1.0,0.2,High
+2017-02-04 18:00:00,Liverpool,Hull City,0,Loss,0,2,72,22,5,83,0.23,0.8,0.2,Very High
+2017-02-11 20:30:00,Liverpool,Tottenham  ,1,Win,2,0,51,17,9,70,0.53,0.8,0.0,Moderate
+2017-02-27 23:00:00,Liverpool,Leicester City,0,Loss,1,3,69,17,7,85,0.41,1.0,0.2,High
+2017-03-04 20:30:00,Liverpool,Arsenal  ,1,Win,3,1,53,18,7,75,0.39,1.4,0.2,Moderate
+2017-03-12 19:00:00,Liverpool,Burnley  ,1,Win,2,1,64,10,3,76,0.3,1.6,0.4,High
+2017-03-19 19:30:00,Liverpool,Manchester City,0,Draw,1,1,40,13,4,78,0.31,1.8,0.6,Low
+2017-04-01 14:30:00,Liverpool,Everton  ,1,Win,3,1,51,10,6,78,0.6,2.0,0.6,Moderate
+2017-04-05 22:00:00,Liverpool,Bournemouth  ,1,Draw,2,2,66,20,8,84,0.4,2.2,0.6,High
+2017-04-08 17:00:00,Liverpool,Stoke City,0,Win,2,1,56,15,4,78,0.27,2.0,0.6,High
+2017-04-16 15:30:00,Liverpool,West Bromwich,0,Win,1,0,64,15,2,82,0.13,1.8,0.6,High
+2017-04-23 18:30:00,Liverpool,Crystal Palace  ,1,Loss,1,2,72,14,1,83,0.07,1.8,0.6,Very High
+2017-05-01 22:00:00,Liverpool,Watford,0,Win,1,0,60,12,8,80,0.67,1.4,0.6,High
+2017-05-07 15:30:00,Liverpool,Southampton  ,1,Draw,0,0,65,17,8,83,0.47,1.0,0.6,High
+2017-05-14 16:15:00,Liverpool,West Ham United,0,Win,4,0,67,26,11,87,0.42,1.4,0.6,High
+2017-05-21 17:00:00,Liverpool,Middlesbrough  ,1,Win,3,0,74,25,10,89,0.4,1.8,0.6,Very High
+2017-05-24 13:00:00,Liverpool,Sydney Olympic,0,Win,3,0,0,0,0,89,inf,2.2,0.6,
+2017-07-12 21:45:00,Liverpool,Tranmere Rovers,0,Win,4,0,70,21,10,92,0.48,2.8,0.8,High
+2017-07-14 21:30:00,Liverpool,Wigan Athletic,0,Draw,1,1,53,26,10,82,0.38,3.0,0.8,Moderate
+2017-07-19 15:30:00,Liverpool,Crystal Palace  ,1,Win,2,0,54,16,11,91,0.69,2.6,0.8,Moderate
+2017-07-22 15:30:00,Liverpool,Leicester City  ,1,Win,2,1,62,10,6,89,0.6,2.4,0.8,High
+2017-07-29 19:00:00,Liverpool,Hertha Berlin,0,Win,3,0,49,11,6,90,0.55,2.4,0.8,Moderate
+2017-08-01 21:30:00,Liverpool,Bayern München,0,Win,3,0,37,9,5,84,0.56,2.2,0.8,Low
+2017-08-05 19:15:00,Liverpool,Athletic Bilbao  ,1,Win,3,1,60,12,7,86,0.58,2.6,0.8,High
+2017-08-12 14:30:00,Liverpool,Watford,0,Draw,3,3,54,14,5,74,0.36,2.8,1.0,Moderate
+2017-08-15 21:45:00,Liverpool,Hoffenheim,0,Win,2,1,37,14,8,80,0.57,2.8,0.8,Low
+2017-08-19 17:00:00,Liverpool,Crystal Palace  ,1,Win,1,0,72,23,13,85,0.57,2.4,0.8,Very High
+2017-08-23 21:45:00,Liverpool,Hoffenheim  ,1,Win,4,2,45,20,9,84,0.45,2.6,0.8,Moderate
+2017-08-27 18:00:00,Liverpool,Arsenal  ,1,Win,4,0,49,18,10,81,0.56,2.8,0.8,Moderate
+2017-09-09 14:30:00,Liverpool,Manchester City,0,Loss,0,5,34,7,3,77,0.43,2.2,0.8,Low
+2017-09-13 21:45:00,Liverpool,Sevilla  ,1,Draw,2,2,49,24,7,76,0.29,2.2,0.8,Moderate
+2017-09-16 17:00:00,Liverpool,Burnley  ,1,Draw,1,1,71,35,9,86,0.26,2.2,0.6,Very High
+2017-09-19 21:45:00,Liverpool,Leicester City,0,Loss,0,2,70,21,3,85,0.14,1.4,0.4,High
+2017-09-23 19:30:00,Liverpool,Leicester City,0,Win,3,2,57,23,6,72,0.26,1.2,0.2,High
+2017-09-26 21:45:00,Liverpool,Spartak Moscow,0,Draw,1,1,64,16,6,84,0.38,1.4,0.2,High
+2017-10-01 18:30:00,Liverpool,Newcastle United,0,Draw,1,1,68,17,2,84,0.12,1.2,0.2,High
+2017-10-14 14:30:00,Liverpool,Manchester United  ,1,Draw,0,0,62,19,5,86,0.26,1.0,0.2,High
+2017-10-17 21:45:00,Liverpool,Maribor,0,Win,7,0,70,26,14,90,0.54,2.4,0.2,High
+2017-10-22 18:00:00,Liverpool,Tottenham,0,Loss,1,4,64,12,7,87,0.58,2.0,0.4,High
+2017-10-28 17:00:00,Liverpool,Huddersfield Town  ,1,Win,3,0,73,16,8,86,0.5,2.4,0.2,Very High
+2017-11-01 22:45:00,Liverpool,Maribor  ,1,Win,3,0,75,23,9,91,0.39,2.8,0.4,Very High
+2017-11-04 20:30:00,Liverpool,West Ham United,0,Win,4,1,52,15,7,78,0.47,3.6,0.6,Moderate
+2017-11-18 18:00:00,Liverpool,Southampton  ,1,Win,3,0,61,21,8,84,0.38,2.8,0.8,High
+2017-11-21 22:45:00,Liverpool,Sevilla,0,Draw,3,3,30,13,7,62,0.54,3.2,0.8,Low
+2017-11-29 23:00:00,Liverpool,Stoke City,0,Win,3,0,60,14,7,81,0.5,2.8,0.8,High
+2017-12-02 18:00:00,Liverpool,Brighton & Hove Albion,0,Win,5,1,57,12,6,88,0.5,3.0,0.8,High
+2017-12-06 22:45:00,Liverpool,Spartak Moscow  ,1,Win,7,0,53,17,10,86,0.59,3.8,0.8,Moderate
+2017-12-10 17:15:00,Liverpool,Everton  ,1,Draw,1,1,79,23,3,88,0.13,3.4,0.8,Very High
+2017-12-13 23:00:00,Liverpool,West Bromwich  ,1,Draw,0,0,70,14,5,86,0.36,3.2,0.6,High
+2017-12-17 19:30:00,Liverpool,Bournemouth,0,Win,4,0,56,21,7,88,0.33,3.4,0.6,High
+2017-12-22 22:45:00,Liverpool,Arsenal,0,Draw,3,3,46,14,9,77,0.64,3.0,0.6,Moderate
+2017-12-26 20:30:00,Liverpool,Swansea City  ,1,Win,5,0,55,22,9,88,0.41,2.6,0.4,Moderate
+2017-12-30 18:00:00,Liverpool,Leicester City  ,1,Win,2,1,61,18,6,81,0.33,2.8,0.4,High
+2018-01-01 18:00:00,Liverpool,Burnley,0,Win,2,1,58,19,5,80,0.26,2.0,0.6,High
+2018-01-05 22:55:00,Liverpool,Everton  ,1,Win,2,1,61,14,4,79,0.29,2.0,0.8,High
+2018-01-14 19:00:00,Liverpool,Manchester City  ,1,Win,4,3,36,16,7,75,0.44,2.67,0.8,Low
+2018-01-22 23:00:00,Liverpool,Swansea City,0,Loss,0,1,72,21,4,88,0.19,2.0,1.0,Very High
+2018-01-27 22:45:00,Liverpool,West Bromwich  ,1,Loss,2,3,68,23,8,83,0.35,2.0,0.8,High
+2018-01-30 23:00:00,Liverpool,Huddersfield Town,0,Win,3,0,75,14,7,89,0.5,2.2,0.6,Very High
+2018-02-04 19:30:00,Liverpool,Tottenham  ,1,Draw,2,2,34,9,3,68,0.33,2.2,0.6,Low
+2018-02-11 19:30:00,Liverpool,Southampton,0,Win,2,0,48,16,4,78,0.25,1.8,0.4,Moderate
+2018-02-14 22:45:00,Liverpool,Porto,0,Win,5,0,55,14,6,82,0.43,2.8,0.4,Moderate
+2018-02-24 18:00:00,Liverpool,West Ham United  ,1,Win,4,1,68,21,12,86,0.57,3.2,0.6,High
+2018-03-03 20:30:00,Liverpool,Newcastle United  ,1,Win,2,0,71,14,3,85,0.21,3.0,0.8,Very High
+2018-03-06 22:45:00,Liverpool,Porto  ,1,Draw,0,0,66,12,5,88,0.42,2.6,0.8,High
+2018-03-10 15:30:00,Liverpool,Manchester United,0,Loss,1,2,68,14,2,83,0.14,2.4,0.8,High
+2018-03-17 20:30:00,Liverpool,Watford  ,1,Win,5,0,58,13,10,82,0.77,2.4,0.6,High
+2018-03-31 14:30:00,Liverpool,Crystal Palace,0,Win,2,1,68,16,6,83,0.38,2.0,0.6,High
+2018-04-04 21:45:00,Liverpool,Manchester City  ,1,Win,3,0,34,9,5,71,0.56,2.2,0.6,Low
+2018-04-07 14:30:00,Liverpool,Everton,0,Draw,0,0,62,10,3,80,0.3,2.2,0.6,High
+2018-04-10 21:45:00,Liverpool,Manchester City,0,Win,2,1,32,5,3,68,0.6,2.4,0.6,Low
+2018-04-14 19:30:00,Liverpool,Bournemouth  ,1,Win,3,0,62,20,7,86,0.35,2.0,0.8,High
+2018-04-21 14:30:00,Liverpool,West Bromwich,0,Draw,2,2,62,9,3,84,0.33,2.0,0.8,High
+2018-04-24 21:45:00,Liverpool,Roma  ,1,Win,5,2,49,21,12,75,0.57,2.4,0.6,Moderate
+2018-04-28 14:30:00,Liverpool,Stoke City  ,1,Draw,0,0,72,20,2,83,0.1,2.4,0.6,Very High
+2018-05-02 21:45:00,Liverpool,Roma,0,Loss,2,4,40,11,5,70,0.45,2.4,0.6,Low
+2018-05-06 18:30:00,Liverpool,Chelsea,0,Loss,0,1,68,10,5,88,0.5,1.8,0.4,High
+2018-05-13 17:00:00,Liverpool,Brighton & Hove Albion  ,1,Win,4,0,72,22,11,89,0.5,2.2,0.2,Very High
+2018-05-26 21:45:00,Liverpool,Real Madrid,0,Loss,1,3,34,13,2,76,0.15,1.4,0.4,Low
+2018-07-07 17:00:00,Liverpool,Chester,0,Win,7,0,73,22,12,89,0.55,2.8,0.2,Very High
+2018-07-10 21:30:00,Liverpool,Tranmere Rovers,0,Win,3,2,77,24,8,90,0.33,3.0,0.4,Very High
+2018-07-14 17:00:00,Liverpool,Bury,0,Draw,0,0,76,17,6,87,0.35,3.0,0.6,Very High
+2018-07-19 21:45:00,Liverpool,Blackburn Rovers,0,Win,2,0,70,16,6,85,0.38,2.6,0.6,High
+2018-07-22 23:05:00,Liverpool,Borussia Dortmund  ,1,Loss,1,3,48,8,5,86,0.62,2.6,0.6,Moderate
+2018-07-26 03:05:00,Liverpool,Manchester City,0,Win,2,1,53,17,5,83,0.29,1.2,0.6,Moderate
+2018-07-29 00:00:00,Liverpool,Manchester United,0,Win,4,1,65,16,9,87,0.56,2.0,0.6,High
+2018-08-04 20:00:00,Liverpool,Napoli  ,1,Win,5,0,48,17,11,86,0.65,3.4,0.6,Moderate
+2018-08-07 21:30:00,Liverpool,Torino  ,1,Win,3,1,68,15,8,88,0.53,3.6,0.8,High
+2018-08-12 15:30:00,Liverpool,West Ham United  ,1,Win,4,0,65,18,8,90,0.44,4.0,0.8,High
+2018-08-20 22:00:00,Liverpool,Crystal Palace,0,Win,2,0,63,16,6,89,0.38,3.6,1.0,High
+2018-08-25 19:30:00,Liverpool,Brighton & Hove Albion  ,1,Win,1,0,70,22,8,87,0.36,3.0,1.0,High
+2018-09-01 14:30:00,Liverpool,Leicester City,0,Win,2,1,49,10,4,79,0.4,2.4,1.0,Moderate
+2018-09-15 14:30:00,Liverpool,Tottenham,0,Win,2,1,40,17,10,75,0.59,2.2,1.0,Low
+2018-09-18 22:00:00,Liverpool,Paris Saint-Germain  ,1,Win,3,2,52,17,7,83,0.41,2.0,1.0,Moderate
+2018-09-22 17:00:00,Liverpool,Southampton  ,1,Win,3,0,61,12,4,86,0.33,2.2,1.0,High
+2018-09-26 21:45:00,Liverpool,Chelsea  ,1,Loss,1,2,46,18,7,83,0.39,2.2,1.0,Moderate
+2018-09-29 19:30:00,Liverpool,Chelsea,0,Draw,1,1,53,13,6,84,0.46,2.0,0.8,Moderate
+2018-10-03 22:00:00,Liverpool,Napoli,0,Loss,0,1,43,4,0,80,0.0,1.6,0.6,Moderate
+2018-10-07 18:30:00,Liverpool,Manchester City  ,1,Draw,0,0,49,7,2,83,0.29,1.0,0.4,Moderate
+2018-10-20 19:30:00,Liverpool,Huddersfield Town,0,Win,1,0,52,11,2,81,0.18,0.6,0.2,Moderate
+2018-10-24 22:00:00,Liverpool,Kızılyıldız  ,1,Win,4,0,65,21,11,82,0.52,1.2,0.2,High
+2018-10-27 17:00:00,Liverpool,Cardiff City  ,1,Win,4,1,80,19,7,89,0.37,1.8,0.4,Very High
+2018-11-03 20:30:00,Liverpool,Arsenal,0,Draw,1,1,38,13,4,78,0.31,2.0,0.6,Low
+2018-11-06 20:55:00,Liverpool,Kızılyıldız,0,Loss,0,2,72,23,4,82,0.17,2.0,0.6,Very High
+2018-11-11 15:00:00,Liverpool,Fulham  ,1,Win,2,0,73,21,7,87,0.33,2.2,0.6,Very High
+2018-11-24 18:00:00,Liverpool,Watford,0,Win,3,0,64,10,7,83,0.7,2.0,0.6,High
+2018-11-28 23:00:00,Liverpool,Paris Saint-Germain,0,Loss,1,2,56,8,1,84,0.12,1.4,0.6,High
+2018-12-02 19:15:00,Liverpool,Everton  ,1,Win,1,0,58,16,3,80,0.19,1.4,0.4,High
+2018-12-05 22:45:00,Liverpool,Burnley,0,Win,3,1,74,18,12,85,0.67,2.0,0.6,Very High
+2018-12-08 15:30:00,Liverpool,Bournemouth,0,Win,4,0,60,10,4,84,0.4,2.4,0.8,High
+2018-12-11 23:00:00,Liverpool,Napoli  ,1,Win,1,0,48,23,5,79,0.22,2.0,0.8,Moderate
+2018-12-16 19:00:00,Liverpool,Manchester United  ,1,Win,3,1,64,36,11,81,0.31,2.4,0.8,High
+2018-12-21 23:00:00,Liverpool,Wolverhampton,0,Win,2,0,62,15,6,85,0.4,2.6,1.0,High
+2018-12-26 18:00:00,Liverpool,Newcastle United  ,1,Win,4,0,75,16,8,87,0.5,2.8,1.0,Very High
+2018-12-29 20:30:00,Liverpool,Arsenal  ,1,Win,5,1,48,15,10,83,0.67,3.0,1.0,Moderate
+2019-01-03 23:00:00,Liverpool,Manchester City,0,Loss,1,2,50,7,5,79,0.71,1.0,1.0,Moderate
+2019-01-07 22:45:00,Liverpool,Wolverhampton,0,Loss,1,2,61,8,2,87,0.25,1.0,0.8,High
+2019-01-12 18:00:00,Liverpool,Brighton & Hove Albion,0,Win,1,0,71,10,3,85,0.3,1.0,0.6,Very High
+2019-01-19 18:00:00,Liverpool,Crystal Palace  ,1,Win,4,3,71,19,9,86,0.47,1.75,0.6,Very High
+2019-01-30 23:00:00,Liverpool,Leicester City  ,1,Draw,1,1,72,10,3,87,0.3,1.6,0.6,Very High
+2019-02-04 23:00:00,Liverpool,West Ham United,0,Draw,1,1,73,11,6,84,0.55,1.6,0.4,Very High
+2019-02-09 18:00:00,Liverpool,Bournemouth  ,1,Win,3,0,66,20,9,89,0.45,2.0,0.4,High
+2019-02-19 23:00:00,Liverpool,Bayern München  ,1,Draw,0,0,49,15,2,78,0.13,1.8,0.6,Moderate
+2019-02-24 17:05:00,Liverpool,Manchester United,0,Draw,0,0,65,7,1,85,0.14,1.0,0.4,High
+2019-02-27 23:00:00,Liverpool,Watford  ,1,Win,5,0,62,19,10,85,0.53,1.8,0.2,High
+2019-03-03 19:15:00,Liverpool,Everton,0,Draw,0,0,58,10,3,76,0.3,1.6,0.4,High
+2019-03-10 15:00:00,Liverpool,Burnley  ,1,Win,4,2,69,23,5,81,0.22,1.8,0.4,High
+2019-03-13 23:00:00,Liverpool,Bayern München,0,Win,3,1,42,10,6,74,0.6,2.4,0.4,Moderate
+2019-03-17 17:15:00,Liverpool,Fulham,0,Win,2,1,63,16,6,84,0.38,2.8,0.6,High
+2019-03-31 18:30:00,Liverpool,Tottenham  ,1,Win,2,1,49,14,3,80,0.21,2.2,0.8,Moderate
+2019-04-05 22:00:00,Liverpool,Southampton,0,Win,3,1,67,17,5,82,0.29,2.8,0.8,High
+2019-04-09 22:00:00,Liverpool,Porto  ,1,Win,2,0,64,15,3,83,0.2,2.4,1.0,High
+2019-04-14 18:30:00,Liverpool,Chelsea  ,1,Win,2,0,62,15,7,86,0.47,2.2,1.0,High
+2019-04-17 22:00:00,Liverpool,Porto,0,Win,4,1,49,13,5,74,0.38,2.6,1.0,Moderate
+2019-04-21 18:00:00,Liverpool,Cardiff City,0,Win,2,0,76,17,6,86,0.35,2.6,1.0,Very High
+2019-04-26 22:00:00,Liverpool,Huddersfield Town  ,1,Win,5,0,70,21,7,88,0.33,3.0,1.0,High
+2019-05-01 22:00:00,Liverpool,Barcelona,0,Loss,0,3,52,15,4,83,0.27,2.6,1.0,Moderate
+2019-05-04 21:45:00,Liverpool,Newcastle United,0,Win,3,2,69,11,4,84,0.36,2.8,0.8,High
+2019-05-07 22:00:00,Liverpool,Barcelona  ,1,Win,4,0,43,13,7,78,0.54,2.8,0.8,Moderate
+2019-05-12 17:00:00,Liverpool,Wolverhampton  ,1,Win,2,0,59,13,5,84,0.38,2.8,0.8,High
+2019-06-01 22:00:00,Liverpool,Tottenham,0,Win,2,0,35,14,3,64,0.21,2.2,0.8,Low
+2019-07-11 21:30:00,Liverpool,Tranmere Rovers,0,Win,6,0,69,19,11,90,0.58,3.4,0.8,High
+2019-07-14 17:00:00,Liverpool,Bradford City,0,Win,3,1,77,19,6,91,0.32,3.4,1.0,Very High
+2019-07-20 03:00:00,Liverpool,Borussia Dortmund  ,1,Loss,2,3,44,12,5,88,0.42,3.0,1.0,Moderate
+2019-07-22 01:00:00,Liverpool,Sevilla  ,1,Loss,1,2,53,9,3,83,0.33,2.8,0.8,Moderate
+2019-07-25 03:05:00,Liverpool,Sporting CP  ,1,Draw,2,2,55,16,5,84,0.31,2.8,0.6,Moderate
+2019-07-28 19:00:00,Liverpool,Napoli  ,1,Loss,0,3,59,12,3,90,0.25,1.6,0.4,High
+2019-07-31 20:00:00,Liverpool,Lyon  ,1,Win,3,1,62,15,8,90,0.53,1.6,0.2,High
+2019-08-04 17:00:00,Liverpool,Manchester City  ,1,Draw,1,1,50,16,9,86,0.56,1.4,0.2,Moderate
+2019-08-09 22:00:00,Liverpool,Norwich City  ,1,Win,4,1,58,15,7,81,0.47,2.0,0.2,High
+2019-08-14 22:00:00,Liverpool,Chelsea  ,1,Draw,2,2,52,21,11,82,0.52,2.0,0.4,Moderate
+2019-08-17 17:00:00,Liverpool,Southampton,0,Win,2,1,64,15,6,78,0.4,2.2,0.4,High
+2019-08-24 19:30:00,Liverpool,Arsenal  ,1,Win,3,1,52,25,5,86,0.2,2.6,0.6,Moderate
+2019-08-31 19:30:00,Liverpool,Burnley,0,Win,3,0,64,15,7,78,0.47,2.4,0.6,High
+2019-09-14 14:30:00,Liverpool,Newcastle United  ,1,Win,3,1,75,21,9,90,0.43,2.6,0.8,Very High
+2019-09-17 22:00:00,Liverpool,Napoli,0,Loss,0,2,52,13,4,85,0.31,2.2,0.8,Moderate
+2019-09-22 18:30:00,Liverpool,Chelsea,0,Win,2,1,45,6,3,73,0.5,2.2,0.8,Moderate
+2019-09-25 21:45:00,Liverpool,Milton Keynes Dons,0,Win,2,0,78,19,6,89,0.32,2.0,0.8,Very High
+2019-09-28 14:30:00,Liverpool,Sheffield United,0,Win,1,0,70,16,4,86,0.25,1.6,0.8,High
+2019-10-02 22:00:00,Liverpool,Salzburg  ,1,Win,4,3,70,10,5,84,0.5,1.8,0.8,High
+2019-10-05 17:00:00,Liverpool,Leicester City  ,1,Win,2,1,51,18,8,78,0.44,2.2,0.8,Moderate
+2019-10-20 18:30:00,Liverpool,Manchester United,0,Draw,1,1,68,10,4,84,0.4,2.0,1.0,High
+2019-10-23 22:00:00,Liverpool,Genk,0,Win,4,1,74,17,7,89,0.41,2.4,0.8,Very High
+2019-10-27 19:30:00,Liverpool,Tottenham  ,1,Win,2,1,68,21,13,84,0.62,2.6,0.8,High
+2019-10-30 22:30:00,Liverpool,Arsenal  ,1,Draw,5,5,66,15,6,86,0.4,2.8,0.8,High
+2019-11-02 18:00:00,Liverpool,Aston Villa,0,Win,2,1,74,25,6,84,0.24,2.8,0.6,Very High
+2019-11-05 23:00:00,Liverpool,Genk  ,1,Win,2,1,72,27,8,87,0.3,3.0,0.6,Very High
+2019-11-10 19:30:00,Liverpool,Manchester City  ,1,Win,3,1,45,12,5,78,0.42,2.8,0.8,Moderate
+2019-11-23 18:00:00,Liverpool,Crystal Palace,0,Win,2,1,60,12,4,82,0.33,2.8,0.8,High
+2019-11-27 23:00:00,Liverpool,Napoli  ,1,Draw,1,1,72,15,5,88,0.33,2.0,0.8,Very High
+2019-11-30 18:00:00,Liverpool,Brighton & Hove Albion  ,1,Win,2,1,45,15,7,80,0.47,2.0,0.8,Moderate
+2019-12-04 23:15:00,Liverpool,Everton  ,1,Win,5,2,58,11,5,81,0.45,2.6,0.8,High
+2019-12-07 18:00:00,Liverpool,Bournemouth,0,Win,3,0,74,21,9,89,0.43,2.6,0.8,Very High
+2019-12-10 20:55:00,Liverpool,Salzburg,0,Win,2,0,57,22,7,81,0.32,2.6,0.8,High
+2019-12-14 15:30:00,Liverpool,Watford  ,1,Win,2,0,68,16,6,83,0.38,2.8,0.8,High
+2019-12-17 22:45:00,Liverpool,Aston Villa,0,Loss,0,5,57,15,8,86,0.53,2.4,1.0,High
+2019-12-18 20:30:00,Liverpool,Monterrey,0,Win,2,1,68,12,6,88,0.5,1.8,0.8,High
+2019-12-21 20:30:00,Liverpool,Flamengo  ,1,Win,1,0,47,18,6,81,0.33,1.4,0.8,Moderate
+2019-12-26 23:00:00,Liverpool,Leicester City,0,Win,4,0,59,15,6,86,0.4,1.8,0.8,High
+2019-12-29 19:30:00,Liverpool,Wolverhampton  ,1,Win,1,0,63,10,3,86,0.3,1.6,0.8,High
+2020-01-02 23:00:00,Liverpool,Sheffield United  ,1,Win,2,0,75,19,7,90,0.37,2.0,0.8,Very High
+2020-01-05 19:01:00,Liverpool,Everton  ,1,Win,1,0,57,12,5,81,0.42,1.5,1.0,High
+2020-01-11 20:30:00,Liverpool,Tottenham,0,Win,1,0,67,13,7,87,0.54,1.33,1.0,High
+2020-01-19 19:30:00,Liverpool,Manchester United  ,1,Win,2,0,53,16,5,79,0.31,1.5,1.0,Moderate
+2020-01-23 23:00:00,Liverpool,Wolverhampton,0,Win,2,1,54,13,6,83,0.46,1.6,1.0,Moderate
+2020-01-26 20:00:00,Liverpool,Shrewsbury,0,Draw,2,2,70,14,4,83,0.29,1.6,1.0,High
+2020-01-29 22:45:00,Liverpool,West Ham United,0,Win,2,0,71,13,5,89,0.38,1.8,0.8,Very High
+2020-02-01 18:00:00,Liverpool,Southampton  ,1,Win,4,0,62,16,9,76,0.56,2.4,0.8,High
+2020-02-04 22:45:00,Liverpool,Shrewsbury  ,1,Win,1,0,70,14,4,80,0.29,2.2,0.8,High
+2020-02-15 20:30:00,Liverpool,Norwich City,0,Win,1,0,63,17,6,84,0.35,2.0,0.8,High
+2020-02-18 23:00:00,Liverpool,Atletico Madrid,0,Loss,0,1,73,8,0,85,0.0,1.6,0.8,Very High
+2020-02-24 23:00:00,Liverpool,West Ham United  ,1,Win,3,2,69,25,7,85,0.28,1.8,0.8,High
+2020-02-29 20:30:00,Liverpool,Watford,0,Loss,0,3,71,7,1,85,0.14,1.0,0.8,Very High
+2020-03-03 22:45:00,Liverpool,Chelsea,0,Loss,0,2,58,14,5,82,0.36,0.8,0.6,High
+2020-03-07 15:30:00,Liverpool,Bournemouth  ,1,Win,2,1,74,14,6,85,0.43,1.0,0.4,Very High
+2020-03-11 23:00:00,Liverpool,Atletico Madrid  ,1,Loss,2,3,71,34,11,83,0.32,1.4,0.4,Very High
+2020-06-21 21:00:00,Liverpool,Everton,0,Draw,0,0,70,10,3,85,0.3,0.8,0.4,High
+2020-06-24 22:15:00,Liverpool,Crystal Palace  ,1,Win,4,0,73,21,7,89,0.33,1.6,0.2,Very High
+2020-07-02 22:15:00,Liverpool,Manchester City,0,Loss,0,4,53,11,3,86,0.27,1.6,0.4,Moderate
+2020-07-05 18:30:00,Liverpool,Aston Villa  ,1,Win,2,0,71,6,4,84,0.67,1.6,0.4,Very High
+2020-07-08 22:15:00,Liverpool,Brighton & Hove Albion,0,Win,3,1,56,20,8,83,0.4,1.8,0.4,High
+2020-07-11 17:00:00,Liverpool,Burnley  ,1,Draw,1,1,71,23,9,86,0.39,2.0,0.6,Very High
+2020-07-15 22:15:00,Liverpool,Arsenal,0,Loss,1,2,69,24,8,85,0.33,1.4,0.6,High
+2020-07-22 22:15:00,Liverpool,Chelsea  ,1,Win,5,3,50,10,7,81,0.7,2.4,0.4,Moderate
+2020-07-26 18:00:00,Liverpool,Newcastle United,0,Win,3,1,75,14,6,89,0.43,2.6,0.6,Very High
+2020-08-22 19:00:00,Liverpool,Stuttgart  ,1,Win,3,0,59,10,6,89,0.6,2.6,0.6,High
+2020-08-25 17:00:00,Liverpool,Salzburg,0,Draw,2,2,65,11,4,82,0.36,2.8,0.6,High
+2020-08-29 18:30:00,Liverpool,Arsenal,0,Draw,1,1,59,15,4,84,0.27,2.8,0.6,High
+2020-09-05 17:00:00,Liverpool,Blackpool  ,1,Win,7,2,67,26,14,86,0.54,3.2,0.6,High
+2020-09-12 19:30:00,Liverpool,Leeds United  ,1,Win,4,3,49,22,6,76,0.27,3.4,0.6,Moderate
+2020-09-20 18:30:00,Liverpool,Chelsea,0,Win,2,0,61,18,6,89,0.33,3.2,0.6,High
+2020-09-24 21:45:00,Liverpool,Lincoln City,0,Win,7,2,71,23,12,91,0.52,4.2,0.6,Very High
+2020-09-28 22:00:00,Liverpool,Arsenal  ,1,Win,3,1,66,21,8,88,0.38,4.6,0.8,High
+2020-10-01 21:45:00,Liverpool,Arsenal  ,1,Draw,0,0,56,16,7,80,0.44,3.2,1.0,High
+2020-10-04 21:15:00,Liverpool,Aston Villa,0,Loss,2,7,70,14,8,85,0.57,2.8,0.8,High
+2020-10-17 14:30:00,Liverpool,Everton,0,Draw,2,2,58,22,8,83,0.36,2.8,0.6,High
+2020-10-21 22:00:00,Liverpool,Ajax,0,Win,1,0,52,16,6,75,0.38,1.6,0.4,Moderate
+2020-10-24 22:00:00,Liverpool,Sheffield United  ,1,Win,2,1,62,17,5,86,0.29,1.4,0.4,High
+2020-10-27 23:00:00,Liverpool,Midtjylland  ,1,Win,2,0,63,9,2,85,0.22,1.8,0.4,High
+2020-10-31 20:30:00,Liverpool,West Ham United  ,1,Win,2,1,72,9,5,88,0.56,1.8,0.6,Very High
+2020-11-03 23:00:00,Liverpool,Atalanta,0,Win,5,0,56,15,12,87,0.8,2.4,0.8,High
+2020-11-08 19:30:00,Liverpool,Manchester City,0,Draw,1,1,45,10,3,82,0.3,2.4,1.0,Moderate
+2020-11-22 22:15:00,Liverpool,Leicester City  ,1,Win,3,0,56,24,13,85,0.54,2.6,0.8,High
+2020-11-25 23:00:00,Liverpool,Atalanta  ,1,Loss,0,2,54,4,0,85,0.0,2.2,0.8,Moderate
+2020-11-28 15:30:00,Liverpool,Brighton & Hove Albion,0,Draw,1,1,60,6,2,81,0.33,2.0,0.6,High
+2020-12-01 23:00:00,Liverpool,Ajax  ,1,Win,1,0,44,15,5,81,0.33,1.2,0.4,Moderate
+2020-12-06 22:15:00,Liverpool,Wolverhampton  ,1,Win,4,0,61,11,6,90,0.55,1.8,0.4,High
+2020-12-09 20:55:00,Liverpool,Midtjylland,0,Draw,1,1,50,7,4,75,0.57,1.4,0.6,Moderate
+2020-12-13 19:30:00,Liverpool,Fulham,0,Draw,1,1,75,12,6,87,0.5,1.6,0.4,Very High
+2020-12-16 23:00:00,Liverpool,Tottenham  ,1,Win,2,1,76,17,11,88,0.65,1.8,0.4,Very High
+2020-12-19 15:30:00,Liverpool,Crystal Palace,0,Win,7,0,65,14,8,87,0.57,3.0,0.6,High
+2020-12-27 19:30:00,Liverpool,West Bromwich  ,1,Draw,1,1,78,11,1,88,0.09,2.4,0.6,Very High
+2020-12-30 23:00:00,Liverpool,Newcastle United,0,Draw,0,0,73,11,4,86,0.36,2.2,0.4,Very High
+2021-01-04 23:00:00,Liverpool,Southampton,0,Loss,0,1,67,17,1,80,0.06,0.0,0.4,High
+2021-01-08 22:45:00,Liverpool,Aston Villa,0,Win,4,1,83,29,13,89,0.45,2.0,0.4,Very High
+2021-01-17 19:30:00,Liverpool,Manchester United  ,1,Draw,0,0,66,17,3,86,0.18,1.33,0.4,High
+2021-01-21 23:00:00,Liverpool,Burnley  ,1,Loss,0,1,72,27,6,86,0.22,1.0,0.2,Very High
+2021-01-24 20:00:00,Liverpool,Manchester United,0,Loss,2,3,58,14,6,86,0.43,1.2,0.2,High
+2021-01-28 23:00:00,Liverpool,Tottenham,0,Win,3,1,50,14,7,86,0.5,1.8,0.2,Moderate
+2021-01-31 19:30:00,Liverpool,West Ham United,0,Win,3,1,67,14,5,89,0.36,1.6,0.4,High
+2021-02-03 23:15:00,Liverpool,Brighton & Hove Albion  ,1,Loss,0,1,63,11,1,86,0.09,1.6,0.4,High
+2021-02-07 19:30:00,Liverpool,Manchester City  ,1,Loss,1,4,56,8,3,88,0.38,1.8,0.4,High
+2021-02-13 15:30:00,Liverpool,Leicester City,0,Loss,1,3,62,15,4,83,0.27,1.6,0.4,High
+2021-02-16 23:00:00,Liverpool,RB Leipzig,0,Win,2,0,52,10,3,80,0.3,1.4,0.4,Moderate
+2021-02-20 20:30:00,Liverpool,Everton  ,1,Loss,0,2,71,15,6,88,0.4,0.8,0.4,Very High
+2021-02-28 22:15:00,Liverpool,Sheffield United,0,Win,2,0,61,16,8,84,0.5,1.2,0.2,High
+2021-03-04 23:15:00,Liverpool,Chelsea  ,1,Loss,0,1,54,7,1,87,0.14,1.0,0.4,Moderate
+2021-03-07 17:00:00,Liverpool,Fulham  ,1,Loss,0,1,63,16,3,84,0.19,0.8,0.4,High
+2021-03-10 23:00:00,Liverpool,RB Leipzig  ,1,Win,2,0,40,12,7,72,0.58,0.8,0.4,Low
+2021-03-15 23:00:00,Liverpool,Wolverhampton,0,Win,1,0,47,12,4,76,0.33,1.0,0.4,Moderate
+2021-04-03 22:00:00,Liverpool,Arsenal,0,Win,3,0,64,16,7,86,0.44,1.2,0.6,High
+2021-04-06 22:00:00,Liverpool,Real Madrid,0,Loss,1,3,54,7,1,86,0.14,1.4,0.6,Moderate
+2021-04-10 17:00:00,Liverpool,Aston Villa  ,1,Win,2,1,66,23,10,83,0.43,1.8,0.6,High
+2021-04-14 22:00:00,Liverpool,Real Madrid  ,1,Draw,0,0,56,15,4,83,0.27,1.4,0.8,High
+2021-04-19 22:00:00,Liverpool,Leeds United,0,Draw,1,1,38,17,7,78,0.41,1.4,0.6,Low
+2021-04-24 14:30:00,Liverpool,Newcastle United  ,1,Draw,1,1,68,22,9,91,0.41,1.0,0.4,High
+2021-05-08 22:15:00,Liverpool,Southampton  ,1,Win,2,0,54,14,6,87,0.43,1.2,0.2,Moderate
+2021-05-13 22:15:00,Liverpool,Manchester United,0,Win,4,2,47,17,8,79,0.47,1.6,0.4,Moderate
+2021-05-16 18:30:00,Liverpool,West Bromwich,0,Win,2,1,76,26,6,87,0.23,2.0,0.4,Very High
+2021-05-19 22:15:00,Liverpool,Burnley,0,Win,3,0,59,20,3,85,0.15,2.4,0.6,High
+2021-05-23 18:00:00,Liverpool,Crystal Palace  ,1,Win,2,0,70,19,5,85,0.26,2.6,0.8,High
+2021-07-23 19:15:00,Liverpool,Mainz 05  ,1,Win,1,0,56,12,2,84,0.17,2.4,1.0,High
+2021-07-29 21:20:00,Liverpool,Hertha Berlin  ,1,Loss,3,4,57,17,9,81,0.53,2.2,1.0,High
+2021-08-08 18:30:00,Liverpool,Athletic Bilbao  ,1,Draw,1,1,61,14,6,84,0.43,2.0,0.8,High
+2021-08-09 21:20:00,Liverpool,Osasuna  ,1,Win,3,1,70,22,8,83,0.36,2.0,0.6,High
+2021-08-14 19:30:00,Liverpool,Norwich City,0,Win,3,0,50,19,8,84,0.42,2.2,0.6,Moderate
+2021-08-21 14:30:00,Liverpool,Burnley  ,1,Win,2,0,66,27,9,82,0.33,2.4,0.6,High
+2021-08-28 19:30:00,Liverpool,Chelsea  ,1,Draw,1,1,66,24,7,86,0.29,2.0,0.6,High
+2021-09-12 18:30:00,Liverpool,Leeds United,0,Win,3,0,56,30,9,87,0.3,2.4,0.6,High
+2021-09-15 22:00:00,Liverpool,Milan  ,1,Win,3,2,61,23,8,87,0.35,2.4,0.8,High
+2021-09-18 17:00:00,Liverpool,Crystal Palace  ,1,Win,3,0,60,25,10,84,0.4,2.4,0.8,High
+2021-09-21 21:45:00,Liverpool,Norwich City,0,Win,3,0,53,17,3,85,0.18,2.6,0.8,Moderate
+2021-09-25 19:30:00,Liverpool,Brentford,0,Draw,3,3,67,16,6,83,0.38,3.0,0.8,High
+2021-09-28 22:00:00,Liverpool,Porto,0,Win,5,1,67,21,13,86,0.62,3.4,0.8,High
+2021-10-03 18:30:00,Liverpool,Manchester City  ,1,Draw,2,2,48,6,4,84,0.67,3.2,0.8,Moderate
+2021-10-16 14:30:00,Liverpool,Watford,0,Win,5,0,76,19,8,87,0.42,3.6,0.6,Very High
+2021-10-19 22:00:00,Liverpool,Atletico Madrid,0,Win,3,2,68,11,6,88,0.55,3.6,0.6,High
+2021-10-24 18:30:00,Liverpool,Manchester United,0,Win,5,0,63,19,8,89,0.42,4.0,0.6,High
+2021-10-27 21:45:00,Liverpool,Preston North End,0,Win,2,0,73,9,4,88,0.44,3.4,0.8,Very High
+2021-10-30 17:00:00,Liverpool,Brighton & Hove Albion  ,1,Draw,2,2,58,14,3,86,0.21,3.4,0.8,High
+2021-11-03 23:00:00,Liverpool,Atletico Madrid  ,1,Win,2,0,73,19,6,91,0.32,2.8,0.8,Very High
+2021-11-07 19:30:00,Liverpool,West Ham United,0,Loss,2,3,69,16,5,86,0.31,2.6,0.8,High
+2021-11-20 20:30:00,Liverpool,Arsenal  ,1,Win,4,0,62,19,9,88,0.47,2.4,0.6,High
+2021-11-24 23:00:00,Liverpool,Porto  ,1,Win,2,0,58,11,5,83,0.45,2.4,0.6,High
+2021-11-27 18:00:00,Liverpool,Southampton  ,1,Win,4,0,64,20,6,80,0.3,2.8,0.6,High
+2021-12-01 23:15:00,Liverpool,Everton,0,Win,4,1,69,16,7,82,0.44,3.2,0.8,High
+2021-12-04 18:00:00,Liverpool,Wolverhampton,0,Win,1,0,67,17,5,85,0.29,3.0,0.8,High
+2021-12-11 18:00:00,Liverpool,Aston Villa  ,1,Win,1,0,62,20,5,82,0.25,2.4,1.0,High
+2021-12-16 23:00:00,Liverpool,Newcastle United  ,1,Win,3,1,74,23,8,85,0.35,2.6,1.0,Very High
+2021-12-19 19:30:00,Liverpool,Tottenham,0,Draw,2,2,56,18,6,82,0.33,2.2,1.0,High
+2021-12-22 22:45:00,Liverpool,Leicester City  ,1,Draw,3,3,66,21,5,80,0.24,2.0,0.8,High
+2021-12-28 23:00:00,Liverpool,Leicester City,0,Loss,0,1,63,21,4,82,0.19,1.8,0.6,High
+2022-01-02 19:30:00,Liverpool,Chelsea,0,Draw,2,2,45,10,6,77,0.6,2.0,0.4,Moderate
+2022-01-09 17:00:00,Liverpool,Shrewsbury  ,1,Win,4,1,83,19,6,90,0.32,3.0,0.2,Very High
+2022-01-13 22:45:00,Liverpool,Arsenal  ,1,Draw,0,0,78,17,1,86,0.06,2.0,0.2,Very High
+2022-01-16 17:00:00,Liverpool,Brentford  ,1,Win,3,0,68,27,13,83,0.48,2.25,0.2,High
+2022-01-20 22:45:00,Liverpool,Arsenal,0,Win,2,0,54,11,3,81,0.27,2.2,0.4,Moderate
+2022-01-23 17:00:00,Liverpool,Crystal Palace,0,Win,3,1,57,14,7,81,0.5,2.4,0.6,High
+2022-02-06 15:00:00,Liverpool,Cardiff City  ,1,Win,3,1,80,19,5,89,0.26,2.2,0.8,Very High
+2022-02-10 22:45:00,Liverpool,Leicester City  ,1,Win,2,0,65,22,11,85,0.5,2.6,0.8,High
+2022-02-13 17:00:00,Liverpool,Burnley,0,Win,1,0,67,12,4,82,0.33,2.2,1.0,High
+2022-02-16 23:00:00,Liverpool,Inter,0,Win,2,0,54,13,2,81,0.15,2.2,1.0,Moderate
+2022-02-19 18:00:00,Liverpool,Norwich City  ,1,Win,3,1,69,29,8,89,0.28,2.2,1.0,High
+2022-02-23 22:45:00,Liverpool,Leeds United  ,1,Win,6,0,64,23,15,87,0.65,2.8,1.0,High
+2022-02-27 19:30:00,Liverpool,Chelsea,0,Draw,0,0,54,20,6,79,0.3,2.4,1.0,Moderate
+2022-03-02 23:15:00,Liverpool,Norwich City  ,1,Win,2,1,66,17,4,86,0.24,2.6,0.8,High
+2022-03-05 20:30:00,Liverpool,West Ham United  ,1,Win,1,0,69,22,5,87,0.23,2.4,0.8,High
+2022-03-08 23:00:00,Liverpool,Inter  ,1,Loss,0,1,62,12,2,87,0.17,1.8,0.8,High
+2022-03-12 15:30:00,Liverpool,Brighton & Hove Albion,0,Win,2,0,48,18,9,78,0.5,1.0,0.6,Moderate
+2022-03-16 23:15:00,Liverpool,Arsenal,0,Win,2,0,52,9,3,82,0.33,1.4,0.6,Moderate
+2022-03-20 21:00:00,Liverpool,Nottingham Forest,0,Win,1,0,65,14,7,84,0.5,1.2,0.8,High
+2022-04-02 14:30:00,Liverpool,Watford  ,1,Win,2,0,73,20,3,85,0.15,1.4,0.8,Very High
+2022-04-05 22:00:00,Liverpool,Benfica,0,Win,3,1,66,17,8,88,0.47,2.0,0.8,High
+2022-04-10 18:30:00,Liverpool,Manchester City,0,Draw,2,2,45,6,4,81,0.67,2.0,1.0,Moderate
+2022-04-13 22:00:00,Liverpool,Benfica  ,1,Draw,3,3,66,17,6,87,0.35,2.2,0.8,High
+2022-04-16 17:30:00,Liverpool,Manchester City,0,Win,3,2,51,11,7,82,0.64,2.6,0.6,Moderate
+2022-04-19 22:00:00,Liverpool,Manchester United  ,1,Win,4,0,72,14,5,91,0.36,3.0,0.6,Very High
+2022-04-24 18:30:00,Liverpool,Everton  ,1,Win,2,0,82,18,4,89,0.22,2.8,0.6,Very High
+2022-04-27 22:00:00,Liverpool,Villarreal  ,1,Win,2,0,73,19,5,88,0.26,2.8,0.6,Very High
+2022-04-30 14:30:00,Liverpool,Newcastle United,0,Win,1,0,66,24,10,84,0.42,2.4,0.8,High
+2022-05-03 22:00:00,Liverpool,Villarreal,0,Win,3,2,56,15,5,76,0.33,2.4,1.0,High
+2022-05-07 21:45:00,Liverpool,Tottenham  ,1,Draw,1,1,65,22,3,86,0.14,1.8,1.0,High
+2022-05-10 22:00:00,Liverpool,Aston Villa,0,Win,2,1,61,17,6,83,0.35,1.8,0.8,High
+2022-05-14 18:45:00,Liverpool,Chelsea,0,Draw,0,0,53,17,2,83,0.12,1.4,0.8,Moderate
+2022-05-17 21:45:00,Liverpool,Southampton,0,Win,2,1,71,24,5,89,0.21,1.6,0.6,Very High
+2022-05-22 18:00:00,Liverpool,Wolverhampton  ,1,Win,3,1,63,29,8,89,0.28,1.6,0.6,High
+2022-05-28 22:36:00,Liverpool,Real Madrid  ,1,Loss,0,1,54,24,9,89,0.38,1.4,0.6,Moderate
+2022-07-12 16:00:00,Liverpool,Manchester United,0,Loss,0,4,53,18,4,83,0.22,1.0,0.6,Moderate
+2022-07-21 20:15:00,Liverpool,RB Leipzig,0,Win,5,0,50,14,7,80,0.5,2.0,0.4,Moderate
+2022-07-27 21:00:00,Liverpool,Salzburg,0,Loss,0,1,74,25,7,87,0.28,1.6,0.6,Very High
+2022-07-30 19:00:00,Liverpool,Manchester City  ,1,Win,3,1,44,14,4,85,0.29,1.6,0.4,Moderate
+2022-07-31 21:30:00,Liverpool,RC Strasbourg  ,1,Loss,0,3,61,15,6,89,0.4,1.6,0.4,High
+2022-08-06 14:30:00,Liverpool,Fulham,0,Draw,2,2,67,11,4,77,0.36,2.0,0.4,High
+2022-08-15 22:00:00,Liverpool,Crystal Palace  ,1,Draw,1,1,73,24,4,87,0.17,1.2,0.4,Very High
+2022-08-22 22:00:00,Liverpool,Manchester United,0,Loss,1,2,70,17,5,84,0.29,1.4,0.2,High
+2022-08-27 17:00:00,Liverpool,Bournemouth  ,1,Win,9,0,69,19,12,86,0.63,2.6,0.2,High
+2022-08-31 22:00:00,Liverpool,Newcastle United  ,1,Win,2,1,72,23,6,84,0.26,3.0,0.2,Very High
+2022-09-03 14:30:00,Liverpool,Everton,0,Draw,0,0,61,23,8,81,0.35,2.6,0.4,High
+2022-09-07 22:00:00,Liverpool,Napoli,0,Loss,1,4,61,15,7,88,0.47,2.6,0.4,High
+2022-09-13 22:00:00,Liverpool,Ajax  ,1,Win,2,1,57,24,10,81,0.42,2.8,0.4,High
+2022-10-01 17:00:00,Liverpool,Brighton & Hove Albion  ,1,Draw,3,3,54,15,7,82,0.47,1.6,0.6,Moderate
+2022-10-04 22:00:00,Liverpool,Rangers  ,1,Win,2,0,64,23,10,84,0.43,1.6,0.4,High
+2022-10-09 18:30:00,Liverpool,Arsenal,0,Loss,2,3,56,8,3,81,0.38,2.0,0.4,High
+2022-10-12 22:00:00,Liverpool,Rangers,0,Win,7,1,57,20,9,80,0.45,3.2,0.4,High
+2022-10-16 18:30:00,Liverpool,Manchester City  ,1,Win,1,0,37,13,2,77,0.15,3.0,0.6,Low
+2022-10-19 21:30:00,Liverpool,West Ham United  ,1,Win,1,0,54,22,7,85,0.32,2.6,0.6,Moderate
+2022-10-22 14:30:00,Liverpool,Nottingham Forest,0,Loss,0,1,75,15,7,86,0.47,2.2,0.8,Very High
+2022-10-26 22:00:00,Liverpool,Ajax,0,Win,3,0,51,13,5,87,0.38,2.4,0.6,Moderate
+2022-10-29 21:45:00,Liverpool,Leeds United  ,1,Loss,1,2,69,22,10,82,0.45,1.2,0.8,High
+2022-11-01 23:00:00,Liverpool,Napoli  ,1,Win,2,0,52,14,6,82,0.43,1.4,0.6,Moderate
+2022-11-06 19:30:00,Liverpool,Tottenham,0,Win,2,1,53,13,6,84,0.46,1.6,0.6,Moderate
+2022-11-09 23:00:00,Liverpool,Derby County  ,1,Draw,0,0,74,19,6,86,0.32,1.6,0.6,Very High
+2022-11-12 18:00:00,Liverpool,Southampton  ,1,Win,3,1,60,15,7,86,0.47,1.6,0.6,High
+2022-12-11 17:00:00,Liverpool,Lyon  ,1,Loss,1,3,49,11,2,87,0.18,1.6,0.6,Moderate
+2022-12-16 18:30:00,Liverpool,Milan  ,1,Win,4,1,57,22,10,87,0.45,2.0,0.6,High
+2022-12-22 23:00:00,Liverpool,Manchester City,0,Loss,2,3,44,7,2,80,0.29,2.0,0.6,Moderate
+2022-12-26 20:30:00,Liverpool,Aston Villa,0,Win,3,1,52,16,9,82,0.56,2.6,0.4,Moderate
+2022-12-30 23:00:00,Liverpool,Leicester City  ,1,Win,2,1,57,21,5,84,0.24,2.4,0.6,High
+2023-01-02 20:30:00,Liverpool,Brentford,0,Loss,1,3,73,16,6,83,0.38,1.0,0.6,Very High
+2023-01-07 23:00:00,Liverpool,Wolverhampton  ,1,Draw,2,2,64,10,3,84,0.3,1.5,0.6,High
+2023-01-14 18:00:00,Liverpool,Brighton & Hove Albion,0,Loss,0,3,39,6,2,83,0.33,1.0,0.4,Low
+2023-01-17 22:45:00,Liverpool,Wolverhampton,0,Win,1,0,42,7,2,79,0.29,1.0,0.4,Moderate
+2023-01-21 15:30:00,Liverpool,Chelsea  ,1,Draw,0,0,48,15,3,79,0.2,0.8,0.4,Moderate
+2023-01-29 16:30:00,Liverpool,Brighton & Hove Albion,0,Loss,1,2,44,8,2,82,0.25,0.8,0.2,Moderate
+2023-02-04 18:00:00,Liverpool,Wolverhampton,0,Loss,0,3,58,22,4,85,0.18,0.4,0.2,High
+2023-02-13 23:00:00,Liverpool,Everton  ,1,Win,2,0,59,15,6,86,0.4,0.8,0.2,High
+2023-02-18 20:30:00,Liverpool,Newcastle United,0,Win,2,0,63,13,7,88,0.54,1.0,0.4,High
+2023-02-21 23:00:00,Liverpool,Real Madrid  ,1,Loss,2,5,52,9,5,85,0.56,1.4,0.4,Moderate
+2023-02-25 22:45:00,Liverpool,Crystal Palace,0,Draw,0,0,64,12,4,84,0.33,1.2,0.4,High
+2023-03-01 23:00:00,Liverpool,Wolverhampton  ,1,Win,2,0,57,15,6,83,0.4,1.6,0.4,High
+2023-03-05 19:30:00,Liverpool,Manchester United  ,1,Win,7,0,60,18,8,78,0.44,2.6,0.6,High
+2023-03-11 15:30:00,Liverpool,Bournemouth,0,Loss,0,1,69,15,6,83,0.4,2.2,0.6,High
+2023-03-15 23:00:00,Liverpool,Real Madrid,0,Loss,0,1,46,9,5,85,0.56,1.8,0.4,Moderate
+2023-04-01 14:30:00,Liverpool,Manchester City,0,Loss,1,4,32,4,1,82,0.25,2.0,0.4,Low
+2023-04-04 22:00:00,Liverpool,Chelsea,0,Draw,0,0,50,7,4,84,0.57,1.6,0.4,Moderate
+2023-04-09 18:30:00,Liverpool,Arsenal  ,1,Draw,2,2,59,21,6,82,0.29,0.6,0.2,High
+2023-04-17 22:00:00,Liverpool,Leeds United,0,Win,6,1,74,13,7,89,0.54,1.8,0.0,Very High
+2023-04-22 17:00:00,Liverpool,Nottingham Forest  ,1,Win,3,2,81,18,6,88,0.33,2.4,0.2,Very High
+2023-04-26 21:45:00,Liverpool,West Ham United,0,Win,2,1,73,20,4,87,0.2,2.6,0.4,Very High
+2023-04-30 18:30:00,Liverpool,Tottenham  ,1,Win,4,3,68,12,4,88,0.33,3.4,0.6,High
+2023-05-03 22:00:00,Liverpool,Fulham  ,1,Win,1,0,57,15,3,85,0.2,3.2,0.8,High
+2023-05-06 19:30:00,Liverpool,Brentford  ,1,Win,1,0,54,15,5,81,0.33,2.2,1.0,Moderate
+2023-05-15 22:00:00,Liverpool,Leicester City,0,Win,3,0,67,16,5,85,0.31,2.2,1.0,High
+2023-05-20 17:00:00,Liverpool,Aston Villa  ,1,Draw,1,1,66,10,5,84,0.5,2.0,1.0,High
+2023-05-28 18:30:00,Liverpool,Southampton,0,Draw,4,4,69,30,8,87,0.27,2.0,0.8,High
+2023-07-19 19:33:00,Liverpool,Karlsruher SC,0,Win,4,2,69,16,9,91,0.56,2.6,0.6,High
+2023-07-24 14:20:00,Liverpool,Greuther Fürth,0,Draw,4,4,55,18,8,83,0.44,3.2,0.6,Moderate
+2023-07-30 12:00:00,Liverpool,Leicester City  ,1,Win,4,0,62,26,12,91,0.46,3.4,0.4,High
+2023-08-02 14:30:00,Liverpool,Bayern Münih,0,Loss,3,4,39,12,8,85,0.67,3.8,0.4,Low
+2023-08-07 21:15:00,Liverpool,Darmstadt 98  ,1,Win,3,1,68,27,10,88,0.37,3.6,0.4,High
+2023-08-13 18:30:00,Liverpool,Chelsea,0,Draw,1,1,35,13,1,80,0.08,3.0,0.6,Low
+2023-08-19 17:00:00,Liverpool,Bournemouth  ,1,Win,3,1,65,26,10,86,0.38,2.8,0.4,High
+2023-08-27 18:30:00,Liverpool,Newcastle United,0,Win,2,1,40,9,4,80,0.44,2.4,0.6,Low
+2023-09-03 16:00:00,Liverpool,Aston Villa  ,1,Win,3,0,64,17,4,91,0.24,2.4,0.6,High
+2023-09-16 14:30:00,Liverpool,Wolverhampton,0,Win,3,1,66,16,6,88,0.38,2.4,0.8,High
+2023-09-21 19:45:00,Liverpool,LASK Linz,0,Win,3,1,67,14,6,83,0.43,2.8,0.8,High
+2023-09-24 16:00:00,Liverpool,West Ham United  ,1,Win,3,1,64,22,7,89,0.32,2.8,1.0,High
+2023-09-27 21:45:00,Liverpool,Leicester City  ,1,Win,3,1,57,29,10,88,0.34,3.0,1.0,High
+2023-09-30 19:30:00,Liverpool,Tottenham,0,Loss,1,2,36,12,4,77,0.33,2.6,1.0,Low
+2023-10-05 22:00:00,Liverpool,Union Saint-Gilloise  ,1,Win,2,0,73,19,9,88,0.47,2.4,0.8,Very High
+2023-10-08 16:00:00,Liverpool,Brighton & Hove Albion,0,Draw,2,2,54,14,4,87,0.29,2.2,0.8,Moderate
+2023-10-21 14:30:00,Liverpool,Everton  ,1,Win,2,0,78,26,6,87,0.23,2.0,0.6,Very High
+2023-10-26 22:00:00,Liverpool,Toulouse  ,1,Win,5,1,62,20,9,89,0.45,2.4,0.6,High
+2023-10-29 17:00:00,Liverpool,Nottingham Forest  ,1,Win,3,0,73,21,8,90,0.38,2.8,0.6,Very High
+2023-11-01 22:45:00,Liverpool,Bournemouth,0,Win,2,1,67,18,7,84,0.39,2.8,0.8,High
+2023-11-05 19:30:00,Liverpool,Luton Town,0,Draw,1,1,74,24,6,88,0.25,2.6,0.8,Very High
+2023-11-09 20:45:00,Liverpool,Toulouse,0,Loss,2,3,72,19,4,88,0.21,2.6,0.8,Very High
+2023-11-12 17:00:00,Liverpool,Brentford  ,1,Win,3,0,58,17,10,82,0.59,2.2,0.6,High
+2023-11-25 15:30:00,Liverpool,Manchester City,0,Draw,1,1,40,8,3,82,0.38,1.8,0.6,Low
+2023-11-30 23:00:00,Liverpool,LASK Linz  ,1,Win,4,0,66,24,9,87,0.38,2.2,0.4,High
+2023-12-03 17:00:00,Liverpool,Fulham  ,1,Win,4,3,61,26,12,82,0.46,2.8,0.4,High
+2023-12-06 22:30:00,Liverpool,Sheffield United,0,Win,2,0,76,15,8,84,0.53,2.8,0.6,Very High
+2023-12-09 15:30:00,Liverpool,Crystal Palace,0,Win,2,1,76,14,2,87,0.14,2.6,0.8,Very High
+2023-12-14 20:45:00,Liverpool,Union Saint-Gilloise,0,Loss,1,2,69,4,3,85,0.75,2.6,0.8,High
+2023-12-17 19:30:00,Liverpool,Manchester United  ,1,Draw,0,0,68,34,8,84,0.24,1.8,0.8,High
+2023-12-20 23:00:00,Liverpool,West Ham United  ,1,Win,5,1,67,29,11,88,0.38,2.0,0.6,High
+2023-12-23 20:30:00,Liverpool,Arsenal  ,1,Draw,1,1,51,13,3,81,0.23,1.8,0.6,Moderate
+2023-12-26 20:30:00,Liverpool,Burnley,0,Win,2,0,69,19,10,85,0.53,1.8,0.4,High
+2024-01-01 23:00:00,Liverpool,Newcastle United  ,1,Win,4,2,62,34,15,85,0.44,4.0,0.4,High
+2024-01-07 19:30:00,Liverpool,Arsenal,0,Win,2,0,46,12,3,82,0.25,3.0,0.6,Moderate
+2024-01-10 23:00:00,Liverpool,Fulham  ,1,Win,2,1,67,21,7,88,0.33,2.67,0.8,High
+2024-01-21 19:30:00,Liverpool,Bournemouth,0,Win,4,0,61,14,7,83,0.5,3.0,0.8,High
+2024-01-24 23:00:00,Liverpool,Fulham,0,Draw,1,1,51,14,5,82,0.36,2.6,1.0,Moderate
+2024-01-28 17:30:00,Liverpool,Norwich City  ,1,Win,5,2,73,29,10,90,0.34,2.8,0.8,Very High
+2024-01-31 23:15:00,Liverpool,Chelsea  ,1,Win,4,1,50,28,13,85,0.46,3.2,0.8,Moderate
+2024-02-10 18:00:00,Liverpool,Burnley  ,1,Win,3,1,71,25,10,87,0.4,3.4,0.8,Very High
+2024-02-17 15:30:00,Liverpool,Brentford,0,Win,4,1,63,15,8,83,0.53,3.4,0.8,High
+2024-02-21 22:30:00,Liverpool,Luton Town  ,1,Win,4,1,61,29,13,83,0.45,4.0,0.8,High
+2024-02-25 18:00:00,Liverpool,Chelsea,0,Win,1,0,54,23,11,84,0.48,3.2,1.0,Moderate
+2024-02-28 23:00:00,Liverpool,Southampton  ,1,Win,3,0,52,18,6,90,0.33,3.0,1.0,Moderate
+2024-03-02 18:00:00,Liverpool,Nottingham Forest,0,Win,1,0,71,22,2,86,0.09,2.6,1.0,Very High
+2024-03-07 20:45:00,Liverpool,Sparta Prag,0,Win,5,1,63,20,11,88,0.55,2.8,1.0,High
+2024-03-10 18:45:00,Liverpool,Manchester City  ,1,Draw,1,1,53,19,6,84,0.32,2.2,1.0,Moderate
+2024-03-14 23:00:00,Liverpool,Sparta Prag  ,1,Win,6,1,77,22,12,92,0.55,3.2,0.8,Very High
+2024-03-17 18:30:00,Liverpool,Manchester United,0,Loss,3,4,58,25,11,85,0.44,3.2,0.8,High
+2024-03-31 16:00:00,Liverpool,Brighton & Hove Albion  ,1,Win,2,1,54,30,8,89,0.27,3.4,0.6,Moderate
+2024-04-04 21:30:00,Liverpool,Sheffield United  ,1,Win,3,1,83,29,9,91,0.31,3.0,0.6,Very High
+2024-04-07 17:30:00,Liverpool,Manchester United,0,Draw,2,2,62,28,7,85,0.25,3.2,0.6,High
+2024-04-11 22:00:00,Liverpool,Atalanta  ,1,Loss,0,3,70,19,5,84,0.26,2.0,0.6,High
+2024-04-14 16:00:00,Liverpool,Crystal Palace  ,1,Loss,0,1,70,21,6,84,0.29,1.4,0.4,High
+2024-04-18 22:00:00,Liverpool,Atalanta,0,Win,1,0,70,10,5,83,0.5,1.2,0.4,High
+2024-04-21 18:30:00,Liverpool,Fulham,0,Win,3,1,60,14,7,86,0.5,1.2,0.4,High
+2024-04-24 22:00:00,Liverpool,Everton,0,Loss,0,2,76,23,7,88,0.3,0.8,0.4,Very High
+2024-04-27 14:30:00,Liverpool,West Ham United,0,Draw,2,2,71,28,8,87,0.29,1.2,0.4,Very High
+2024-05-05 18:30:00,Liverpool,Tottenham  ,1,Win,4,2,44,25,13,83,0.52,2.0,0.4,Moderate
+2024-05-13 22:00:00,Liverpool,Aston Villa,0,Draw,3,3,59,14,7,88,0.5,2.4,0.6,High
+2024-05-19 18:00:00,Liverpool,Wolverhampton  ,1,Win,2,0,67,36,14,91,0.39,2.2,0.4,High
+2024-07-27 02:30:00,Liverpool,Real Betis  ,1,Win,1,0,63,9,3,89,0.33,2.4,0.4,High
+2024-08-01 02:30:00,Liverpool,Arsenal  ,1,Win,2,1,40,10,4,83,0.4,2.4,0.6,Low
+2024-08-04 02:45:00,Liverpool,Manchester United,0,Win,3,0,53,9,5,86,0.56,2.2,0.8,Moderate
+2024-08-04 02:45:00,Liverpool,Manchester United,0,Win,3,0,53,9,5,86,0.56,2.2,0.8,Moderate
+2024-08-11 14:30:00,Liverpool,Sevilla  ,1,Win,4,1,56,12,9,89,0.75,2.6,1.0,High
+2024-08-11 14:30:00,Liverpool,Sevilla  ,1,Win,4,1,56,12,9,89,0.75,3.2,1.0,High
+2024-08-11 19:00:00,Liverpool,Las Palmas  ,1,Draw,0,0,61,16,6,92,0.38,2.8,1.0,High
+2024-08-11 19:00:00,Liverpool,Las Palmas  ,1,Draw,0,0,61,16,6,92,0.38,2.2,0.8,High
+2024-08-17 14:30:00,Liverpool,Ipswich Town,0,Win,2,0,62,18,5,86,0.28,2.0,0.6,High
+2024-08-25 18:30:00,Liverpool,Brentford  ,1,Win,2,0,62,19,8,91,0.42,1.6,0.6,High
+2024-09-01 18:00:00,Liverpool,Manchester United,0,Win,3,0,47,11,3,84,0.27,1.4,0.6,Moderate
+2024-09-14 17:00:00,Liverpool,Nottingham Forest  ,1,Loss,0,1,69,14,5,84,0.36,1.4,0.6,High
+2024-09-17 22:00:00,Liverpool,Milan,0,Win,3,1,51,23,11,87,0.48,2.0,0.6,Moderate
+2024-09-21 17:00:00,Liverpool,Bournemouth  ,1,Win,3,0,59,19,13,89,0.68,2.2,0.8,High
+2024-09-25 22:00:00,Liverpool,West Ham United  ,1,Win,5,1,61,21,11,91,0.52,2.8,0.8,High
+2024-09-28 19:30:00,Liverpool,Wolverhampton,0,Win,2,1,55,10,6,85,0.6,2.6,0.8,Moderate
+2024-10-02 22:00:00,Liverpool,Bologna  ,1,Win,2,0,51,9,4,82,0.44,3.0,0.8,Moderate
+2024-10-05 14:30:00,Liverpool,Crystal Palace,0,Win,1,0,68,16,4,86,0.25,2.6,1.0,High
+2024-10-20 18:30:00,Liverpool,Chelsea  ,1,Win,2,1,42,9,5,80,0.56,2.4,1.0,Moderate
+2024-10-23 22:00:00,Liverpool,RB Leipzig,0,Win,1,0,58,17,8,87,0.47,1.6,1.0,High
+2024-10-27 19:30:00,Liverpool,Arsenal,0,Draw,2,2,55,9,4,83,0.44,1.6,1.0,Moderate
+2024-10-30 22:30:00,Liverpool,Brighton & Hove Albion,0,Win,3,2,55,11,7,85,0.64,1.8,0.8,Moderate
+2024-11-02 18:00:00,Liverpool,Brighton & Hove Albion  ,1,Win,2,1,49,16,8,83,0.5,2.0,0.8,Moderate
+2024-11-05 23:00:00,Liverpool,Bayer Leverkusen  ,1,Win,4,0,47,22,8,87,0.36,2.4,0.8,Moderate
+2024-11-09 23:00:00,Liverpool,Aston Villa  ,1,Win,2,0,62,14,5,88,0.36,2.6,0.8,High
+2024-11-24 17:00:00,Liverpool,Southampton,0,Win,3,2,62,27,11,88,0.41,2.8,0.8,High
+2024-11-27 23:00:00,Liverpool,Real Madrid  ,1,Win,2,0,63,17,7,91,0.41,2.6,1.0,High
+2024-12-01 19:00:00,Liverpool,Manchester City  ,1,Win,2,0,44,18,7,84,0.39,2.6,1.0,Moderate
+2024-12-04 22:30:00,Liverpool,Newcastle United,0,Draw,3,3,59,16,5,88,0.31,2.4,1.0,High
+2024-12-10 20:45:00,Liverpool,Girona,0,Win,1,0,62,15,7,91,0.47,2.2,0.8,High
+2024-12-14 18:00:00,Liverpool,Fulham  ,1,Draw,2,2,61,16,4,89,0.25,2.0,0.8,High
+2024-12-18 23:00:00,Liverpool,Southampton,0,Win,2,1,69,14,4,89,0.29,2.0,0.6,High
+2024-12-22 19:30:00,Liverpool,Tottenham,0,Win,6,3,48,24,12,86,0.5,2.8,0.6,Moderate
+2024-12-26 23:00:00,Liverpool,Leicester City  ,1,Win,3,1,68,19,7,91,0.37,2.8,0.6,High
+2024-12-29 20:15:00,Liverpool,West Ham United,0,Win,5,0,54,22,13,88,0.59,3.6,0.8,Moderate
+2025-01-05 19:30:00,Liverpool,Manchester United  ,1,Draw,2,2,53,19,6,83,0.32,2.0,0.8,Moderate
+2025-01-08 23:00:00,Liverpool,Tottenham,0,Loss,0,1,60,14,7,87,0.5,1.0,0.8,High
+2025-01-11 15:15:00,Liverpool,Accrington Stanley  ,1,Win,4,0,79,22,9,90,0.41,2.0,0.6,Very High
+2025-01-14 23:00:00,Liverpool,Nottingham Forest,0,Draw,1,1,71,23,7,85,0.3,1.75,0.6,Very High
+2025-01-18 18:00:00,Liverpool,Brentford,0,Win,2,0,61,37,8,87,0.22,1.8,0.4,High
+2025-01-21 23:00:00,Liverpool,Lille  ,1,Win,2,1,56,13,7,90,0.54,1.8,0.4,High
+2025-01-25 18:00:00,Liverpool,Ipswich Town  ,1,Win,4,1,70,16,6,90,0.38,2.6,0.6,High
+2025-01-29 23:00:00,Liverpool,PSV Eindhoven,0,Loss,2,3,47,9,5,85,0.56,2.2,0.8,Moderate
+2025-02-01 18:00:00,Liverpool,Bournemouth,0,Win,2,0,51,19,7,82,0.37,2.4,0.6,Moderate
+2025-02-06 23:00:00,Liverpool,Tottenham  ,1,Win,4,0,64,26,10,87,0.38,2.8,0.8,High
+2025-02-09 18:00:00,Liverpool,Plymouth Argyle,0,Loss,0,1,75,14,4,84,0.29,2.4,0.8,Very High
+2025-02-12 22:30:00,Liverpool,Everton,0,Draw,2,2,63,6,4,83,0.67,2.0,0.6,High
+2025-02-16 17:00:00,Liverpool,Wolverhampton  ,1,Win,2,1,50,10,3,82,0.3,2.0,0.4,Moderate
+2025-02-19 22:30:00,Liverpool,Aston Villa,0,Draw,2,2,48,17,3,84,0.18,2.0,0.6,Moderate
+2025-02-23 19:30:00,Liverpool,Manchester City,0,Win,2,0,34,8,4,81,0.5,1.6,0.4,Low
+2025-02-26 23:15:00,Liverpool,Newcastle United  ,1,Win,2,0,61,12,3,90,0.25,2.0,0.4,High
+2025-03-05 23:00:00,Liverpool,PSG,0,Win,1,0,30,2,1,75,0.5,1.8,0.6,Low
+2025-03-08 18:00:00,Liverpool,Southampton  ,1,Win,3,1,71,28,7,91,0.25,2.0,0.8,Very High
+2025-03-11 23:00:00,Liverpool,PSG  ,1,Loss,0,1,46,19,3,79,0.16,1.6,0.8,Moderate
+2025-03-16 19:30:00,Liverpool,Newcastle United  ,1,Loss,1,2,66,7,2,79,0.29,1.4,0.8,High
+2025-04-02 22:00:00,Liverpool,Everton  ,1,Win,1,0,74,17,3,87,0.18,1.2,0.6,Very High
+2013-08-26 22:00:00,Manchester United,Chelsea  ,1,Draw,0,0,55,12,3,84,0.25,0.0,0.0,Moderate
+2013-09-17 21:45:00,Manchester United,Bayer Leverkusen  ,1,Win,4,2,57,16,5,89,0.31,2.0,0.5,High
+2013-09-22 18:00:00,Manchester United,Manchester City,0,Loss,1,4,58,14,3,86,0.21,1.67,0.33,High
+2013-10-02 21:45:00,Manchester United,Shakhtar Donetsk,0,Draw,1,1,50,12,5,80,0.42,1.5,0.25,Moderate
+2013-10-23 21:45:00,Manchester United,Real Sociedad  ,1,Win,1,0,55,18,5,81,0.28,1.4,0.4,Moderate
+2013-11-10 18:10:00,Manchester United,Arsenal  ,1,Win,1,0,40,5,2,75,0.4,1.6,0.4,Low
+2013-12-04 21:45:00,Manchester United,Everton  ,1,Loss,0,1,52,18,6,82,0.33,0.8,0.6,Moderate
+2013-12-07 14:45:00,Manchester United,Newcastle United  ,1,Loss,0,1,47,8,4,78,0.5,0.6,0.4,Moderate
+2013-12-10 21:45:00,Manchester United,Shakhtar Donetsk  ,1,Win,1,0,50,16,5,80,0.31,0.6,0.4,Moderate
+2013-12-15 15:30:00,Manchester United,Aston Villa,0,Win,3,0,56,14,5,84,0.36,1.0,0.6,High
+2013-12-21 17:00:00,Manchester United,West Ham United  ,1,Win,3,1,62,21,8,88,0.38,1.4,0.6,High
+2013-12-26 14:45:00,Manchester United,Hull City,0,Win,3,2,61,13,4,86,0.31,2.0,0.6,High
+2013-12-28 17:00:00,Manchester United,Norwich City,0,Win,1,0,55,7,3,85,0.43,2.2,0.8,Moderate
+2014-01-01 19:30:00,Manchester United,Tottenham  ,1,Loss,1,2,61,17,6,82,0.35,1.0,1.0,High
+2014-01-07 21:45:00,Manchester United,Sunderland,0,Loss,1,2,50,12,3,78,0.25,1.0,0.8,Moderate
+2014-01-11 19:30:00,Manchester United,Swansea City  ,1,Win,2,0,39,16,5,83,0.31,1.33,0.6,Low
+2014-01-19 18:00:00,Manchester United,Chelsea,0,Loss,1,3,56,10,4,84,0.4,1.25,0.6,High
+2014-01-22 21:45:00,Manchester United,Sunderland  ,1,Win,2,1,54,17,7,83,0.41,1.4,0.4,Moderate
+2014-01-28 21:45:00,Manchester United,Cardiff City  ,1,Win,2,0,46,17,5,89,0.29,1.6,0.4,Moderate
+2014-02-01 17:00:00,Manchester United,Stoke City,0,Loss,1,2,62,19,4,79,0.21,1.6,0.6,High
+2014-02-09 18:00:00,Manchester United,Fulham  ,1,Draw,2,2,75,31,9,92,0.29,1.6,0.6,Very High
+2014-02-12 21:45:00,Manchester United,Arsenal,0,Draw,0,0,43,6,2,77,0.33,1.4,0.4,Moderate
+2014-02-22 19:30:00,Manchester United,Crystal Palace,0,Win,2,0,66,14,5,90,0.36,1.4,0.4,High
+2014-02-25 21:45:00,Manchester United,Olympiakos,0,Loss,0,2,60,7,1,83,0.14,1.0,0.4,High
+2014-03-08 14:45:00,Manchester United,West Bromwich,0,Win,3,0,55,14,5,82,0.36,1.4,0.2,Moderate
+2014-03-16 15:30:00,Manchester United,Liverpool  ,1,Loss,0,3,48,13,1,83,0.08,1.0,0.4,Moderate
+2014-03-19 21:45:00,Manchester United,Olympiakos  ,1,Win,3,0,49,10,5,74,0.5,1.6,0.4,Moderate
+2014-03-22 19:30:00,Manchester United,West Ham United,0,Win,2,0,55,16,7,85,0.44,1.6,0.6,Moderate
+2014-03-25 21:45:00,Manchester United,Manchester City  ,1,Loss,0,3,53,10,4,85,0.4,1.6,0.6,Moderate
+2014-03-29 14:45:00,Manchester United,Aston Villa  ,1,Win,4,1,56,9,6,82,0.67,1.8,0.6,High
+2014-04-01 21:45:00,Manchester United,Bayern München  ,1,Draw,1,1,26,6,4,67,0.67,2.0,0.6,Low
+2014-04-05 17:00:00,Manchester United,Newcastle United,0,Win,4,0,56,8,4,85,0.5,2.2,0.6,High
+2014-04-09 21:45:00,Manchester United,Bayern München,0,Loss,1,3,35,6,2,68,0.33,2.0,0.6,Low
+2014-04-20 18:10:00,Manchester United,Everton,0,Loss,0,2,61,9,2,85,0.22,2.0,0.4,High
+2014-04-26 19:30:00,Manchester United,Norwich City  ,1,Win,4,0,61,25,11,88,0.44,2.0,0.4,High
+2014-05-03 17:00:00,Manchester United,Sunderland  ,1,Loss,0,1,63,17,2,85,0.12,1.8,0.4,High
+2014-05-06 21:45:00,Manchester United,Hull City  ,1,Win,3,1,55,18,7,92,0.39,1.6,0.4,Moderate
+2014-05-11 17:00:00,Manchester United,Southampton,0,Draw,1,1,42,9,2,81,0.22,1.6,0.4,Moderate
+2014-07-24 06:08:00,Manchester United,Los Angeles Galaxy,0,Win,7,0,55,14,11,90,0.79,3.0,0.4,Moderate
+2014-08-05 03:00:00,Manchester United,Liverpool,0,Win,3,1,54,6,3,84,0.5,2.8,0.6,Moderate
+2014-08-12 21:30:00,Manchester United,Valencia  ,1,Win,2,1,65,8,4,85,0.5,3.2,0.6,High
+2014-08-16 14:45:00,Manchester United,Swansea City  ,1,Loss,1,2,60,14,5,86,0.36,2.8,0.8,High
+2014-08-24 18:00:00,Manchester United,Sunderland,0,Draw,1,1,55,10,3,88,0.3,2.8,0.6,Moderate
+2014-08-26 22:00:00,Manchester United,Milton Keynes Dons,0,Loss,0,4,58,16,5,78,0.31,1.4,0.6,High
+2014-08-30 14:45:00,Manchester United,Burnley,0,Draw,0,0,64,7,2,82,0.29,0.8,0.4,High
+2014-09-14 18:00:00,Manchester United,Queens Park Rangers  ,1,Win,4,0,68,18,9,91,0.5,1.2,0.2,High
+2014-09-21 15:30:00,Manchester United,Leicester City,0,Loss,3,5,57,16,5,84,0.31,1.6,0.2,High
+2014-09-27 17:00:00,Manchester United,West Ham United  ,1,Win,2,1,57,8,3,84,0.38,1.8,0.2,High
+2014-10-05 14:00:00,Manchester United,Everton  ,1,Win,2,1,49,15,4,85,0.27,2.2,0.4,Moderate
+2014-10-20 22:00:00,Manchester United,West Bromwich,0,Draw,2,2,63,22,7,84,0.32,2.6,0.6,High
+2014-10-26 18:00:00,Manchester United,Chelsea  ,1,Draw,1,1,52,19,7,85,0.37,2.0,0.6,Moderate
+2014-11-02 15:30:00,Manchester United,Manchester City,0,Loss,0,1,48,9,2,79,0.22,1.4,0.4,Moderate
+2014-11-08 17:00:00,Manchester United,Crystal Palace  ,1,Win,1,0,71,23,5,89,0.22,1.2,0.4,Very High
+2014-11-22 19:30:00,Manchester United,Arsenal,0,Win,2,1,39,12,2,73,0.17,1.2,0.4,Low
+2014-11-29 17:00:00,Manchester United,Hull City  ,1,Win,3,0,76,15,7,92,0.47,1.4,0.4,Very High
+2014-12-02 21:45:00,Manchester United,Stoke City  ,1,Win,2,1,64,10,3,89,0.3,1.6,0.6,High
+2014-12-08 22:00:00,Manchester United,Southampton,0,Win,2,1,48,3,2,80,0.67,2.0,0.8,Moderate
+2014-12-14 15:30:00,Manchester United,Liverpool  ,1,Win,3,0,55,11,6,81,0.55,2.4,1.0,Moderate
+2014-12-20 17:00:00,Manchester United,Aston Villa,0,Draw,1,1,65,16,9,90,0.56,2.2,1.0,High
+2014-12-26 17:00:00,Manchester United,Newcastle United  ,1,Win,3,1,62,9,4,89,0.44,2.2,0.8,High
+2014-12-28 14:00:00,Manchester United,Tottenham,0,Draw,0,0,52,9,5,71,0.56,1.8,0.8,Moderate
+2015-01-01 14:45:00,Manchester United,Stoke City,0,Draw,1,1,66,6,2,84,0.33,1.0,0.6,High
+2015-01-04 17:30:00,Manchester United,Yeovil,0,Win,2,0,67,15,4,83,0.27,1.5,0.4,High
+2015-01-11 18:00:00,Manchester United,Southampton  ,1,Loss,0,1,60,10,0,82,0.0,1.0,0.4,High
+2015-01-17 17:00:00,Manchester United,Queens Park Rangers,0,Win,2,0,62,12,7,77,0.58,1.25,0.4,High
+2015-01-23 21:55:00,Manchester United,Cambridge United,0,Draw,0,0,67,16,8,79,0.5,1.0,0.4,High
+2015-01-31 17:00:00,Manchester United,Leicester City  ,1,Win,3,1,71,12,5,88,0.42,1.4,0.4,Very High
+2015-02-03 21:45:00,Manchester United,Cambridge United  ,1,Win,3,0,65,16,7,87,0.44,1.6,0.6,High
+2015-02-08 18:15:00,Manchester United,West Ham United,0,Draw,1,1,59,18,6,77,0.33,1.8,0.6,High
+2015-02-11 21:45:00,Manchester United,Burnley  ,1,Win,3,1,57,11,7,82,0.64,2.0,0.6,High
+2015-02-16 21:45:00,Manchester United,Preston,0,Win,3,1,57,9,5,80,0.56,2.6,0.6,High
+2015-02-21 17:00:00,Manchester United,Swansea City,0,Loss,1,2,64,18,3,87,0.17,2.2,0.8,High
+2015-02-28 17:00:00,Manchester United,Sunderland  ,1,Win,2,0,73,30,10,89,0.33,2.0,0.6,Very High
+2015-03-04 21:45:00,Manchester United,Newcastle United,0,Win,1,0,68,11,5,87,0.45,2.0,0.6,High
+2015-03-09 21:45:00,Manchester United,Arsenal  ,1,Loss,1,2,55,10,5,79,0.5,1.6,0.8,Moderate
+2015-03-15 18:00:00,Manchester United,Tottenham  ,1,Win,3,0,52,11,3,83,0.27,1.6,0.6,Moderate
+2015-03-22 15:30:00,Manchester United,Liverpool,0,Win,2,1,58,6,4,82,0.67,1.8,0.6,High
+2015-04-04 17:00:00,Manchester United,Aston Villa  ,1,Win,3,1,76,20,7,91,0.35,2.0,0.8,Very High
+2015-04-12 18:00:00,Manchester United,Manchester City  ,1,Win,4,2,59,11,7,81,0.64,2.6,0.8,High
+2015-04-18 19:30:00,Manchester United,Chelsea,0,Loss,0,1,70,15,2,91,0.13,2.4,0.8,High
+2015-04-26 15:30:00,Manchester United,Everton,0,Loss,0,3,65,17,4,86,0.24,1.8,0.8,High
+2015-05-02 19:30:00,Manchester United,West Bromwich  ,1,Loss,0,1,80,26,9,90,0.35,1.4,0.6,Very High
+2015-05-09 19:30:00,Manchester United,Crystal Palace,0,Win,2,1,62,13,4,83,0.31,1.2,0.4,High
+2015-05-17 18:00:00,Manchester United,Arsenal  ,1,Draw,1,1,57,12,4,82,0.33,0.6,0.4,High
+2015-05-24 17:00:00,Manchester United,Hull City,0,Draw,0,0,59,7,1,81,0.14,0.6,0.2,High
+2015-07-18 06:00:00,Manchester United,Club America,0,Win,1,0,48,10,4,84,0.4,0.8,0.2,Moderate
+2015-07-22 06:00:00,Manchester United,San Jose Earthquakes  ,1,Win,3,1,59,7,5,83,0.71,1.4,0.4,High
+2015-07-30 04:05:00,Manchester United,Paris Saint-Germain  ,1,Loss,0,2,51,10,4,80,0.4,1.0,0.6,Moderate
+2015-08-08 14:45:00,Manchester United,Tottenham  ,1,Win,1,0,50,9,1,82,0.11,1.0,0.4,Moderate
+2015-08-14 21:45:00,Manchester United,Aston Villa,0,Win,1,0,54,9,2,86,0.22,1.2,0.6,Moderate
+2015-08-18 21:45:00,Manchester United,Club Brugge  ,1,Win,3,1,69,19,9,86,0.47,1.6,0.8,High
+2015-08-22 14:45:00,Manchester United,Newcastle United  ,1,Draw,0,0,69,20,8,89,0.4,1.0,0.8,High
+2015-08-26 21:45:00,Manchester United,Club Brugge,0,Win,4,0,66,22,7,91,0.32,1.8,0.6,High
+2015-08-30 18:00:00,Manchester United,Swansea City,0,Loss,1,2,64,11,4,82,0.36,1.8,0.8,High
+2015-09-12 19:30:00,Manchester United,Liverpool  ,1,Win,3,1,56,9,3,84,0.33,2.2,0.6,High
+2015-09-15 21:45:00,Manchester United,PSV Eindhoven,0,Loss,1,2,67,17,5,87,0.29,1.8,0.6,High
+2015-09-20 18:00:00,Manchester United,Southampton,0,Win,3,2,59,10,3,86,0.3,2.4,0.4,High
+2015-09-23 22:00:00,Manchester United,Ipswich Town  ,1,Win,3,0,70,12,8,90,0.67,2.2,0.6,High
+2015-09-26 17:00:00,Manchester United,Sunderland  ,1,Win,3,0,66,12,7,87,0.58,2.6,0.6,High
+2015-09-30 21:45:00,Manchester United,Wolfsburg  ,1,Win,2,1,53,15,6,80,0.4,2.4,0.8,Moderate
+2015-10-04 18:00:00,Manchester United,Arsenal,0,Loss,0,3,62,9,5,87,0.56,2.2,0.8,High
+2015-10-17 17:00:00,Manchester United,Everton,0,Win,3,0,53,10,7,85,0.7,2.2,0.8,Moderate
+2015-10-21 21:45:00,Manchester United,CSKA Moscow,0,Draw,1,1,72,7,3,87,0.43,1.8,0.8,Very High
+2015-10-25 17:05:00,Manchester United,Manchester City  ,1,Draw,0,0,59,6,1,82,0.17,1.2,0.6,High
+2015-10-28 23:00:00,Manchester United,Middlesbrough  ,1,Draw,0,0,56,13,6,79,0.46,0.8,0.4,High
+2015-10-31 18:00:00,Manchester United,Crystal Palace,0,Draw,0,0,55,5,1,82,0.2,0.8,0.2,Moderate
+2015-11-03 22:45:00,Manchester United,CSKA Moscow  ,1,Win,1,0,68,15,5,85,0.33,0.4,0.2,High
+2015-11-07 18:00:00,Manchester United,West Bromwich  ,1,Win,2,0,68,13,3,83,0.23,0.6,0.2,High
+2015-11-21 14:45:00,Manchester United,Watford,0,Win,2,1,56,13,6,76,0.46,1.0,0.4,High
+2015-11-25 21:45:00,Manchester United,PSV Eindhoven  ,1,Draw,0,0,61,13,7,83,0.54,1.0,0.6,High
+2015-11-28 19:30:00,Manchester United,Leicester City,0,Draw,1,1,69,10,2,83,0.2,1.2,0.6,High
+2015-12-05 17:00:00,Manchester United,West Ham United  ,1,Draw,0,0,63,21,1,83,0.05,1.0,0.6,High
+2015-12-08 21:45:00,Manchester United,Wolfsburg,0,Loss,2,3,55,18,6,79,0.33,1.0,0.4,Moderate
+2015-12-12 19:30:00,Manchester United,Bournemouth,0,Loss,1,2,56,11,5,82,0.45,0.8,0.2,High
+2015-12-19 17:00:00,Manchester United,Norwich City  ,1,Loss,1,2,69,11,2,82,0.18,1.0,0.0,High
+2015-12-26 14:45:00,Manchester United,Stoke City,0,Loss,0,2,58,11,6,77,0.55,0.8,0.0,High
+2015-12-28 19:30:00,Manchester United,Chelsea  ,1,Draw,0,0,67,12,2,89,0.17,0.8,0.0,High
+2016-01-02 17:00:00,Manchester United,Swansea City  ,1,Win,2,1,55,19,6,83,0.32,2.0,0.0,Moderate
+2016-01-09 19:30:00,Manchester United,Sheffield United  ,1,Win,1,0,71,11,2,86,0.18,1.5,0.2,Very High
+2016-01-12 21:45:00,Manchester United,Newcastle United,0,Draw,3,3,46,12,4,81,0.33,2.0,0.4,Moderate
+2016-01-17 16:05:00,Manchester United,Liverpool,0,Win,1,0,47,7,1,73,0.14,1.75,0.4,Moderate
+2016-01-23 17:00:00,Manchester United,Southampton  ,1,Loss,0,1,55,8,1,72,0.12,1.4,0.6,Moderate
+2016-01-29 21:55:00,Manchester United,Derby County,0,Win,3,1,60,13,5,86,0.38,1.6,0.6,High
+2016-02-02 22:00:00,Manchester United,Stoke City  ,1,Win,3,0,47,15,5,82,0.33,2.0,0.6,Moderate
+2016-02-07 18:00:00,Manchester United,Chelsea,0,Draw,1,1,51,17,7,80,0.41,1.6,0.6,Moderate
+2016-02-13 14:45:00,Manchester United,Sunderland,0,Loss,1,2,66,12,6,82,0.5,1.6,0.6,High
+2016-02-18 20:00:00,Manchester United,Midtjylland,0,Loss,1,2,63,15,3,82,0.2,1.8,0.4,High
+2016-02-22 21:45:00,Manchester United,Shrewsbury,0,Win,3,0,75,26,6,87,0.23,1.8,0.4,Very High
+2016-02-25 22:05:00,Manchester United,Midtjylland  ,1,Win,5,1,71,25,9,86,0.36,2.2,0.4,Very High
+2016-02-28 16:05:00,Manchester United,Arsenal  ,1,Win,3,2,39,7,5,76,0.71,2.6,0.4,Low
+2016-03-02 22:00:00,Manchester United,Watford  ,1,Win,1,0,61,14,3,78,0.21,2.6,0.6,High
+2016-03-06 18:00:00,Manchester United,West Bromwich,0,Loss,0,1,53,7,1,72,0.14,2.4,0.8,Moderate
+2016-03-10 22:05:00,Manchester United,Liverpool,0,Loss,0,2,44,5,1,77,0.2,1.8,0.8,Moderate
+2016-03-13 18:00:00,Manchester United,West Ham United  ,1,Draw,1,1,61,18,2,85,0.11,1.0,0.6,High
+2016-03-17 22:05:00,Manchester United,Liverpool  ,1,Draw,1,1,59,17,3,80,0.18,0.6,0.4,High
+2016-03-20 18:00:00,Manchester United,Manchester City,0,Win,1,0,46,5,4,75,0.8,0.6,0.2,Moderate
+2016-04-03 18:00:00,Manchester United,Everton  ,1,Win,1,0,54,10,2,82,0.2,0.8,0.2,Moderate
+2016-04-10 18:30:00,Manchester United,Tottenham,0,Loss,0,3,53,5,1,72,0.2,0.8,0.4,Moderate
+2016-04-13 21:00:00,Manchester United,West Ham United,0,Win,2,1,56,10,4,78,0.4,1.0,0.4,High
+2016-04-16 17:00:00,Manchester United,Aston Villa  ,1,Win,1,0,66,13,4,86,0.31,1.0,0.6,High
+2016-04-20 22:00:00,Manchester United,Crystal Palace  ,1,Win,2,0,66,16,10,89,0.62,1.2,0.8,High
+2016-04-23 19:15:00,Manchester United,Everton,0,Win,2,1,54,22,7,86,0.32,1.4,0.8,Moderate
+2016-05-01 16:05:00,Manchester United,Leicester City  ,1,Draw,1,1,70,21,6,84,0.29,1.6,0.8,High
+2016-05-07 14:45:00,Manchester United,Norwich City,0,Win,1,0,67,15,2,81,0.13,1.4,0.8,High
+2016-05-10 22:30:00,Manchester United,West Ham United,0,Loss,2,3,59,3,2,77,0.67,1.6,0.8,High
+2016-05-17 22:00:00,Manchester United,Bournemouth  ,1,Win,3,1,66,12,5,90,0.42,1.8,0.6,High
+2016-05-21 19:30:00,Manchester United,Crystal Palace,0,Win,2,1,66,24,3,82,0.12,1.8,0.6,High
+2016-07-16 15:30:00,Manchester United,Wigan Athletic,0,Win,2,0,59,13,2,91,0.15,2.0,0.6,High
+2016-07-22 15:00:00,Manchester United,Borussia Dortmund  ,1,Loss,1,4,43,3,3,78,1.0,2.0,0.8,Moderate
+2016-07-30 20:30:00,Manchester United,Galatasaray  ,1,Win,5,2,46,9,6,89,0.67,2.6,0.6,Moderate
+2016-08-03 22:00:00,Manchester United,Everton  ,1,Draw,0,0,52,5,3,80,0.6,2.0,0.8,Moderate
+2016-08-07 18:00:00,Manchester United,Leicester City,0,Win,2,1,54,9,6,83,0.67,2.0,0.6,Moderate
+2016-08-14 15:30:00,Manchester United,Bournemouth,0,Win,3,1,53,11,7,87,0.64,2.2,0.6,Moderate
+2016-08-19 22:00:00,Manchester United,Southampton  ,1,Win,2,0,43,12,5,83,0.42,2.4,0.6,Moderate
+2016-08-27 19:30:00,Manchester United,Hull City,0,Win,1,0,62,29,9,88,0.31,1.6,0.8,High
+2016-09-10 14:30:00,Manchester United,Manchester City  ,1,Loss,1,2,40,14,3,76,0.21,1.8,0.8,Low
+2016-09-15 20:00:00,Manchester United,Feyenoord,0,Loss,0,1,57,18,4,85,0.22,1.4,0.8,High
+2016-09-18 14:00:00,Manchester United,Watford,0,Loss,1,3,60,15,2,83,0.13,1.0,0.6,High
+2016-09-21 21:45:00,Manchester United,Northampton Town,0,Win,3,1,74,14,7,85,0.5,1.2,0.4,Very High
+2016-09-24 14:30:00,Manchester United,Leicester City  ,1,Win,4,1,67,16,7,87,0.44,1.8,0.4,High
+2016-09-29 22:05:00,Manchester United,Zorya Luhansk  ,1,Win,1,0,72,15,2,89,0.13,1.8,0.4,Very High
+2016-10-02 14:00:00,Manchester United,Stoke City  ,1,Draw,1,1,67,24,9,88,0.38,2.0,0.6,High
+2016-10-17 22:00:00,Manchester United,Liverpool,0,Draw,0,0,35,7,1,76,0.14,1.8,0.6,Low
+2016-10-20 22:05:00,Manchester United,Fenerbahçe  ,1,Win,4,1,61,11,6,86,0.55,2.0,0.6,High
+2016-10-23 18:00:00,Manchester United,Chelsea,0,Loss,0,4,56,16,5,87,0.31,1.2,0.6,High
+2016-10-26 22:00:00,Manchester United,Manchester City  ,1,Win,1,0,48,8,2,78,0.25,1.2,0.4,Moderate
+2016-10-29 17:00:00,Manchester United,Burnley  ,1,Draw,0,0,72,38,11,89,0.29,1.0,0.4,Very High
+2016-11-03 21:00:00,Manchester United,Fenerbahçe,0,Loss,1,2,70,9,3,85,0.33,1.2,0.4,High
+2016-11-06 18:00:00,Manchester United,Swansea City,0,Win,3,1,63,9,3,91,0.33,1.0,0.4,High
+2016-11-19 15:30:00,Manchester United,Arsenal  ,1,Draw,1,1,46,12,5,79,0.42,1.2,0.4,Moderate
+2016-11-24 23:05:00,Manchester United,Feyenoord  ,1,Win,4,0,59,22,12,88,0.55,1.8,0.4,High
+2016-11-27 19:30:00,Manchester United,West Ham United  ,1,Draw,1,1,68,17,8,88,0.47,2.0,0.4,High
+2016-11-30 23:00:00,Manchester United,West Ham United  ,1,Win,4,1,57,18,10,86,0.56,2.6,0.4,High
+2016-12-04 19:00:00,Manchester United,Everton,0,Draw,1,1,54,10,2,75,0.2,2.2,0.6,Moderate
+2016-12-08 21:00:00,Manchester United,Zorya Luhansk,0,Win,2,0,71,19,7,86,0.37,2.4,0.4,Very High
+2016-12-11 17:15:00,Manchester United,Tottenham  ,1,Win,1,0,40,14,5,69,0.36,1.8,0.6,Low
+2016-12-14 23:00:00,Manchester United,Crystal Palace,0,Win,2,1,61,16,6,85,0.38,2.0,0.6,High
+2016-12-17 20:30:00,Manchester United,West Bromwich,0,Win,2,0,58,10,5,83,0.5,1.6,0.8,High
+2016-12-26 18:00:00,Manchester United,Sunderland  ,1,Win,3,1,62,26,9,88,0.35,2.0,0.8,High
+2016-12-31 18:00:00,Manchester United,Middlesbrough  ,1,Win,2,1,66,32,12,87,0.38,2.0,1.0,High
+2017-01-02 20:15:00,Manchester United,West Ham United,0,Win,2,0,64,13,6,90,0.46,2.0,1.0,High
+2017-01-07 15:30:00,Manchester United,Reading  ,1,Win,4,0,45,27,12,81,0.44,3.0,1.0,Moderate
+2017-01-10 23:00:00,Manchester United,Hull City  ,1,Win,2,0,66,21,6,89,0.29,2.67,1.0,High
+2017-01-15 19:00:00,Manchester United,Liverpool  ,1,Draw,1,1,56,9,3,77,0.33,2.25,1.0,High
+2017-01-21 18:00:00,Manchester United,Stoke City,0,Draw,1,1,65,25,8,84,0.32,2.0,0.8,High
+2017-01-26 22:45:00,Manchester United,Hull City,0,Loss,1,2,46,8,2,76,0.25,1.8,0.6,Moderate
+2017-01-29 19:00:00,Manchester United,Wigan Athletic  ,1,Win,4,0,72,11,4,89,0.36,1.8,0.4,Very High
+2017-02-01 23:00:00,Manchester United,Hull City  ,1,Draw,0,0,67,16,6,85,0.38,1.4,0.4,High
+2017-02-05 19:00:00,Manchester United,Leicester City,0,Win,3,0,68,16,9,84,0.56,1.8,0.2,High
+2017-02-11 18:00:00,Manchester United,Watford  ,1,Win,2,0,58,22,11,84,0.5,2.0,0.4,High
+2017-02-16 23:05:00,Manchester United,Saint-Etienne  ,1,Win,3,0,62,21,8,83,0.38,2.4,0.6,High
+2017-02-19 19:15:00,Manchester United,Blackburn Rovers,0,Win,2,1,66,13,3,89,0.23,2.0,0.8,High
+2017-02-22 20:00:00,Manchester United,Saint-Etienne,0,Win,1,0,46,8,3,79,0.38,2.2,0.8,Moderate
+2017-02-26 19:30:00,Manchester United,Southampton  ,1,Win,3,2,48,10,6,80,0.6,2.2,1.0,Moderate
+2017-03-04 15:30:00,Manchester United,Bournemouth  ,1,Draw,1,1,69,20,7,87,0.35,2.0,1.0,High
+2017-03-09 21:00:00,Manchester United,Rostov,0,Draw,1,1,51,9,2,61,0.22,1.6,0.8,Moderate
+2017-03-13 22:45:00,Manchester United,Chelsea,0,Loss,0,1,27,4,1,68,0.25,1.2,0.6,Low
+2017-03-16 23:05:00,Manchester United,Rostov  ,1,Win,1,0,69,18,4,86,0.22,1.2,0.4,High
+2017-03-19 15:00:00,Manchester United,Middlesbrough,0,Win,3,1,36,14,6,73,0.43,1.2,0.4,Low
+2017-04-01 17:00:00,Manchester United,West Bromwich  ,1,Draw,0,0,75,18,3,88,0.17,1.0,0.4,Very High
+2017-04-04 22:00:00,Manchester United,Everton  ,1,Draw,1,1,62,18,3,86,0.17,1.0,0.4,High
+2017-04-09 15:30:00,Manchester United,Sunderland,0,Win,3,0,70,18,9,87,0.5,1.6,0.4,High
+2017-04-13 22:05:00,Manchester United,Anderlecht,0,Draw,1,1,64,15,7,88,0.47,1.6,0.6,High
+2017-04-16 18:00:00,Manchester United,Chelsea  ,1,Win,2,0,46,9,3,77,0.33,1.4,0.4,Moderate
+2017-04-20 22:05:00,Manchester United,Anderlecht  ,1,Win,2,1,60,22,10,84,0.45,1.8,0.4,High
+2017-04-23 16:15:00,Manchester United,Burnley,0,Win,2,0,54,12,6,78,0.5,2.0,0.6,Moderate
+2017-04-27 22:00:00,Manchester United,Manchester City,0,Draw,0,0,31,3,1,69,0.33,1.4,0.8,Low
+2017-04-30 14:00:00,Manchester United,Swansea City  ,1,Draw,1,1,55,12,6,84,0.5,1.4,0.6,Moderate
+2017-05-04 22:05:00,Manchester United,Celta Vigo,0,Win,1,0,42,10,5,72,0.5,1.2,0.6,Moderate
+2017-05-07 18:00:00,Manchester United,Arsenal,0,Loss,0,2,50,10,4,85,0.4,0.8,0.6,Moderate
+2017-05-11 22:05:00,Manchester United,Celta Vigo  ,1,Draw,1,1,33,11,4,74,0.36,0.6,0.4,Low
+2017-05-14 18:30:00,Manchester United,Tottenham,0,Loss,1,2,40,8,2,76,0.25,0.8,0.2,Low
+2017-05-17 21:45:00,Manchester United,Southampton,0,Draw,0,0,47,11,1,82,0.09,0.6,0.2,Moderate
+2017-05-21 17:00:00,Manchester United,Crystal Palace  ,1,Win,2,0,59,9,2,88,0.22,0.8,0.2,High
+2017-05-24 21:45:00,Manchester United,Ajax,0,Win,2,0,31,7,4,67,0.57,1.2,0.2,Low
+2017-07-16 05:00:00,Manchester United,Los Angeles Galaxy,0,Win,5,2,61,30,11,91,0.37,2.0,0.4,High
+2017-07-18 05:00:00,Manchester United,Real Salt Lake,0,Win,2,1,58,12,5,85,0.42,2.2,0.6,High
+2017-07-21 04:30:00,Manchester United,Manchester City  ,1,Win,2,0,50,14,7,86,0.5,2.6,0.8,Moderate
+2017-07-24 00:05:00,Manchester United,Real Madrid,0,Draw,1,1,51,8,3,80,0.38,2.4,1.0,Moderate
+2017-07-27 02:30:00,Manchester United,Barcelona,0,Loss,0,1,43,14,5,79,0.36,2.0,0.8,Moderate
+2017-07-30 20:00:00,Manchester United,Valerenga,0,Win,3,0,65,19,6,90,0.32,1.6,0.6,High
+2017-08-02 21:45:00,Manchester United,Sampdoria  ,1,Win,2,1,52,12,7,86,0.58,1.6,0.6,Moderate
+2017-08-08 21:45:00,Manchester United,Real Madrid,0,Loss,1,2,36,13,6,81,0.46,1.4,0.6,Low
+2017-08-08 21:45:00,Manchester United,Real Madrid,0,Loss,1,2,36,13,6,81,0.46,1.4,0.4,Low
+2017-08-13 18:00:00,Manchester United,West Ham United  ,1,Win,4,0,55,21,5,85,0.24,2.2,0.4,Moderate
+2017-08-26 19:30:00,Manchester United,Leicester City  ,1,Win,2,0,69,22,7,87,0.32,2.0,0.6,High
+2017-09-09 19:30:00,Manchester United,Stoke City,0,Draw,2,2,63,18,8,87,0.44,2.0,0.6,High
+2017-09-12 21:45:00,Manchester United,Basel  ,1,Win,3,0,60,18,8,87,0.44,2.4,0.4,High
+2017-09-17 18:00:00,Manchester United,Everton  ,1,Win,4,0,49,16,7,85,0.44,3.0,0.6,Moderate
+2017-09-20 22:00:00,Manchester United,Burton Albion  ,1,Win,4,1,68,16,11,90,0.69,3.0,0.8,High
+2017-09-23 17:00:00,Manchester United,Southampton,0,Win,1,0,39,9,4,78,0.44,2.8,0.8,Low
+2017-09-27 21:45:00,Manchester United,CSKA Moscow,0,Win,4,1,62,16,10,86,0.62,3.2,0.8,High
+2017-09-30 17:00:00,Manchester United,Crystal Palace  ,1,Win,4,0,59,18,7,84,0.39,3.4,1.0,High
+2017-10-14 14:30:00,Manchester United,Liverpool,0,Draw,0,0,38,6,1,75,0.17,2.6,1.0,Low
+2017-10-18 21:45:00,Manchester United,Benfica,0,Win,1,0,64,10,4,86,0.4,2.0,0.8,High
+2017-10-21 17:00:00,Manchester United,Huddersfield Town,0,Loss,1,2,78,9,3,87,0.33,2.0,0.8,Very High
+2017-10-24 21:45:00,Manchester United,Swansea City,0,Win,2,0,57,13,5,87,0.38,1.6,0.6,High
+2017-10-28 14:30:00,Manchester United,Tottenham  ,1,Win,1,0,45,11,3,70,0.27,1.0,0.6,Moderate
+2017-10-31 22:45:00,Manchester United,Benfica  ,1,Win,2,0,51,16,5,86,0.31,1.4,0.6,Moderate
+2017-11-05 19:30:00,Manchester United,Chelsea,0,Loss,0,1,46,10,2,76,0.2,1.2,0.8,Moderate
+2017-11-18 20:30:00,Manchester United,Newcastle United  ,1,Win,4,1,65,16,7,87,0.44,1.8,0.6,High
+2017-11-22 22:45:00,Manchester United,Basel,0,Loss,0,1,68,14,4,87,0.29,1.4,0.8,High
+2017-11-25 18:00:00,Manchester United,Brighton & Hove Albion  ,1,Win,1,0,58,15,4,85,0.27,1.4,0.6,High
+2017-11-28 23:00:00,Manchester United,Watford,0,Win,4,2,41,15,7,74,0.47,1.8,0.6,Moderate
+2017-12-02 20:30:00,Manchester United,Arsenal,0,Win,3,1,25,8,4,66,0.5,2.4,0.6,Low
+2017-12-05 22:45:00,Manchester United,CSKA Moscow  ,1,Win,2,1,56,15,7,82,0.47,2.0,0.8,High
+2017-12-10 19:30:00,Manchester United,Manchester City  ,1,Loss,1,2,35,8,5,68,0.62,2.2,0.8,Low
+2017-12-13 23:00:00,Manchester United,Bournemouth  ,1,Win,1,0,56,9,2,85,0.22,2.2,0.8,High
+2017-12-17 17:15:00,Manchester United,West Bromwich,0,Win,2,1,57,8,3,82,0.38,1.8,0.8,High
+2017-12-20 23:00:00,Manchester United,Bristol City,0,Loss,1,2,54,19,5,81,0.26,1.4,0.8,Moderate
+2017-12-23 22:45:00,Manchester United,Leicester City,0,Draw,2,2,50,19,6,83,0.32,1.4,0.6,Moderate
+2017-12-26 18:00:00,Manchester United,Burnley  ,1,Draw,2,2,71,24,6,84,0.25,1.6,0.4,Very High
+2017-12-30 20:30:00,Manchester United,Southampton  ,1,Draw,0,0,54,15,3,85,0.2,1.4,0.4,Moderate
+2018-01-01 20:30:00,Manchester United,Everton,0,Win,2,0,60,21,6,85,0.29,2.0,0.2,High
+2018-01-05 23:00:00,Manchester United,Derby County  ,1,Win,2,0,66,28,10,88,0.36,2.0,0.2,High
+2018-01-15 23:00:00,Manchester United,Stoke City  ,1,Win,3,0,60,20,9,90,0.45,2.33,0.4,High
+2018-01-20 18:00:00,Manchester United,Burnley,0,Win,1,0,52,12,2,79,0.17,2.0,0.6,Moderate
+2018-01-26 22:55:00,Manchester United,Yeovil,0,Win,4,0,74,19,7,86,0.37,2.4,0.8,Very High
+2018-01-31 23:00:00,Manchester United,Tottenham,0,Loss,0,2,47,6,3,79,0.5,2.0,1.0,Moderate
+2018-02-03 18:00:00,Manchester United,Huddersfield Town  ,1,Win,2,0,74,16,7,89,0.44,2.0,0.8,Very High
+2018-02-11 17:15:00,Manchester United,Newcastle United,0,Loss,0,1,64,13,4,80,0.31,1.4,0.8,High
+2018-02-17 20:30:00,Manchester United,Huddersfield Town,0,Win,2,0,46,5,2,78,0.4,1.6,0.6,Moderate
+2018-02-21 22:45:00,Manchester United,Sevilla,0,Draw,0,0,43,6,1,81,0.17,0.8,0.6,Moderate
+2018-02-25 17:05:00,Manchester United,Chelsea  ,1,Win,2,1,44,10,5,81,0.5,1.2,0.4,Moderate
+2018-03-05 23:00:00,Manchester United,Crystal Palace,0,Win,3,2,70,17,8,85,0.47,1.4,0.6,High
+2018-03-10 15:30:00,Manchester United,Liverpool  ,1,Win,2,1,32,5,2,69,0.4,1.8,0.6,Low
+2018-03-13 22:45:00,Manchester United,Sevilla  ,1,Loss,1,2,51,17,3,78,0.18,1.6,0.8,Moderate
+2018-03-17 22:45:00,Manchester United,Brighton & Hove Albion  ,1,Win,2,0,61,8,2,85,0.25,2.0,0.6,High
+2018-03-31 17:00:00,Manchester United,Swansea City  ,1,Win,2,0,66,11,5,90,0.45,2.0,0.8,High
+2018-04-07 19:30:00,Manchester United,Manchester City,0,Win,3,2,35,5,4,77,0.8,2.0,0.8,Low
+2018-04-15 18:00:00,Manchester United,West Bromwich  ,1,Loss,0,1,70,14,4,89,0.29,1.6,0.8,High
+2018-04-18 21:45:00,Manchester United,Bournemouth,0,Win,2,0,56,13,4,85,0.31,1.8,0.6,High
+2018-04-21 19:15:00,Manchester United,Tottenham  ,1,Win,2,1,36,12,5,75,0.42,1.8,0.8,Low
+2018-04-29 18:30:00,Manchester United,Arsenal  ,1,Win,2,1,59,16,3,89,0.19,1.8,0.8,High
+2018-05-04 22:00:00,Manchester United,Brighton & Hove Albion,0,Loss,0,1,68,16,3,89,0.19,1.2,0.8,High
+2018-05-10 21:45:00,Manchester United,West Ham United,0,Draw,0,0,56,16,6,86,0.38,1.2,0.6,High
+2018-05-13 17:00:00,Manchester United,Watford  ,1,Win,1,0,51,7,1,80,0.14,1.0,0.6,Moderate
+2018-05-19 19:15:00,Manchester United,Chelsea,0,Loss,0,1,66,18,5,88,0.28,0.6,0.6,High
+2018-07-20 05:00:00,Manchester United,Club America,0,Draw,1,1,56,10,3,89,0.3,0.4,0.4,High
+2018-07-23 00:00:00,Manchester United,San Jose Earthquakes,0,Draw,0,0,62,7,1,85,0.14,0.4,0.2,High
+2018-07-26 06:05:00,Manchester United,Milan,0,Draw,1,1,41,13,10,84,0.77,0.6,0.2,Moderate
+2018-07-29 00:00:00,Manchester United,Liverpool  ,1,Loss,1,4,35,3,2,74,0.67,0.6,0.2,Low
+2018-08-01 03:05:00,Manchester United,Real Madrid  ,1,Win,2,1,29,6,3,79,0.5,1.0,0.0,Low
+2018-08-05 21:15:00,Manchester United,Bayern München,0,Loss,0,1,28,1,0,76,0.0,0.8,0.2,Low
+2018-08-10 22:00:00,Manchester United,Leicester City  ,1,Win,2,1,46,8,6,82,0.75,1.2,0.2,Moderate
+2018-08-19 18:00:00,Manchester United,Brighton & Hove Albion,0,Loss,2,3,67,9,3,85,0.33,1.4,0.4,High
+2018-08-27 22:00:00,Manchester United,Tottenham  ,1,Loss,0,3,57,23,5,77,0.22,1.2,0.4,High
+2018-09-02 18:00:00,Manchester United,Burnley,0,Win,2,0,53,21,9,85,0.43,1.2,0.4,Moderate
+2018-09-15 19:30:00,Manchester United,Watford,0,Win,2,1,57,9,6,81,0.67,1.6,0.4,High
+2018-09-19 22:00:00,Manchester United,Young Boys,0,Win,3,0,56,16,5,87,0.31,1.8,0.6,High
+2018-09-22 17:00:00,Manchester United,Wolverhampton  ,1,Draw,1,1,64,15,6,85,0.4,1.6,0.6,High
+2018-09-25 22:00:00,Manchester United,Derby County  ,1,Draw,2,2,48,14,4,76,0.29,2.0,0.6,Moderate
+2018-09-29 14:30:00,Manchester United,West Ham United,0,Loss,1,3,51,9,4,86,0.44,1.8,0.6,Moderate
+2018-10-02 22:00:00,Manchester United,Valencia  ,1,Draw,0,0,52,18,4,85,0.22,1.4,0.4,Moderate
+2018-10-06 19:30:00,Manchester United,Newcastle United  ,1,Win,3,2,73,18,10,83,0.56,1.4,0.2,Very High
+2018-10-20 14:30:00,Manchester United,Chelsea,0,Draw,2,2,38,7,4,76,0.57,1.6,0.2,Low
+2018-10-23 22:00:00,Manchester United,Juventus  ,1,Loss,0,1,40,6,2,81,0.33,1.2,0.2,Low
+2018-10-28 19:00:00,Manchester United,Everton  ,1,Win,2,1,54,14,10,80,0.71,1.4,0.2,Moderate
+2018-11-03 15:30:00,Manchester United,Bournemouth,0,Win,2,1,51,18,8,80,0.44,1.8,0.4,Moderate
+2018-11-07 23:00:00,Manchester United,Juventus,0,Win,2,1,45,9,3,85,0.33,1.6,0.6,Moderate
+2018-11-11 19:30:00,Manchester United,Manchester City,0,Loss,1,3,35,6,1,84,0.17,1.4,0.6,Low
+2018-11-24 18:00:00,Manchester United,Crystal Palace  ,1,Draw,0,0,60,12,5,83,0.42,1.4,0.6,High
+2018-11-27 23:00:00,Manchester United,Young Boys  ,1,Win,1,0,66,21,4,86,0.19,1.2,0.6,High
+2018-12-01 20:30:00,Manchester United,Southampton,0,Draw,2,2,60,11,5,84,0.45,1.2,0.6,High
+2018-12-05 23:00:00,Manchester United,Arsenal  ,1,Draw,2,2,45,10,7,79,0.7,1.2,0.4,Moderate
+2018-12-08 18:00:00,Manchester United,Fulham  ,1,Win,4,1,63,20,11,86,0.55,1.8,0.2,High
+2018-12-12 23:00:00,Manchester United,Valencia,0,Loss,1,2,55,12,5,86,0.42,2.0,0.4,Moderate
+2018-12-16 19:00:00,Manchester United,Liverpool,0,Loss,1,3,36,6,2,66,0.33,2.0,0.4,Low
+2018-12-22 20:30:00,Manchester United,Cardiff City,0,Win,5,1,74,17,9,87,0.53,2.6,0.2,Very High
+2018-12-26 18:00:00,Manchester United,Huddersfield Town  ,1,Win,3,1,65,16,10,83,0.62,2.8,0.4,High
+2018-12-30 19:30:00,Manchester United,Bournemouth  ,1,Win,4,1,65,11,8,91,0.73,2.8,0.6,High
+2019-01-02 23:00:00,Manchester United,Newcastle United,0,Win,2,0,65,16,7,86,0.44,2.0,0.6,High
+2019-01-05 15:30:00,Manchester United,Reading  ,1,Win,2,0,40,8,5,80,0.62,2.0,0.8,Low
+2019-01-13 19:30:00,Manchester United,Tottenham,0,Win,1,0,39,13,8,74,0.62,1.67,1.0,Low
+2019-01-19 18:00:00,Manchester United,Brighton & Hove Albion  ,1,Win,2,1,56,20,5,85,0.25,1.75,1.0,High
+2019-01-25 22:55:00,Manchester United,Arsenal,0,Win,3,1,37,8,4,79,0.5,2.0,1.0,Low
+2019-01-29 23:00:00,Manchester United,Burnley  ,1,Draw,2,2,74,28,9,87,0.32,2.0,1.0,Very High
+2019-02-03 17:05:00,Manchester United,Leicester City,0,Win,1,0,55,10,6,81,0.6,1.8,0.8,Moderate
+2019-02-09 15:30:00,Manchester United,Fulham,0,Win,3,0,49,15,7,78,0.47,2.2,0.8,Moderate
+2019-02-12 23:00:00,Manchester United,Paris Saint-Germain  ,1,Loss,0,2,44,10,1,84,0.1,1.8,0.8,Moderate
+2019-02-18 22:30:00,Manchester United,Chelsea,0,Win,2,0,33,7,5,73,0.71,1.6,0.6,Low
+2019-02-24 17:05:00,Manchester United,Liverpool  ,1,Draw,0,0,35,6,3,74,0.5,1.2,0.6,Low
+2019-02-27 23:00:00,Manchester United,Crystal Palace,0,Win,3,1,54,13,4,81,0.31,1.6,0.6,Moderate
+2019-03-02 18:00:00,Manchester United,Southampton  ,1,Win,3,2,64,16,6,80,0.38,1.6,0.6,High
+2019-03-06 23:00:00,Manchester United,Paris Saint-Germain,0,Win,3,1,28,5,4,76,0.8,2.2,0.6,Low
+2019-03-10 19:30:00,Manchester United,Arsenal,0,Loss,0,2,54,14,4,81,0.29,1.8,0.8,Moderate
+2019-03-16 22:55:00,Manchester United,Wolverhampton,0,Loss,1,2,62,11,2,88,0.18,2.0,0.6,High
+2019-03-30 18:00:00,Manchester United,Watford  ,1,Win,2,1,52,8,5,79,0.62,1.8,0.6,Moderate
+2019-04-02 21:45:00,Manchester United,Wolverhampton,0,Loss,1,2,50,18,4,81,0.22,1.4,0.6,Moderate
+2019-04-10 22:00:00,Manchester United,Barcelona  ,1,Loss,0,1,34,10,0,84,0.0,0.8,0.4,Low
+2019-04-13 19:30:00,Manchester United,West Ham United  ,1,Win,2,1,42,14,4,77,0.29,1.2,0.2,Moderate
+2019-04-16 22:00:00,Manchester United,Barcelona,0,Loss,0,3,34,9,3,86,0.33,1.0,0.4,Low
+2019-04-21 15:30:00,Manchester United,Everton,0,Loss,0,4,52,7,1,79,0.14,0.6,0.4,Moderate
+2019-04-24 22:00:00,Manchester United,Manchester City  ,1,Loss,0,2,37,12,1,78,0.08,0.4,0.2,Low
+2019-04-28 18:30:00,Manchester United,Chelsea  ,1,Draw,1,1,52,7,5,84,0.71,0.6,0.2,Moderate
+2019-05-05 16:00:00,Manchester United,Huddersfield Town,0,Draw,1,1,64,23,7,85,0.3,0.4,0.2,High
+2019-05-12 17:00:00,Manchester United,Cardiff City  ,1,Loss,0,2,74,26,10,85,0.38,0.4,0.0,Very High
+2019-07-13 14:00:00,Manchester United,Perth Glory  ,1,Win,2,0,68,29,8,91,0.28,0.8,0.0,High
+2019-07-17 14:00:00,Manchester United,Leeds United  ,1,Win,4,0,56,15,7,82,0.47,1.6,0.2,High
+2019-07-20 14:30:00,Manchester United,Inter  ,1,Win,1,0,60,21,8,90,0.38,1.6,0.4,High
+2019-07-25 14:30:00,Manchester United,Tottenham,0,Win,2,1,43,11,5,84,0.45,1.8,0.6,Moderate
+2019-07-30 20:00:00,Manchester United,Kristiansund BK,0,Win,1,0,73,33,12,87,0.36,2.0,0.8,Very High
+2019-08-03 19:36:00,Manchester United,Milan  ,1,Draw,2,2,41,13,5,86,0.38,2.0,1.0,Moderate
+2019-08-11 18:30:00,Manchester United,Chelsea  ,1,Win,4,0,46,11,5,81,0.45,2.0,0.8,Moderate
+2019-08-19 22:00:00,Manchester United,Wolverhampton,0,Draw,1,1,66,9,2,87,0.22,2.0,0.8,High
+2019-08-24 17:00:00,Manchester United,Crystal Palace  ,1,Loss,1,2,71,22,3,86,0.14,1.8,0.6,Very High
+2019-08-31 14:30:00,Manchester United,Southampton,0,Draw,1,1,59,21,8,80,0.38,1.8,0.4,High
+2019-09-14 17:00:00,Manchester United,Leicester City  ,1,Win,1,0,42,10,5,75,0.5,1.6,0.2,Moderate
+2019-09-19 22:00:00,Manchester United,FC Astana  ,1,Win,1,0,75,20,7,89,0.35,1.0,0.4,Very High
+2019-09-22 16:00:00,Manchester United,West Ham United,0,Loss,0,2,54,9,3,83,0.33,0.8,0.4,Moderate
+2019-09-25 22:00:00,Manchester United,Rochdale  ,1,Draw,1,1,64,31,8,89,0.26,0.8,0.4,High
+2019-09-30 22:00:00,Manchester United,Arsenal  ,1,Draw,1,1,55,16,4,80,0.25,0.8,0.4,Moderate
+2019-10-03 19:55:00,Manchester United,AZ Alkmaar,0,Draw,0,0,48,6,0,87,0.0,0.6,0.4,Moderate
+2019-10-06 18:30:00,Manchester United,Newcastle United,0,Loss,0,1,68,12,3,86,0.25,0.4,0.2,High
+2019-10-20 18:30:00,Manchester United,Liverpool  ,1,Draw,1,1,32,7,2,67,0.29,0.6,0.0,Low
+2019-10-24 19:55:00,Manchester United,Partizan Belgrade,0,Win,1,0,60,5,1,85,0.2,0.6,0.0,High
+2019-10-27 19:30:00,Manchester United,Norwich City,0,Win,3,1,54,21,11,85,0.52,1.0,0.2,Moderate
+2019-10-30 23:05:00,Manchester United,Chelsea,0,Win,2,1,34,7,3,76,0.43,1.4,0.4,Low
+2019-11-02 15:30:00,Manchester United,Bournemouth,0,Loss,0,1,57,15,4,78,0.27,1.4,0.6,High
+2019-11-07 23:00:00,Manchester United,Partizan Belgrade  ,1,Win,3,0,64,14,7,86,0.5,1.8,0.6,High
+2019-11-10 17:00:00,Manchester United,Brighton & Hove Albion  ,1,Win,3,1,43,21,11,80,0.52,2.2,0.8,Moderate
+2019-11-24 19:30:00,Manchester United,Sheffield United,0,Draw,3,3,59,11,5,81,0.45,2.2,0.8,High
+2019-11-28 18:50:00,Manchester United,FC Astana,0,Loss,1,2,66,20,5,92,0.25,2.0,0.6,High
+2019-12-01 19:30:00,Manchester United,Aston Villa  ,1,Draw,2,2,62,16,6,86,0.38,2.4,0.4,High
+2019-12-04 22:30:00,Manchester United,Tottenham  ,1,Win,2,1,47,12,7,76,0.58,2.2,0.4,Moderate
+2019-12-07 20:30:00,Manchester United,Manchester City,0,Win,2,1,28,11,7,75,0.64,2.0,0.4,Low
+2019-12-12 23:00:00,Manchester United,AZ Alkmaar  ,1,Win,4,0,50,14,7,90,0.5,2.2,0.4,Moderate
+2019-12-15 17:00:00,Manchester United,Everton  ,1,Draw,1,1,66,24,8,86,0.33,2.2,0.6,High
+2019-12-18 23:00:00,Manchester United,Colchester  ,1,Win,3,0,74,26,6,92,0.23,2.4,0.6,Very High
+2019-12-22 17:00:00,Manchester United,Watford,0,Loss,0,2,64,17,8,84,0.47,2.0,0.8,High
+2019-12-26 20:30:00,Manchester United,Newcastle United  ,1,Win,4,1,73,22,10,90,0.45,2.4,0.6,Very High
+2019-12-28 22:45:00,Manchester United,Burnley,0,Win,2,0,61,14,5,81,0.36,2.0,0.6,High
+2020-01-01 23:00:00,Manchester United,Arsenal,0,Loss,0,2,51,10,4,85,0.4,0.0,0.6,Moderate
+2020-01-04 20:31:00,Manchester United,Wolverhampton,0,Draw,0,0,50,12,0,85,0.0,0.0,0.6,Moderate
+2020-01-07 23:00:00,Manchester United,Manchester City  ,1,Loss,1,3,43,8,3,85,0.38,0.33,0.4,Moderate
+2020-01-11 18:00:00,Manchester United,Norwich City  ,1,Win,4,0,60,13,6,86,0.46,1.25,0.4,High
+2020-01-15 22:45:00,Manchester United,Wolverhampton  ,1,Win,1,0,57,11,6,87,0.55,1.2,0.4,High
+2020-01-19 19:30:00,Manchester United,Liverpool,0,Loss,0,2,47,9,4,79,0.44,1.2,0.4,Moderate
+2020-01-22 23:15:00,Manchester United,Burnley  ,1,Loss,0,2,72,24,7,86,0.29,1.2,0.4,Very High
+2020-01-26 18:00:00,Manchester United,Tranmere Rovers,0,Win,6,0,72,23,9,87,0.39,2.2,0.4,Very High
+2020-01-29 22:45:00,Manchester United,Manchester City,0,Win,1,0,39,6,2,80,0.33,1.6,0.6,Low
+2020-02-01 20:30:00,Manchester United,Wolverhampton  ,1,Draw,0,0,64,16,5,88,0.31,1.4,0.6,High
+2020-02-17 23:00:00,Manchester United,Chelsea,0,Win,2,0,39,9,3,80,0.33,1.8,0.4,Low
+2020-02-20 20:55:00,Manchester United,Club Brugge,0,Draw,1,1,60,16,4,85,0.25,2.0,0.6,High
+2020-02-23 17:00:00,Manchester United,Watford  ,1,Win,3,0,58,21,9,80,0.43,1.4,0.6,High
+2020-02-27 23:00:00,Manchester United,Club Brugge  ,1,Win,5,0,67,27,10,89,0.37,2.2,0.6,High
+2020-03-01 17:00:00,Manchester United,Everton,0,Draw,1,1,56,14,5,77,0.36,2.4,0.6,High
+2020-03-05 22:45:00,Manchester United,Derby County,0,Win,3,0,62,26,8,88,0.31,2.6,0.6,High
+2020-03-08 19:30:00,Manchester United,Manchester City  ,1,Win,2,0,28,12,6,73,0.5,2.8,0.6,Low
+2020-03-12 20:55:00,Manchester United,LASK Linz,0,Win,5,0,56,22,10,77,0.45,3.2,0.8,High
+2020-06-19 22:15:00,Manchester United,Tottenham,0,Draw,1,1,61,12,6,83,0.5,2.4,0.8,High
+2020-06-24 20:00:00,Manchester United,Sheffield United  ,1,Win,3,0,68,15,6,91,0.4,2.8,0.6,High
+2020-06-27 19:30:00,Manchester United,Norwich City,0,Win,2,1,66,36,8,86,0.22,2.6,0.8,High
+2020-06-30 22:15:00,Manchester United,Brighton & Hove Albion,0,Win,3,0,62,12,6,88,0.5,2.8,0.8,High
+2020-07-04 17:00:00,Manchester United,Bournemouth  ,1,Win,5,2,69,19,10,89,0.53,2.8,0.8,High
+2020-07-09 22:15:00,Manchester United,Aston Villa,0,Win,3,0,67,14,6,89,0.43,3.2,0.8,High
+2020-07-13 22:00:00,Manchester United,Southampton  ,1,Draw,2,2,48,8,4,79,0.5,3.0,1.0,Moderate
+2020-07-16 22:15:00,Manchester United,Crystal Palace,0,Win,2,0,59,17,5,87,0.29,3.0,0.8,High
+2020-07-19 20:00:00,Manchester United,Chelsea  ,1,Loss,1,3,51,7,3,83,0.43,2.6,0.8,Moderate
+2020-07-22 20:00:00,Manchester United,West Ham United  ,1,Draw,1,1,57,11,4,87,0.36,1.8,0.6,High
+2020-07-26 18:00:00,Manchester United,Leicester City,0,Win,2,0,54,7,3,82,0.43,1.6,0.4,Moderate
+2020-08-05 22:00:00,Manchester United,LASK Linz  ,1,Win,2,1,64,9,3,80,0.33,1.6,0.4,High
+2020-08-10 22:00:00,Manchester United,FC Copenhagen  ,1,Win,1,0,55,26,14,85,0.54,1.4,0.6,Moderate
+2020-08-16 22:00:00,Manchester United,Sevilla,0,Loss,1,2,47,20,7,85,0.35,1.4,0.6,Moderate
+2020-09-19 19:30:00,Manchester United,Crystal Palace  ,1,Loss,1,3,76,17,4,86,0.24,1.4,0.6,Very High
+2020-09-22 22:15:00,Manchester United,Luton Town,0,Win,3,0,58,19,12,87,0.63,1.6,0.6,High
+2020-09-26 14:30:00,Manchester United,Brighton & Hove Albion,0,Win,3,2,47,7,3,84,0.43,1.8,0.6,Moderate
+2020-09-30 21:45:00,Manchester United,Brighton & Hove Albion,0,Win,3,0,49,10,6,85,0.6,2.2,0.6,Moderate
+2020-10-04 18:30:00,Manchester United,Tottenham  ,1,Loss,1,6,38,5,2,84,0.4,2.2,0.6,Low
+2020-10-17 22:00:00,Manchester United,Newcastle United,0,Win,4,1,64,28,14,86,0.5,2.8,0.6,High
+2020-10-20 22:00:00,Manchester United,Paris Saint-Germain,0,Win,2,1,39,14,6,79,0.43,2.6,0.8,Low
+2020-10-24 19:30:00,Manchester United,Chelsea  ,1,Draw,0,0,50,14,4,83,0.29,2.0,0.8,Moderate
+2020-10-28 23:00:00,Manchester United,RB Leipzig  ,1,Win,5,0,47,15,8,83,0.53,2.4,0.6,Moderate
+2020-11-01 19:30:00,Manchester United,Arsenal  ,1,Loss,0,1,53,8,2,85,0.25,2.2,0.6,Moderate
+2020-11-04 20:55:00,Manchester United,Başakşehir FK,0,Loss,1,2,68,10,2,86,0.2,1.6,0.6,High
+2020-11-07 15:30:00,Manchester United,Everton,0,Win,3,1,45,13,5,81,0.38,1.8,0.4,Moderate
+2020-11-21 23:00:00,Manchester United,West Bromwich  ,1,Win,1,0,63,17,7,85,0.41,2.0,0.4,High
+2020-11-24 23:00:00,Manchester United,Başakşehir FK  ,1,Win,4,1,52,16,8,84,0.5,1.8,0.6,Moderate
+2020-11-29 17:00:00,Manchester United,Southampton,0,Win,3,2,50,15,6,80,0.4,2.4,0.6,Moderate
+2020-12-02 23:00:00,Manchester United,Paris Saint-Germain  ,1,Loss,1,3,44,12,5,83,0.42,2.4,0.8,Moderate
+2020-12-05 20:30:00,Manchester United,West Ham United,0,Win,3,1,61,15,6,86,0.4,2.4,0.8,High
+2020-12-08 23:02:00,Manchester United,RB Leipzig,0,Loss,2,3,55,19,7,80,0.37,2.6,0.8,Moderate
+2020-12-12 20:30:00,Manchester United,Manchester City  ,1,Draw,0,0,46,11,2,85,0.18,1.8,0.6,Moderate
+2020-12-17 23:00:00,Manchester United,Sheffield United,0,Win,3,2,60,15,9,83,0.6,1.8,0.4,High
+2020-12-20 19:30:00,Manchester United,Leeds United  ,1,Win,6,2,41,25,13,77,0.52,2.8,0.4,Moderate
+2020-12-23 23:00:00,Manchester United,Everton,0,Win,2,0,65,19,8,85,0.42,2.6,0.6,High
+2020-12-26 15:30:00,Manchester United,Leicester City,0,Draw,2,2,46,9,4,80,0.44,2.6,0.6,Moderate
+2020-12-29 23:00:00,Manchester United,Wolverhampton  ,1,Win,1,0,58,11,3,87,0.27,2.8,0.6,High
+2021-01-01 23:00:00,Manchester United,Aston Villa  ,1,Win,2,1,48,19,9,83,0.47,2.0,0.8,Moderate
+2021-01-06 22:45:00,Manchester United,Manchester City  ,1,Loss,0,2,40,11,2,85,0.18,1.0,0.8,Low
+2021-01-09 23:00:00,Manchester United,Watford  ,1,Win,1,0,66,19,7,86,0.37,1.0,0.6,High
+2021-01-12 23:15:00,Manchester United,Burnley,0,Win,1,0,63,13,7,84,0.54,1.0,0.6,High
+2021-01-17 19:30:00,Manchester United,Liverpool,0,Draw,0,0,34,8,4,73,0.5,0.8,0.8,Low
+2021-01-24 20:00:00,Manchester United,Liverpool  ,1,Win,3,2,42,14,6,80,0.43,1.0,0.6,Moderate
+2021-01-27 23:15:00,Manchester United,Sheffield United  ,1,Loss,1,2,76,16,4,89,0.25,1.2,0.6,Very High
+2021-01-30 20:30:00,Manchester United,Arsenal,0,Draw,0,0,57,14,3,86,0.21,1.0,0.6,High
+2021-02-02 23:15:00,Manchester United,Southampton  ,1,Win,9,0,75,24,14,88,0.58,2.6,0.4,Very High
+2021-02-06 23:00:00,Manchester United,Everton  ,1,Draw,3,3,62,14,5,90,0.36,3.2,0.4,High
+2021-02-09 22:30:00,Manchester United,West Ham United  ,1,Win,1,0,62,17,5,87,0.29,2.8,0.4,High
+2021-02-14 17:00:00,Manchester United,West Bromwich,0,Draw,1,1,73,10,7,86,0.7,2.8,0.4,Very High
+2021-02-18 20:55:00,Manchester United,Real Sociedad,0,Win,4,0,41,13,10,83,0.77,3.6,0.4,Moderate
+2021-02-21 22:00:00,Manchester United,Newcastle United  ,1,Win,3,1,72,15,7,87,0.47,2.4,0.6,Very High
+2021-02-25 23:00:00,Manchester United,Real Sociedad  ,1,Draw,0,0,57,11,4,87,0.36,1.8,0.6,High
+2021-02-28 19:30:00,Manchester United,Chelsea,0,Draw,0,0,42,11,4,82,0.36,1.6,0.6,Moderate
+2021-03-03 23:15:00,Manchester United,Crystal Palace,0,Draw,0,0,63,11,1,86,0.09,1.4,0.4,High
+2021-03-07 19:30:00,Manchester United,Manchester City,0,Win,2,0,34,8,6,78,0.75,1.0,0.4,Low
+2021-03-11 20:55:00,Manchester United,Milan  ,1,Draw,1,1,51,7,2,85,0.29,0.6,0.4,Moderate
+2021-03-14 22:15:00,Manchester United,West Ham United  ,1,Win,1,0,62,15,4,90,0.27,0.8,0.2,High
+2021-03-18 23:00:00,Manchester United,Milan,0,Win,1,0,49,13,4,85,0.31,1.0,0.4,Moderate
+2021-03-21 20:00:00,Manchester United,Leicester City,0,Loss,1,3,52,9,5,86,0.56,1.2,0.6,Moderate
+2021-04-04 21:30:00,Manchester United,Brighton & Hove Albion  ,1,Win,2,1,58,15,7,84,0.47,1.2,0.6,High
+2021-04-08 22:00:00,Manchester United,Granada,0,Win,2,0,67,13,3,86,0.23,1.4,0.6,High
+2021-04-11 18:30:00,Manchester United,Tottenham,0,Win,3,1,53,12,7,84,0.58,1.8,0.8,Moderate
+2021-04-15 22:00:00,Manchester United,Granada  ,1,Win,2,0,59,9,2,86,0.22,2.0,0.8,High
+2021-04-18 18:00:00,Manchester United,Burnley  ,1,Win,3,1,69,17,9,89,0.53,2.4,0.8,High
+2021-04-25 16:00:00,Manchester United,Leeds United,0,Draw,0,0,56,16,4,86,0.25,2.0,1.0,High
+2021-04-29 22:00:00,Manchester United,Roma  ,1,Win,6,2,64,20,11,87,0.55,2.8,0.8,High
+2021-05-06 22:00:00,Manchester United,Roma,0,Loss,2,3,47,13,5,86,0.38,2.6,0.8,Moderate
+2021-05-09 16:05:00,Manchester United,Aston Villa,0,Win,3,1,59,18,7,86,0.39,2.8,0.6,High
+2021-05-11 20:00:00,Manchester United,Leicester City  ,1,Loss,1,2,53,4,1,82,0.25,2.4,0.6,Moderate
+2021-05-13 22:15:00,Manchester United,Liverpool  ,1,Loss,2,4,53,18,3,79,0.17,2.8,0.4,Moderate
+2021-05-18 20:00:00,Manchester United,Fulham  ,1,Draw,1,1,57,13,6,87,0.46,1.8,0.4,High
+2021-05-23 18:00:00,Manchester United,Wolverhampton,0,Win,2,1,43,9,4,87,0.44,1.8,0.2,Moderate
+2021-05-26 22:00:00,Manchester United,Villarreal,0,Draw,1,1,60,14,2,86,0.14,1.4,0.4,High
+2021-07-18 15:00:00,Manchester United,Derby County,0,Win,2,1,55,9,4,92,0.44,1.6,0.2,Moderate
+2021-07-24 17:00:00,Manchester United,Queens Park Rangers,0,Loss,2,4,55,12,7,89,0.58,1.6,0.4,Moderate
+2021-07-28 22:00:00,Manchester United,Brentford  ,1,Draw,2,2,57,11,5,90,0.45,1.8,0.4,High
+2021-08-07 14:45:00,Manchester United,Everton  ,1,Win,4,0,56,14,7,91,0.5,2.2,0.4,High
+2021-08-14 14:30:00,Manchester United,Leeds United  ,1,Win,5,1,49,16,8,79,0.5,3.0,0.4,Moderate
+2021-08-22 16:00:00,Manchester United,Southampton,0,Draw,1,1,64,15,4,80,0.27,2.8,0.6,High
+2021-08-29 18:30:00,Manchester United,Wolverhampton,0,Win,1,0,56,10,3,87,0.3,2.6,0.4,High
+2021-09-11 17:00:00,Manchester United,Newcastle United  ,1,Win,4,1,64,21,7,90,0.33,3.0,0.6,High
+2021-09-14 19:45:00,Manchester United,Young Boys,0,Loss,1,2,46,2,2,79,1.0,2.4,0.8,Moderate
+2021-09-19 16:00:00,Manchester United,West Ham United,0,Win,2,1,60,17,10,90,0.59,1.8,0.6,High
+2021-09-22 21:45:00,Manchester United,West Ham United  ,1,Loss,0,1,61,27,6,85,0.22,1.6,0.6,High
+2021-09-25 14:30:00,Manchester United,Aston Villa  ,1,Loss,0,1,60,28,4,77,0.14,1.4,0.6,High
+2021-09-29 22:00:00,Manchester United,Villarreal  ,1,Win,2,1,56,14,7,90,0.5,1.0,0.4,High
+2021-10-02 14:30:00,Manchester United,Everton  ,1,Draw,1,1,72,13,6,87,0.46,1.0,0.4,Very High
+2021-10-16 17:00:00,Manchester United,Leicester City,0,Loss,2,4,51,18,6,86,0.33,1.0,0.4,Moderate
+2021-10-20 22:00:00,Manchester United,Atalanta  ,1,Win,3,2,56,22,9,84,0.41,1.6,0.2,High
+2021-10-24 18:30:00,Manchester United,Liverpool  ,1,Loss,0,5,37,12,4,82,0.33,1.6,0.4,Low
+2021-10-30 19:30:00,Manchester United,Tottenham,0,Win,3,0,42,10,4,81,0.4,1.8,0.4,Moderate
+2021-11-02 23:00:00,Manchester United,Atalanta,0,Draw,2,2,53,13,4,83,0.31,2.0,0.4,Moderate
+2021-11-06 15:30:00,Manchester United,Manchester City  ,1,Loss,0,2,33,5,1,82,0.2,1.6,0.4,Low
+2021-11-20 18:00:00,Manchester United,Watford,0,Loss,1,4,61,9,3,80,0.33,1.2,0.4,High
+2021-11-23 20:45:00,Manchester United,Villarreal,0,Win,2,0,49,11,6,87,0.55,1.6,0.2,Moderate
+2021-11-28 19:30:00,Manchester United,Chelsea,0,Draw,1,1,34,3,2,74,0.67,1.2,0.4,Low
+2021-12-02 23:15:00,Manchester United,Arsenal  ,1,Win,3,2,44,14,10,82,0.71,1.4,0.2,Moderate
+2021-12-05 17:00:00,Manchester United,Crystal Palace  ,1,Win,1,0,61,16,3,82,0.19,1.6,0.4,High
+2021-12-08 23:00:00,Manchester United,Young Boys  ,1,Draw,1,1,49,7,5,81,0.71,1.6,0.6,Moderate
+2021-12-11 20:30:00,Manchester United,Norwich City,0,Win,1,0,53,13,5,82,0.38,1.4,0.6,Moderate
+2021-12-27 23:00:00,Manchester United,Newcastle United,0,Draw,1,1,69,13,4,80,0.31,1.4,0.6,High
+2021-12-30 23:15:00,Manchester United,Burnley  ,1,Win,3,1,57,18,6,78,0.33,1.4,0.6,High
+2022-01-03 20:30:00,Manchester United,Wolverhampton  ,1,Loss,0,1,51,9,2,80,0.22,0.0,0.6,Moderate
+2022-01-10 22:55:00,Manchester United,Aston Villa  ,1,Win,1,0,54,19,10,79,0.53,0.5,0.4,Moderate
+2022-01-15 20:30:00,Manchester United,Aston Villa,0,Draw,2,2,45,13,6,82,0.46,1.0,0.6,Moderate
+2022-01-19 23:00:00,Manchester United,Brentford,0,Win,3,1,56,13,5,79,0.38,1.5,0.4,High
+2022-01-22 18:00:00,Manchester United,West Ham United  ,1,Win,1,0,57,18,3,83,0.17,1.4,0.6,High
+2022-02-04 23:00:00,Manchester United,Middlesbrough  ,1,Draw,1,1,71,30,9,85,0.3,1.6,0.6,Very High
+2022-02-08 23:00:00,Manchester United,Burnley,0,Draw,1,1,64,22,5,81,0.23,1.6,0.6,High
+2022-02-12 15:30:00,Manchester United,Southampton  ,1,Draw,1,1,52,12,8,81,0.67,1.4,0.4,Moderate
+2022-02-15 23:15:00,Manchester United,Brighton & Hove Albion  ,1,Win,2,0,50,19,7,82,0.37,1.2,0.4,Moderate
+2022-02-20 17:00:00,Manchester United,Leeds United,0,Win,4,2,46,15,9,73,0.6,1.8,0.4,Moderate
+2022-02-23 23:00:00,Manchester United,Atletico Madrid,0,Draw,1,1,63,7,2,83,0.29,1.8,0.4,High
+2022-02-26 18:00:00,Manchester United,Watford  ,1,Draw,0,0,67,22,3,85,0.14,1.6,0.4,High
+2022-03-06 19:30:00,Manchester United,Manchester City,0,Loss,1,4,31,5,2,83,0.4,1.6,0.4,Low
+2022-03-12 20:30:00,Manchester United,Tottenham  ,1,Win,3,2,44,10,6,85,0.6,1.8,0.4,Moderate
+2022-03-15 23:00:00,Manchester United,Atletico Madrid  ,1,Loss,0,1,60,11,5,83,0.45,1.0,0.4,High
+2022-04-02 19:30:00,Manchester United,Leicester City  ,1,Draw,1,1,54,11,5,86,0.45,1.0,0.2,Moderate
+2022-04-09 14:30:00,Manchester United,Everton,0,Loss,0,1,68,12,4,82,0.33,1.0,0.2,High
+2022-04-16 17:00:00,Manchester United,Norwich City  ,1,Win,3,2,61,20,9,89,0.45,1.4,0.2,High
+2022-04-19 22:00:00,Manchester United,Liverpool,0,Loss,0,4,28,2,1,73,0.5,0.8,0.4,Low
+2022-04-23 14:30:00,Manchester United,Arsenal,0,Loss,1,3,45,14,5,82,0.36,1.0,0.2,Moderate
+2022-04-28 21:45:00,Manchester United,Chelsea  ,1,Draw,1,1,35,6,3,79,0.5,1.0,0.2,Low
+2022-05-02 22:00:00,Manchester United,Brentford  ,1,Win,3,0,64,9,5,91,0.56,1.6,0.2,High
+2022-05-07 19:30:00,Manchester United,Brighton & Hove Albion,0,Loss,0,4,58,15,5,85,0.33,1.0,0.4,High
+2022-05-22 18:00:00,Manchester United,Crystal Palace,0,Loss,0,1,62,10,4,83,0.4,1.0,0.2,High
+2022-07-12 16:00:00,Manchester United,Liverpool  ,1,Win,4,0,47,9,5,81,0.56,1.6,0.2,Moderate
+2022-07-15 13:05:00,Manchester United,Melbourne Victory,0,Win,4,1,75,18,5,93,0.28,2.2,0.4,Very High
+2022-07-19 13:10:00,Manchester United,Crystal Palace  ,1,Win,3,1,64,14,7,88,0.5,2.2,0.6,High
+2022-07-23 12:45:00,Manchester United,Aston Villa  ,1,Draw,2,2,57,6,3,84,0.5,2.6,0.6,High
+2022-07-30 14:45:00,Manchester United,Atletico Madrid  ,1,Loss,0,1,56,13,4,86,0.31,2.6,0.6,High
+2022-07-31 18:00:00,Manchester United,Rayo Vallecano  ,1,Draw,1,1,56,17,3,86,0.18,2.0,0.6,High
+2022-08-07 16:00:00,Manchester United,Brighton & Hove Albion  ,1,Loss,1,2,63,17,5,82,0.29,1.4,0.4,High
+2022-08-13 19:30:00,Manchester United,Brentford,0,Loss,0,4,67,15,4,85,0.27,0.8,0.2,High
+2022-08-22 22:00:00,Manchester United,Liverpool  ,1,Win,2,1,30,13,5,66,0.38,0.8,0.0,Low
+2022-08-27 14:30:00,Manchester United,Southampton,0,Win,1,0,52,11,6,74,0.55,1.0,0.2,Moderate
+2022-09-01 22:00:00,Manchester United,Leicester City,0,Win,1,0,46,9,2,78,0.22,1.0,0.4,Moderate
+2022-09-04 18:30:00,Manchester United,Arsenal  ,1,Win,3,1,40,10,6,78,0.6,1.4,0.6,Low
+2022-09-08 22:00:00,Manchester United,Real Sociedad  ,1,Loss,0,1,55,15,3,84,0.2,1.4,0.8,Moderate
+2022-09-15 19:45:00,Manchester United,FC Sheriff,0,Win,2,0,68,8,4,88,0.5,1.4,0.8,High
+2022-10-02 16:00:00,Manchester United,Manchester City,0,Loss,3,6,46,12,8,86,0.67,1.8,0.8,Moderate
+2022-10-06 19:45:00,Manchester United,Omonia Nicosia,0,Win,3,2,73,28,8,88,0.29,2.2,0.6,Very High
+2022-10-09 21:00:00,Manchester United,Everton,0,Win,2,1,60,12,4,84,0.33,2.0,0.6,High
+2022-10-13 22:00:00,Manchester United,Omonia Nicosia  ,1,Win,1,0,78,34,13,89,0.38,2.2,0.6,Very High
+2022-10-16 16:00:00,Manchester United,Newcastle United  ,1,Draw,0,0,63,15,2,81,0.13,1.8,0.8,High
+2022-10-19 22:15:00,Manchester United,Tottenham  ,1,Win,2,0,52,28,10,85,0.36,1.6,0.6,Moderate
+2022-10-22 19:30:00,Manchester United,Chelsea,0,Draw,1,1,52,13,6,78,0.46,1.2,0.8,Moderate
+2022-10-27 22:00:00,Manchester United,FC Sheriff  ,1,Win,3,0,75,24,10,91,0.42,1.4,0.6,Very High
+2022-10-30 19:15:00,Manchester United,West Ham United  ,1,Win,1,0,53,16,3,83,0.19,1.4,0.6,Moderate
+2022-11-03 20:45:00,Manchester United,Real Sociedad,0,Win,1,0,52,4,1,78,0.25,1.6,0.6,Moderate
+2022-11-06 17:00:00,Manchester United,Aston Villa,0,Loss,1,3,58,8,3,85,0.38,1.4,0.8,High
+2022-11-10 23:00:00,Manchester United,Aston Villa  ,1,Win,4,2,59,19,8,84,0.42,2.0,0.6,High
+2022-11-13 19:30:00,Manchester United,Fulham,0,Win,2,1,47,14,9,79,0.64,1.8,0.8,Moderate
+2022-12-07 22:00:00,Manchester United,Cadiz,0,Loss,2,4,50,8,4,87,0.5,2.0,0.8,Moderate
+2022-12-10 20:00:00,Manchester United,Real Betis,0,Loss,0,1,54,7,1,88,0.14,1.8,0.6,Moderate
+2022-12-21 23:00:00,Manchester United,Burnley  ,1,Win,2,0,55,10,6,82,0.6,2.0,0.4,Moderate
+2022-12-27 23:00:00,Manchester United,Nottingham Forest  ,1,Win,3,0,66,17,8,87,0.47,1.8,0.6,High
+2022-12-31 15:30:00,Manchester United,Wolverhampton,0,Win,1,0,54,16,6,81,0.38,1.6,0.6,Moderate
+2023-01-03 23:00:00,Manchester United,Bournemouth  ,1,Win,3,0,58,18,6,85,0.33,3.0,0.6,High
+2023-01-06 23:00:00,Manchester United,Everton  ,1,Win,3,1,58,17,7,87,0.41,3.0,0.8,High
+2023-01-10 23:00:00,Manchester United,Charlton Athletic  ,1,Win,3,0,70,21,5,87,0.24,3.0,1.0,High
+2023-01-14 15:30:00,Manchester United,Manchester City  ,1,Win,2,1,29,8,4,74,0.5,2.75,1.0,Low
+2023-01-18 23:00:00,Manchester United,Crystal Palace,0,Draw,1,1,61,15,4,81,0.27,2.4,1.0,High
+2023-01-22 19:30:00,Manchester United,Arsenal,0,Loss,2,3,43,6,4,78,0.67,2.2,0.8,Moderate
+2023-01-25 23:00:00,Manchester United,Nottingham Forest,0,Win,3,0,67,15,6,88,0.4,2.2,0.6,High
+2023-01-28 23:00:00,Manchester United,Reading  ,1,Win,3,1,78,25,6,88,0.24,2.2,0.6,Very High
+2023-02-01 23:00:00,Manchester United,Nottingham Forest  ,1,Win,2,0,74,13,6,87,0.46,2.2,0.6,Very High
+2023-02-04 18:00:00,Manchester United,Crystal Palace  ,1,Win,2,1,53,14,5,85,0.36,2.4,0.6,Moderate
+2023-02-08 23:00:00,Manchester United,Leeds United  ,1,Draw,2,2,66,24,7,81,0.29,2.4,0.8,High
+2023-02-12 17:00:00,Manchester United,Leeds United,0,Win,2,0,67,11,5,82,0.45,2.2,0.8,High
+2023-02-16 20:45:00,Manchester United,Barcelona,0,Draw,2,2,39,18,5,74,0.28,2.0,0.8,Low
+2023-02-19 17:00:00,Manchester United,Leicester City  ,1,Win,3,0,57,26,8,85,0.31,2.2,0.6,High
+2023-02-23 23:00:00,Manchester United,Barcelona  ,1,Win,2,1,43,12,5,72,0.42,2.2,0.6,Moderate
+2023-02-26 19:30:00,Manchester United,Newcastle United  ,1,Win,2,0,39,14,10,66,0.71,2.2,0.6,Low
+2023-03-01 22:45:00,Manchester United,West Ham United  ,1,Win,3,1,60,22,8,83,0.36,2.4,0.8,High
+2023-03-05 19:30:00,Manchester United,Liverpool,0,Loss,0,7,40,8,4,71,0.5,2.0,0.8,Low
+2023-03-09 23:00:00,Manchester United,Real Betis  ,1,Win,4,1,57,25,13,82,0.52,2.2,0.8,High
+2023-03-12 17:00:00,Manchester United,Southampton  ,1,Draw,0,0,47,10,4,78,0.4,1.8,0.8,Moderate
+2023-03-16 20:45:00,Manchester United,Real Betis,0,Win,1,0,54,17,4,82,0.24,1.6,0.6,Moderate
+2023-03-19 19:30:00,Manchester United,Fulham  ,1,Win,3,1,56,16,10,87,0.62,1.6,0.6,High
+2023-04-02 18:30:00,Manchester United,Newcastle United,0,Loss,0,2,54,6,1,81,0.17,1.6,0.6,Moderate
+2023-04-05 22:00:00,Manchester United,Brentford  ,1,Win,1,0,65,18,3,86,0.17,1.0,0.6,High
+2023-04-08 14:30:00,Manchester United,Everton  ,1,Win,2,0,64,29,11,87,0.38,1.4,0.6,High
+2023-04-13 22:00:00,Manchester United,Sevilla  ,1,Draw,2,2,55,12,5,79,0.42,1.6,0.8,Moderate
+2023-04-16 18:30:00,Manchester United,Nottingham Forest,0,Win,2,0,68,22,8,83,0.36,1.4,0.6,High
+2023-04-20 22:00:00,Manchester United,Sevilla,0,Loss,0,3,62,16,3,83,0.19,1.4,0.6,High
+2023-04-23 18:30:00,Manchester United,Brighton & Hove Albion,0,Draw,0,0,39,15,6,72,0.4,1.2,0.6,Low
+2023-04-27 22:15:00,Manchester United,Tottenham,0,Draw,2,2,60,17,8,86,0.47,1.2,0.4,High
+2023-04-30 16:00:00,Manchester United,Aston Villa  ,1,Win,1,0,57,14,6,85,0.43,1.0,0.2,High
+2023-05-04 22:00:00,Manchester United,Brighton & Hove Albion,0,Loss,0,1,40,16,5,76,0.31,0.6,0.4,Low
+2023-05-07 21:00:00,Manchester United,West Ham United,0,Loss,0,1,65,19,4,86,0.21,0.6,0.2,High
+2023-05-13 17:00:00,Manchester United,Wolverhampton  ,1,Win,2,0,48,27,9,82,0.33,1.0,0.2,Moderate
+2023-05-20 17:00:00,Manchester United,Bournemouth,0,Win,1,0,58,20,5,86,0.25,0.8,0.4,High
+2023-05-25 22:00:00,Manchester United,Chelsea  ,1,Win,4,1,41,18,9,84,0.5,1.4,0.6,Moderate
+2023-05-28 18:30:00,Manchester United,Fulham  ,1,Win,2,1,53,21,8,84,0.38,1.8,0.6,Moderate
+2023-06-03 17:00:00,Manchester United,Manchester City,0,Loss,1,2,40,13,3,78,0.23,2.0,0.8,Low
+2023-07-12 18:00:00,Manchester United,Leeds United  ,1,Win,2,0,62,12,3,92,0.25,2.0,0.8,High
+2023-07-19 16:00:00,Manchester United,Lyon  ,1,Win,1,0,56,13,5,86,0.38,2.0,0.8,High
+2023-07-23 00:00:00,Manchester United,Arsenal,0,Win,2,0,45,10,3,87,0.3,1.6,0.8,Moderate
+2023-07-26 05:30:00,Manchester United,Wrexham  ,1,Loss,1,3,56,3,1,86,0.33,1.4,0.8,High
+2023-07-27 03:30:00,Manchester United,Real Madrid,0,Loss,0,2,53,15,5,89,0.33,1.2,0.6,Moderate
+2023-07-31 04:00:00,Manchester United,Borussia Dortmund  ,1,Loss,2,3,65,13,7,89,0.54,1.2,0.6,High
+2023-08-05 14:45:00,Manchester United,Lens  ,1,Win,3,1,62,17,6,86,0.35,1.6,0.4,High
+2023-08-06 18:00:00,Manchester United,Athletic Bilbao  ,1,Draw,1,1,62,13,5,87,0.38,1.4,0.4,High
+2023-08-14 22:00:00,Manchester United,Wolverhampton  ,1,Win,1,0,51,15,3,82,0.2,1.4,0.2,Moderate
+2023-08-19 19:30:00,Manchester United,Tottenham,0,Loss,0,2,44,22,6,83,0.27,1.4,0.4,Moderate
+2023-08-26 17:00:00,Manchester United,Nottingham Forest  ,1,Win,3,2,66,18,9,86,0.5,1.6,0.4,High
+2023-09-03 18:30:00,Manchester United,Arsenal,0,Loss,1,3,45,10,2,85,0.2,1.2,0.6,Moderate
+2023-09-16 17:00:00,Manchester United,Brighton & Hove Albion  ,1,Loss,1,3,44,14,4,86,0.29,1.2,0.4,Moderate
+2023-09-20 22:01:00,Manchester United,Bayern Münih,0,Loss,3,4,40,9,4,85,0.44,1.6,0.4,Low
+2023-09-23 22:00:00,Manchester United,Burnley,0,Win,1,0,38,11,4,80,0.36,1.8,0.2,Low
+2023-09-26 22:00:00,Manchester United,Crystal Palace  ,1,Win,3,0,69,14,7,90,0.5,1.8,0.4,High
+2023-09-30 17:00:00,Manchester United,Crystal Palace  ,1,Loss,0,1,77,19,4,88,0.21,1.6,0.4,Very High
+2023-10-03 22:00:00,Manchester United,Galatasaray  ,1,Loss,2,3,55,16,5,75,0.31,1.8,0.4,Moderate
+2023-10-07 17:00:00,Manchester United,Brentford  ,1,Win,2,1,64,21,8,88,0.38,1.6,0.4,High
+2023-10-21 22:00:00,Manchester United,Sheffield United,0,Win,2,1,62,14,5,81,0.36,1.8,0.6,High
+2023-10-24 22:00:00,Manchester United,Kopenhag  ,1,Win,1,0,50,15,5,84,0.33,1.4,0.6,Moderate
+2023-10-29 18:30:00,Manchester United,Manchester City  ,1,Loss,0,3,40,7,3,81,0.43,1.4,0.6,Low
+2023-11-01 23:15:00,Manchester United,Newcastle United  ,1,Loss,0,3,62,13,2,85,0.15,1.0,0.6,High
+2023-11-04 15:30:00,Manchester United,Fulham,0,Win,1,0,55,12,5,79,0.42,0.8,0.6,Moderate
+2023-11-08 23:00:00,Manchester United,Kopenhag,0,Loss,3,4,48,9,8,85,0.89,1.0,0.6,Moderate
+2023-11-11 18:00:00,Manchester United,Luton Town  ,1,Win,1,0,64,15,4,87,0.27,1.0,0.4,High
+2023-11-26 19:30:00,Manchester United,Everton,0,Win,3,0,49,9,4,76,0.44,1.6,0.4,Moderate
+2023-11-29 20:45:00,Manchester United,Galatasaray,0,Draw,3,3,42,17,4,76,0.24,2.2,0.6,Moderate
+2023-12-02 23:00:00,Manchester United,Newcastle United,0,Loss,0,1,42,8,1,76,0.12,2.0,0.6,Moderate
+2023-12-06 23:15:00,Manchester United,Chelsea  ,1,Win,2,1,45,28,9,85,0.32,1.8,0.4,Moderate
+2023-12-09 18:00:00,Manchester United,Bournemouth  ,1,Loss,0,3,69,20,3,85,0.15,1.6,0.6,High
+2023-12-12 23:00:00,Manchester United,Bayern Münih  ,1,Loss,0,1,41,5,1,83,0.2,1.0,0.4,Moderate
+2023-12-17 19:30:00,Manchester United,Liverpool,0,Draw,0,0,32,6,1,71,0.17,0.4,0.2,Low
+2023-12-23 15:30:00,Manchester United,West Ham United,0,Loss,0,2,66,11,3,86,0.27,0.4,0.2,High
+2023-12-26 23:00:00,Manchester United,Aston Villa  ,1,Win,3,2,46,13,7,80,0.54,0.6,0.2,Moderate
+2023-12-30 20:30:00,Manchester United,Nottingham Forest,0,Loss,1,2,55,10,5,81,0.5,0.8,0.2,Moderate
+2024-01-08 23:15:00,Manchester United,Wigan Athletic,0,Win,2,0,67,33,14,90,0.42,2.0,0.2,High
+2024-01-14 19:30:00,Manchester United,Tottenham  ,1,Draw,2,2,36,9,2,76,0.22,2.0,0.4,Low
+2024-01-28 19:30:00,Manchester United,Newport County,0,Win,4,2,71,22,9,79,0.41,2.67,0.4,Very High
+2024-02-01 23:15:00,Manchester United,Wolverhampton,0,Win,4,3,47,21,8,85,0.38,3.0,0.6,Moderate
+2024-02-04 17:00:00,Manchester United,West Ham United  ,1,Win,3,0,51,12,5,86,0.42,3.0,0.6,Moderate
+2024-02-11 19:30:00,Manchester United,Aston Villa,0,Win,2,1,44,17,5,80,0.29,3.0,0.8,Moderate
+2024-02-18 19:30:00,Manchester United,Luton Town,0,Win,2,1,42,21,9,76,0.43,3.0,0.8,Moderate
+2024-02-24 18:00:00,Manchester United,Fulham  ,1,Loss,1,2,57,21,9,86,0.43,2.4,1.0,High
+2024-02-28 22:45:00,Manchester United,Nottingham Forest,0,Win,1,0,60,20,7,88,0.35,1.8,0.8,High
+2024-03-03 18:30:00,Manchester United,Manchester City,0,Loss,1,3,27,3,1,79,0.33,1.4,0.8,Low
+2024-03-09 15:30:00,Manchester United,Everton  ,1,Win,2,0,51,15,8,82,0.53,1.4,0.6,Moderate
+2024-03-17 18:30:00,Manchester United,Liverpool  ,1,Win,4,3,42,28,11,76,0.39,1.8,0.6,Moderate
+2024-03-30 23:00:00,Manchester United,Brentford,0,Draw,1,1,53,11,5,80,0.45,1.8,0.6,Moderate
+2024-04-04 22:15:00,Manchester United,Chelsea,0,Loss,3,4,43,19,5,80,0.26,2.2,0.6,Moderate
+2024-04-07 17:30:00,Manchester United,Liverpool  ,1,Draw,2,2,38,9,5,77,0.56,2.4,0.4,Low
+2024-04-13 19:30:00,Manchester United,Bournemouth,0,Draw,2,2,57,8,2,82,0.25,2.4,0.4,High
+2024-04-21 17:30:00,Manchester United,Coventry,0,Draw,3,3,58,28,6,88,0.21,2.2,0.2,High
+2024-04-24 22:00:00,Manchester United,Sheffield United  ,1,Win,4,2,72,25,13,90,0.52,2.8,0.0,Very High
+2024-04-27 17:00:00,Manchester United,Burnley  ,1,Draw,1,1,48,27,10,78,0.37,2.4,0.2,Moderate
+2024-05-06 22:00:00,Manchester United,Crystal Palace,0,Loss,0,4,57,7,2,85,0.29,2.0,0.2,High
+2024-05-12 18:30:00,Manchester United,Arsenal  ,1,Loss,0,1,54,14,2,86,0.14,1.6,0.2,Moderate
+2024-05-15 22:00:00,Manchester United,Newcastle United  ,1,Win,3,2,44,17,8,78,0.47,1.6,0.2,Moderate
+2024-05-19 18:00:00,Manchester United,Brighton & Hove Albion,0,Win,2,0,45,11,4,86,0.36,1.2,0.4,Moderate
+2024-05-25 17:00:00,Manchester United,Manchester City,0,Win,2,1,26,11,5,77,0.45,1.4,0.4,Low
+2024-07-20 18:15:00,Manchester United,Rangers,0,Win,2,0,57,10,3,87,0.3,1.8,0.6,High
+2024-07-28 03:00:00,Manchester United,Arsenal,0,Loss,1,2,42,10,3,76,0.3,2.0,0.8,Moderate
+2024-08-01 05:00:00,Manchester United,Real Betis  ,1,Win,3,2,48,12,6,86,0.5,2.0,0.8,Moderate
+2024-08-04 02:45:00,Manchester United,Liverpool  ,1,Loss,0,3,47,18,8,84,0.44,1.6,0.8,Moderate
+2024-08-10 17:00:00,Manchester United,Manchester City,0,Draw,1,1,40,8,2,80,0.25,1.4,0.6,Low
+2024-08-16 22:00:00,Manchester United,Fulham  ,1,Win,1,0,55,14,5,85,0.36,1.2,0.4,Moderate
+2024-08-24 14:31:00,Manchester United,Brighton & Hove Albion,0,Loss,1,2,52,11,4,87,0.36,1.2,0.4,Moderate
+2024-09-01 18:00:00,Manchester United,Liverpool  ,1,Loss,0,3,53,8,3,83,0.38,0.6,0.4,Moderate
+2024-09-14 14:30:00,Manchester United,Southampton,0,Win,3,0,56,20,10,91,0.5,1.2,0.2,High
+2024-09-17 22:00:00,Manchester United,Barnsley  ,1,Win,7,0,65,26,13,88,0.5,2.4,0.4,High
+2024-09-21 19:30:00,Manchester United,Crystal Palace,0,Draw,0,0,67,15,6,86,0.4,2.2,0.6,High
+2024-09-25 22:00:00,Manchester United,Twente  ,1,Draw,1,1,57,19,5,86,0.26,2.2,0.4,High
+2024-09-29 18:30:00,Manchester United,Tottenham  ,1,Loss,0,3,39,11,2,79,0.18,2.2,0.4,Low
+2024-10-03 22:00:00,Manchester United,Porto,0,Draw,3,3,53,29,8,89,0.28,2.2,0.4,Moderate
+2024-10-06 16:00:00,Manchester United,Aston Villa,0,Draw,0,0,46,10,4,82,0.4,0.8,0.2,Moderate
+2024-10-19 17:00:00,Manchester United,Brentford  ,1,Win,2,1,50,23,11,84,0.48,1.2,0.0,Moderate
+2024-10-24 22:00:00,Manchester United,Fenerbahçe,0,Draw,1,1,48,12,5,84,0.42,1.2,0.2,Moderate
+2024-10-27 17:00:00,Manchester United,West Ham United,0,Loss,1,2,58,18,5,84,0.28,1.4,0.2,High
+2024-10-30 22:45:00,Manchester United,Leicester City  ,1,Win,5,2,56,23,9,87,0.39,1.8,0.2,High
+2024-11-03 19:30:00,Manchester United,Chelsea  ,1,Draw,1,1,46,11,4,80,0.36,2.0,0.4,Moderate
+2024-11-07 23:00:00,Manchester United,PAOK  ,1,Win,2,0,52,16,4,84,0.25,2.0,0.4,Moderate
+2024-11-10 17:00:00,Manchester United,Leicester City  ,1,Win,3,0,51,13,3,85,0.23,2.4,0.4,Moderate
+2024-11-24 19:30:00,Manchester United,Ipswich Town,0,Draw,1,1,60,11,4,88,0.36,2.4,0.6,High
+2024-11-28 23:00:00,Manchester United,Bodo/Glimt  ,1,Win,3,2,72,20,6,92,0.3,2.0,0.6,Very High
+2024-12-01 16:30:00,Manchester United,Everton  ,1,Win,4,0,60,11,5,90,0.45,2.6,0.6,High
+2024-12-04 23:15:00,Manchester United,Arsenal,0,Loss,0,2,50,5,2,87,0.4,2.2,0.8,Moderate
+2024-12-07 20:30:00,Manchester United,Nottingham Forest  ,1,Loss,2,3,71,17,7,88,0.41,2.0,0.6,Very High
+2024-12-12 20:45:00,Manchester United,Viktoria Plzen,0,Win,2,1,68,17,8,83,0.47,2.2,0.4,High
+2024-12-15 19:30:00,Manchester United,Manchester City,0,Win,2,1,48,10,3,88,0.3,2.0,0.6,Moderate
+2024-12-19 23:00:00,Manchester United,Tottenham,0,Loss,3,4,54,20,5,83,0.25,1.8,0.6,Moderate
+2024-12-22 17:00:00,Manchester United,Bournemouth  ,1,Loss,0,3,60,23,7,80,0.3,1.8,0.4,High
+2024-12-26 20:30:00,Manchester United,Wolverhampton,0,Loss,0,2,49,11,4,80,0.36,1.4,0.4,Moderate
+2024-12-30 23:00:00,Manchester United,Newcastle United  ,1,Loss,0,2,53,10,1,87,0.1,1.0,0.4,Moderate
+2025-01-05 19:30:00,Manchester United,Liverpool,0,Draw,2,2,47,13,4,75,0.31,2.0,0.2,Moderate
+2025-01-12 18:00:00,Manchester United,Arsenal,0,Draw,1,1,30,7,4,70,0.57,1.5,0.0,Low
+2025-01-16 23:00:00,Manchester United,Southampton  ,1,Win,3,1,60,23,9,85,0.39,2.0,0.0,High
+2025-01-19 17:00:00,Manchester United,Brighton & Hove Albion  ,1,Loss,1,3,52,10,1,83,0.1,1.75,0.2,Moderate
+2025-01-23 23:00:00,Manchester United,Rangers  ,1,Win,2,1,67,16,6,87,0.38,1.8,0.2,High
+2025-01-26 22:00:00,Manchester United,Fulham,0,Win,1,0,49,4,1,84,0.25,1.6,0.4,Moderate
+2025-01-30 23:00:00,Manchester United,FCSB,0,Win,2,0,70,21,7,89,0.33,1.8,0.6,High
+2025-02-02 17:00:00,Manchester United,Crystal Palace  ,1,Loss,0,2,67,17,2,82,0.12,1.2,0.8,High
+2025-02-07 23:00:00,Manchester United,Leicester City  ,1,Win,2,1,56,13,4,84,0.31,1.4,0.6,High
+2025-02-16 19:30:00,Manchester United,Tottenham,0,Loss,0,1,44,16,6,83,0.38,1.0,0.8,Moderate
+2025-02-22 15:30:00,Manchester United,Everton,0,Draw,2,2,62,9,3,86,0.33,1.2,0.6,High
+2025-02-26 22:30:00,Manchester United,Ipswich Town  ,1,Win,3,2,45,10,6,82,0.6,1.4,0.4,Moderate
+2025-03-02 19:30:00,Manchester United,Fulham  ,1,Draw,1,1,41,20,9,77,0.45,1.6,0.4,Moderate
+2025-03-06 20:45:00,Manchester United,Real Sociedad,0,Draw,1,1,45,13,5,78,0.38,1.4,0.4,Moderate
+2025-03-09 19:30:00,Manchester United,Arsenal  ,1,Draw,1,1,32,10,6,76,0.6,1.6,0.2,Low
+2025-03-13 23:00:00,Manchester United,Real Sociedad  ,1,Win,4,1,60,25,10,84,0.4,2.0,0.2,High
+2025-03-16 22:00:00,Manchester United,Leicester City,0,Win,3,0,46,18,5,78,0.28,2.0,0.4,Moderate
+2025-04-01 22:00:00,Manchester United,Nottingham Forest,0,Loss,0,1,68,23,6,86,0.26,1.8,0.4,High
+2025-04-06 18:30:00,Manchester United,Manchester City  ,1,Draw,0,0,41,13,2,85,0.15,1.6,0.4,Moderate
